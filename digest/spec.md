@@ -116,6 +116,42 @@ Virtual: Honors Math 7 $945 (~$53/wk, 18 wks) or $1,012 with books; Scholars Mat
 7 $1,055 (~$59/wk); many sessions full or closed. The digest's standing
 "~$31/week" figure = AoPS Online ($495 / 16 weeks), NOT the Academy.
 
+### Section 1 — OMEGA LEARN CORRECTED UPWARD, 2026-11-29. THIS SUPERSEDES THE 13 OCT ENTRY BELOW.
+
+**WHAT WAS SAID, from 13 Oct onward and repeated for seven weeks:** "nobody is accountable for errors
+in it and there is no editorial process", compressed in the 25 and 27 Nov emails to "both student- or
+community-built, with no editorial accountability".
+
+**WHAT IS TRUE, from OMEGA LEARN'S OWN SITE:** it describes itself as a **501(c)(3) NONPROFIT**
+offering free classes, textbooks and resources for STEM competitions; and **_Mastering AMC 8_ holds
+an HONORABLE MENTION from the National Museum of Mathematics' STROGATZ PRIZE for Math
+Communications.** A registered nonprofit is a legally accountable entity and a MoMath prize mention
+is outside recognition by a named institution. **"NOBODY IS ACCOUNTABLE" WAS WRONG.**
+
+**WHAT SURVIVES, and it is narrower and more useful:** the content is student-written rather than
+written by seasoned experts; the individual authorship is not stated on readable pages; and the book
+**self-describes as a WORK IN PROGRESS, updated regularly** (last updated 31 May 2026). **SO THE
+INSTRUCTION IS: use it for practice and explanation, and treat the OFFICIAL PAST PAPERS as the
+authority — if the two disagree about an answer, the past paper wins.** That is actionable; "nobody
+is accountable" was not. Also: the book covers combinatorics, algebra, number theory and geometry,
+with video lectures per topic and hundreds of problems with video solutions.
+
+**ROOT CAUSE — A NEW SHAPE, AND THE CHEAPEST ERROR IN THE FILE SO FAR: TWO ITEMS SHARING ONE CLAUSE.**
+Omega Learn and Physoly have travelled in a single sentence since October. **PHYSOLY's half is
+accurate** — its resources page is credited to "Members of Physoly" with no named founder or
+organisation (verified Oct, unchanged on 29 Nov searches), so it is genuinely unattributed material.
+**OMEGA LEARN's half was not.** Bundling applied the weaker item's description to the stronger one
+every time either appeared.
+**THE RULE: WHEN TWO ITEMS SHARE A CAVEAT IN ONE SENTENCE, THE SENTENCE DESCRIBES THE WORSE ONE.**
+Give each item its own clause, or verify that the caveat is true of both. **This is distinct from the
+month's other failures (hedges lost in compression — AMC 8 fee, IASC, WSC): nothing was dropped
+here; a true statement about A was silently extended to B.** Harder to notice, because the sentence
+reads as careful.
+
+**AND THE PRACTICAL PAYOFF, worth saying in section 5 whenever the AMC 8 appears:** the AMC 8 route
+for the 11-year-old now costs **NT$700–750 and nothing else** — a registered nonprofit's free book
+with outside recognition, plus the official past papers.
+
 ### Section 1 corrections logged 2026-10-13
 
 **Omega Learn is student-run.** Recommended in roughly a dozen emails as the free
@@ -1520,6 +1556,30 @@ Bell Tolls* (#8, used 11 Nov).
 jours* (Boris Vian, 1947) is **#10**, from **TWO INDEPENDENT SOURCES THAT STATE THE
 NUMBER**: the fr.wikipedia table for the list ("10 | L'Écume des jours | Boris Vian |
 1947 | France") and **FNAC'S OWN PAGE, Fnac having CO-RUN the 1999 poll.** Used 17 Nov.
+
+### Index 2 (Le Monde) — RANKS 13–18 NOW STATED, AND THE 23 NOV REFUSAL VINDICATED. 2026-11-29.
+
+**#15 _L'Archipel du Goulag_ (Soljenitsyne, 1973) USED 29 NOV**, rank stated by **TWO** sources —
+the current fr.wikipedia table ("15 | L'Archipel du Goulag | Alexandre Soljenitsyne | 1973 | URSS")
+and an older **fr-academic mirror** of the same table.
+
+**THE MIRROR SUPPLIED THE WHOLE BAND, WITH STATED NUMBERS:** **#13** _L'Être et le Néant_ (Sartre,
+1943) · **#14** _Le Nom de la rose_ (Eco, 1980) · **#15** Soljenitsyne (used) · **#16** _Paroles_
+(Prévert, 1946) · **#17** _Alcools_ (Apollinaire, 1913) · **#18 _LE LOTUS BLEU_ (Hergé, 1936)**.
+**FIVE NAMED UNUSED TITLES WITH STATED RANKS.** Caveat to carry: fr-academic is a DATED Wikipedia
+snapshot, so it is a mirror rather than a primary source — but it agrees with the live page on #15,
+which is the neighbour cross-check of 11 Nov working as designed.
+
+**#18 IS THE FIND: A TINTIN VOLUME ON THE LIST, and the FIRST title this slot has ever produced that
+the 11-year-old could simply read.** Hold it for a day when the younger child needs a book rather
+than a suitability warning — this slot has told them "no" for every entry so far.
+
+**AND THE 23 NOV REFUSAL IS VINDICATED, WHICH IS WORTH RECORDING BECAUSE IT ARGUES FOR THE
+DISCIPLINE.** On 23 Nov a LibraryThing copy gave only the ORDER, implying #13 Sartre and #14 Eco;
+the file refused both because an adjacency is not a rank. **The order turned out to be correct.**
+**The refusal still cost nothing** — the titles did not go anywhere — **and five days later a
+numbered table supplied what order could not.** The rule's price is a short delay; its value is that
+it never prints a number it cannot source. Say this when the rule next looks pedantic.
 
 ### Index 2 (Le Monde) — #11 USED 2026-11-23, AND THE PROVENANCE IS SHARPER THAN THE FILE HAD IT
 
@@ -3415,6 +3475,37 @@ blocked and what I will try next". It is **"here is the short list of messages t
 close this file, and none of them is mine to send"** — said once, plainly, without
 nagging. And per Standing Rule 8 every item carries its condition in the sentence that
 names it; the 15 Nov list is written that way and later lists should copy the form.
+
+### Part C — THE CLOSE THAT WORKED, 2026-11-29: FOUR BLOCKERS BECAME ERRANDS IN EIGHT DAYS
+
+The 29 Nov close replaced the standing "eight of nine under ten minutes" line with something the
+file had earned the right to say:
+
+**FOUR ITEMS STOPPED BEING RESEARCH PROBLEMS AND BECAME ERRANDS BETWEEN 21 AND 28 NOVEMBER.**
+- **RSI's Taiwan partner** → a named person to email (CEE's own FAQ: Maite Ballestero), 21 Nov.
+- **FIRST Global's Chinese Taipei partner** → a page to open (its FAQ: the email is on the country's
+  team profile page, via the map), 26 Nov.
+- **IASC's price** → published, and free, on IASC's own pages, 22 Nov.
+- **Zooniverse's age rule** → written down WITH a route through it (16 to self-register, no limit on
+  participating, parental sign-off), 28 Nov — and it came OFF the "age terms nobody will state" item.
+
+**AND THE SENTENCE THAT MAKES IT USEFUL RATHER THAN SELF-CONGRATULATORY: "NONE OF THAT WAS NEW
+INFORMATION IN THE WORLD. IT WAS ASKING A DIFFERENTLY-WORDED QUESTION."** Every one of the four was
+sitting on an organisation's own page the whole time, behind a search for a NAME instead of a search
+for a PROCESS, or behind "what is the age rule?" instead of "is the rule about the work or the
+account?"
+
+**SO THE AUDIT'S FRAMING HAS A THIRD STAGE NOW.** It began as "what is blocked and what I will try
+next"; on 15–17 Nov it became "the short list of messages that would close this file, none of them
+mine to send"; **from 29 Nov it should also report WHICH BLOCKERS DISSOLVED AND WHAT QUESTION
+DISSOLVED THEM** — because that is the only part of the audit that teaches the family anything
+transferable, and it is the part that tells me which of the remaining nine are probably mis-framed
+rather than genuinely stuck.
+**CANDIDATES FOR THE SAME TREATMENT, on that reasoning:** the WSC Hsinchu eligibility (is the
+"attending school in Taiwan" clause about the ROUND's capacity or about ELIGIBILITY to compete?);
+the 在學學生 question (is it about enrolment or about a 設籍學校 record?); and the MOE pipeline
+itself (is "不接受學生個人報名" about who SUBMITS or about who may COMPETE?). **Each is a rewording
+away from a possible answer, and each has been stated the same way for weeks.**
 
 ### Part C — ORDER THE AUDIT BY DEADLINE, NOT BY NUMBER. Established 2026-11-23.
 
