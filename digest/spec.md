@@ -1649,19 +1649,30 @@ newsroom announcements:
 | 2015 | 2019 | Whistling Vivaldi | Claude M. Steele | used 25 Oct |
 | 2016 | 2020 | Our Declaration | Danielle Allen | used 31 Oct |
 | 2017 | 2021 | What Is Populism? | Jan-Werner Müller | used 12 Nov |
-| 2018 | 2022 | a Keith Whittington free-speech book | — | **title unverified** |
-| 2019 | 2023 | on the ethics of digital technology and attention | — | **title NOT FOUND** |
-| 2020 | 2024 | — | — | **unknown** |
-| 2021 | 2025 | Moving Up Without Losing Your Way | Jennifer M. Morton | **UNUSED** |
-| 2022 | 2026 | Every Day the River Changes | Jordan Salama | **UNUSED** |
+| 2018 | 2022 | Speak Freely | Keith Whittington | **CONFIRMED 30 Nov** — princeton.edu's own 7 Feb 2018 announcement, "book on free speech and universities". **UNUSED** |
+| 2019 | 2023 | Stand Out of Our Light: Freedom and Resistance in the Attention Economy | James Williams | **CONFIRMED 30 Nov** — princeton.edu/news/2019/04/11, "The liberation of attention from digital distraction". **UNUSED** |
+| 2020 | 2024 | — | — | **unknown; Lepore's _This America_ is a candidate** |
+| 2021 | 2025 | Moving Up Without Losing Your Way | Jennifer M. Morton | used 24 Nov |
+| 2022 | 2026 | Every Day the River Changes | Jordan Salama | **used 30 Nov** |
 | 2023 | 2027 | — | — | **unknown** |
 | 2024 | 2028 | The Worlds I See | Fei-Fei Li | **UNUSED** |
 | 2025 | 2029 | On the Fringe: Where Science Meets Pseudoscience | Michael D. Gordin | **UNUSED** |
 | 2026 | 2030 | Reader, Come Home | Maryanne Wolf | used 18 Nov |
 
-**FOUR NAMED UNUSED TITLES** — Morton 2021, Salama 2022, Li 2024, Gordin 2025. The slot
-is comfortable into January. **UNPLACED, probably 2019 or 2023:** Jill Lepore's *This
-America* and Whittington's *Speak Freely*.
+**UPDATED 2026-11-30 — FOUR NAMED UNUSED TITLES, and two of them are newly confirmed:**
+**Whittington _Speak Freely_ (2018)**, **Williams _Stand Out of Our Light_ (2019)**,
+**Li _The Worlds I See_ (2024)**, **Gordin _On the Fringe: Where Science Meets Pseudoscience_
+(2025)**. **GORDIN IS THE ONE THIS FAMILY SHOULD WANT MOST** — where science meets pseudoscience
+is the 17 Oct reasoning request in book form, and it pairs with Calling Bullshit.
+**The 18 Nov gap "2019 — title NOT FOUND" IS CLOSED**, from Princeton's own newsroom, and the
+2018 "title unverified" line with it. **STILL UNPLACED: Jill Lepore's _This America_** — confirmed
+a Pre-read, year unknown, and since 2019 is now taken it must be **2020 or 2023**.
+**REMAINING GAPS: 2020 (Class of 2024) and 2023 (Class of 2027).** Both would likely fall to one
+read of **president.princeton.edu/princeton-pre-read**'s archive section, which is the canonical
+index and which search snippets keep truncating.
+**AND THE SLOT'S RARE PROPERTY, worth remembering: Salama (30 Nov) is the FIRST entry in this slot
+ever cleared for the 11-year-old.** Every other Pre-read has drawn a "no". Keep that in mind when
+choosing the next one — Gordin is probably the second candidate for a yes.
 
 **PRINCETON'S OWN PAGE IS president.princeton.edu/princeton-pre-read** — the canonical
 index, and it would likely settle 2019, 2020 and 2023 in one read.
@@ -3165,6 +3176,52 @@ with a different list's NUMBERS (Goodreads "Le Monde 100 Books", 17 Nov); (3) **
 itself — it is about SOMETHING ELSE, and the resemblance is in the label rather than in the content.
 So the check is not "is this credible?" but "is this ABOUT the thing I asked about?"**
 
+### Section 6 — iNATURALIST AND eBIRD RESOLVED, THE CREDIT TIER REVERSED, AND A FOURTH GATE TYPE. 2026-11-30. READ WITH THE 28 NOV TAXONOMY BELOW.
+
+**TWO OF THE FOUR "AGE TERMS NOBODY WILL STATE" ITEMS HAVE STATED THEM.**
+
+**iNATURALIST — RESOLVED from its own Terms of Use and help pages.** Available to people **at least
+13** *unless parental permission has been obtained*. **The under-13 route is DOCUMENTED: a guardian
+creates a CHILD ACCOUNT through a dedicated page, and the page verifies the parent is an adult BY
+TAKING A SMALL CARD DONATION.** Enforcement is explicit — an account found to belong to someone 12
+or younger is **indefinitely suspended** if permission is not obtained in a reasonable time.
+**SEEK** requires no registration and stores no user data; from 13 a child may optionally log into
+Seek with iNaturalist credentials. **CAVEAT: the readable terms snippet is ~3 years old — confirm
+the donation step before relying on the mechanism.**
+
+**THIS REFINES THE 28 NOV SYNTHESIS, WHICH WAS TOO BROAD.** That day's claim was that *every* route
+around an age gate surrenders attribution. **FALSE AS STATED. A guardian-created iNaturalist child
+account IS THE CHILD'S ACCOUNT** — observations carry the child's name, reach GBIF under CC BY, and
+stay attributable. **A parent-registered Zooniverse account credits the PARENT.** Same shape of
+workaround, opposite consequence.
+**THE CORRECTED QUESTION TO ASK OF ANY WORKAROUND: WHOSE NAME ENDS UP ON THE RECORD?** Not "is there
+a way in", and not "does a workaround cost something" — specifically whose name.
+
+**eBIRD — PARTIALLY RESOLVED, AND IT IS THE HARDEST RULE IN THE FILE.** eBird's **CORNELL MEDIA
+LICENSING AGREEMENT** requires anyone uploading **PHOTOS, AUDIO OR VIDEO to be 18 OR OLDER**, with
+**13–17 only with a parent's or guardian's WRITTEN CONSENT.** **This is a MEDIA rule, not a general
+account rule** — the account minimum and the rule for a plain checklist still did not surface.
+
+**THE CREDIT TIER IS THEREFORE REVERSED FOR THE YOUNGER CHILD, and this overturns what the file has
+implied since 4 Nov.** eBird held first place because an individual checklist has a published
+citation format with the observer in the author position — still true. **BUT THE PART THAT MAKES A
+RECORD VERIFIABLE TO A STRANGER (the photograph, the recording) IS THE PART GATED AT 18.**
+**SO: for the next two years, iNaturalist — not eBird — is the best attributable citizen-science
+route for the 11-year-old.** Documented under-13 route · the child's own name on the record ·
+research-grade observations reach GBIF · **licence MUST be set to CC BY at signup** because the
+default silently excludes it. Say the reversal plainly when eBird next appears.
+
+**AND A FOURTH GATE TYPE, because eBird fits none of the 28 Nov three: A GATE ON ONE *PART* OF THE
+ACTIVITY.** The four kinds now:
+1. **On the work** — JEI 13, GitHub 13, FIRST Global 14. Wait.
+2. **On the account, with a published route through** — Zooniverse (parental sign-off), iNaturalist
+   (child account), Seek (none needed), Project Euler (none needed), anonymous 中文維基百科 editing.
+3. **Nobody will state it** — now just **Foldit and Eterna**.
+4. **ON ONE PART OF THE ACTIVITY** — eBird's media uploads at 18 while the rest is unstated.
+**TYPE 4 IS THE EASIEST TO MISS, BECAUSE THE ITEM LOOKS OPEN UNTIL THE CHILD TRIES THE ONE THING
+THAT WOULD MAKE THEIR RECORD COUNT.** When checking an age rule, check it for the SPECIFIC
+CONTRIBUTION the child would make, not for the service.
+
 ### Section 6 — THE GATE TAXONOMY, AND THE ATTRIBUTION COST. Established 2026-11-28. READ WITH THE 24 NOV AGE-FLOOR NOTE.
 
 **THE QUESTION THAT REORGANISED THIS SECTION (from the 27 Nov Project Euler finding): IS THE AGE RULE
@@ -4062,6 +4119,32 @@ which is a legitimate source for this section when the record is stated factuall
 first and section 8 then takes only the reasoning shape, run on a household example. **Do NOT
 let section 8 carry the subject matter of an adult allegation to an 11-year-old; carry the
 inference.**
+
+### Section 8 — THE NEW FAMILY HAS A NAME: ENTITLEMENT. 2026-11-30.
+
+Three days into the deliberate break, the replacement thread has a clear shape and it was named to
+the family on 30 Nov:
+- **28 Nov (Everett):** should you be proud of something that came easily? — is EFFORT what makes an
+  achievement yours?
+- **29 Nov (Solzhenitsyn):** can a person who does a terrible thing be an ordinary person? — is
+  CIRCUMSTANCE what makes a wrong theirs?
+- **30 Nov (Salama):** how long must you be somewhere before you can say what it is like? — what
+  gives a person the STANDING to describe something? Move: separate DESCRIBING from KNOWING, and
+  notice confidence arrives before understanding. Trap: thinking the answer is a length of time —
+  the better question is *what changes about what you can see, and when*, including what becomes
+  INVISIBLE once you are used to it. Run it on a known place and a visited one, then ask what you
+  can no longer see about your own street.
+
+**ALL THREE ARE ABOUT ENTITLEMENT — what a person has earned the right to claim, be blamed for, or
+speak about.** That is a genuinely different register from the eleven epistemic days (17–27 Nov),
+and the email said so and said it is producing better arguments.
+**TERRITORY STILL OPEN IN THIS FAMILY:** promises and what breaks them; what a group owes a member;
+fair division; whether a rule can be unfair while being applied correctly; who owns a thing made
+from someone else's work.
+**AND THE SOURCING PATTERN HOLDING: all three came from the day's book — one from its plot, one from
+its most famous line, one from the sharpest CRITICISM of it.** That third source is the newest and
+the most reliable: a good reviewer's objection is already a philosophical question in compressed
+form. Look there first when the book itself is thin.
 
 ### Section 8 — THE RUN WAS BROKEN DELIBERATELY ON 2026-11-28, AS PROMISED
 
