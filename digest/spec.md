@@ -4498,3 +4498,32 @@ Markdown, written to `archive/<YYYY-MM-DD>.md`, and HTML for the email.
 factual claim carries a source link. Where a search turned up nothing solid,
 write "nothing new found today" — do not invent programs, deadlines, or
 prices. Fabricated application deadlines are the worst possible failure here.
+
+### STANDING RULE 8 — EVERY RESOURCE CARRIES A LINK (added 30 Nov 2026, at the family's request)
+
+This section already said "every factual claim carries a source link," and the emails have
+not been honouring it. Sonya asked for it directly on 30 Nov 2026, so it is now a rule with a
+number rather than a line in a format note.
+
+**In the email, not just the archive.** Every platform, programme, competition, camp,
+organisation, book source and challenge named gets a link: an `<a href>` in `#0b6bcb` in the
+HTML body, and a bare URL in the plain-text body. The plain-text body is a second document and
+needs its own pass — a link added only to the HTML is half the job.
+
+**THE HARD EXCEPTION, which matters more than the rule: NEVER INVENT OR GUESS A URL.**
+Link only an address from a page actually read, from a search result in that session, or
+recorded here. Where only the organisation's name is in hand — common, since roughly thirty
+primary domains are blocked from this container — **name it without a link and say in one
+clause that the address is unconfirmed.** A fabricated URL is worse than no URL.
+
+**A link is a claim, and it needs the same verification as a price.** This rule walks straight
+into the confusable-domain trap already recorded twice in this file: `eternem.app` is not
+`eternagame.org`, and `projecteuler.chat` is not `projecteuler.net`. A plausible-looking
+address that belongs to someone else is the exact failure mode, and it is worse than a missing
+link because it looks like diligence.
+
+**Record every newly confirmed address here**, so later issues do not re-verify what is
+already known. The same rule and a verified URL table run in the scholar digest
+(`digest/scholar/spec.md`), where the first application of it immediately surfaced six
+substantive findings that plain searching had missed — verifying an address means opening the
+page, and opening the page is where the conditions are.

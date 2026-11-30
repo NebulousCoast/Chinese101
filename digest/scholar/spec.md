@@ -16,6 +16,62 @@ folder. Do not merge them. Do not skip the children's digest because this one ra
 
 ---
 
+## Language: 繁體中文 (from issue 1, 30 Nov 2026)
+
+She asked for Chinese on 30 Nov, after issue 1 had already gone out in English. Issue 1 was
+re-sent the same day as 中文版, and that re-send carried a correction, so the Chinese version is
+the authoritative archive of issue 1.
+
+- **Traditional Chinese**, Taiwan usage. Section headings numbered 一、二、三…
+- **Subject:** `學術通訊 — YYYY年M月D日`.
+- **KEEP IN THE ORIGINAL:** proper nouns, institution names, scheme names in English,
+  English-language job boards, and any technical term she would type into a search box or write
+  on an application — NSTC alongside 國科會, EMI, tenure-track, PI/Co-PI, Spencer Foundation,
+  Fulbright, jobs.ac.uk, journal and book titles, form numbers such as 表I120.
+  **Translating a source name she needs to search for makes it less useful, not more.**
+- Everything else — analysis, warnings, advice, limits — in Chinese prose.
+- The children's daily digest **stays in English for now**: its sources are nearly all
+  English-language. Offered on 30 Nov; she did not take it up either way, so it stays as it is
+  until she says otherwise.
+
+## Every resource carries a link, and never a guessed one
+
+Asked for on 30 Nov 2026, in the same breath as Chinese.
+
+- Link every scheme, centre, job board and organisation named: `<a href>` in `#0b6bcb` in the
+  HTML body, bare URL in the plain-text body.
+- **NEVER INVENT OR GUESS A URL.** Link only an address from a page read or a search result in
+  that session, or one in the table below. Where only the organisation's name is in hand,
+  **name it without a link** and say in one clause that the address is unconfirmed.
+  A fabricated URL is worse than no URL, and this digest's credibility rests on the links
+  being real.
+- Worked instance, issue 1: AERA's and AILA's job-board paths were **not** linked, because the
+  exact paths were never confirmed — said so in the email rather than guessing.
+
+### Verified URL table
+
+Confirmed in-session. Re-check any entry that stops resolving; add a row whenever a new one is
+confirmed.
+
+| What | URL | Confirmed |
+|---|---|---|
+| 國科會 (NSTC) — 學術研發服務網 entered from the homepage | https://www.nstc.gov.tw | 30 Nov 2026 |
+| Spencer Foundation — Small Research Grants | https://www.spencer.org/small-research-grants | 30 Nov 2026 |
+| Fulbright Taiwan — 資深學者研究獎助金 | https://www.fulbright.org.tw/zh-hant/senior-research-award-zh/ | 30 Nov 2026 |
+| 臺師大 EMI 教學資源中心 (RCEMI) | https://rcemi.ntnu.edu.tw/ | 30 Nov 2026 |
+| 臺大雙語教育中心 (CBE) | https://cbe.ntu.edu.tw/ | 30 Nov 2026 |
+| 教育部 全國大專教師人才網 — 前台 | https://tjn.moe.edu.tw/EduJin/ | 30 Nov 2026 |
+| jobs.ac.uk | https://www.jobs.ac.uk/ | 30 Nov 2026 |
+| HigherEdJobs | https://www.higheredjobs.com/ | 30 Nov 2026 |
+| The Chronicle — jobs | https://jobs.chronicle.com/ | 30 Nov 2026 |
+| EURAXESS | https://euraxess.ec.europa.eu/ | 30 Nov 2026 |
+
+**Not yet confirmed, so not yet linked:** AERA job board path, AILA job board path, Academic
+Positions, 臺科大 EMI centre, 中興大學 EMI centre. The 全國大專教師人才網 back end
+(`tjn.moe.edu.tw/EduJinBack/`) is for institutions posting vacancies — she does not need it.
+
+---
+
 ## Who this is for, and the filters that follow from it
 
 Established by direct question on 30 Nov 2026, not inferred:
@@ -40,6 +96,19 @@ recommendation in this digest. Worked examples:
   university, never as an individual.
 - EU schemes requiring a **host employment contract**: fail on affiliation, because the
   affiliation that matters is the host's, not hers.
+
+**The Fulbright family is the standing worked example, and it got worse on closer look.** Four
+things with similar names surfaced in one batch of search results on 30 Nov:
+
+| Item | Verdict |
+|---|---|
+| 資深學者研究獎助金 / **Senior Research Award** | **Hers.** The one to apply for |
+| 博士後研究獎助金 (Experience America) | Not hers — requires a doctorate plus one year's work since |
+| fulbrightscholars.org **"Taiwan Award"**, deadline 15 Sep 2026 | **Runs the opposite way** — for US scholars coming to Taiwan |
+| Research Partnership Award (with 中央研究院) | Doctorate only, 10 months |
+
+Three of the four share a deadline month with the one that fits. **This is exactly why the
+three filters stay separate.**
 
 ### What section 3 covers, and what it does not
 
@@ -148,6 +217,13 @@ Dated. Re-verify anything older than one cycle before repeating it in an email.
   co-PI need an **earned doctorate**; must be **administered by a non-profit or public
   institution**, never paid to an individual; **up to US$50,000 over 1–5 years**; USD budget,
   English proposal.
+- Added on verification, 30 Nov: **no indirect costs may be budgeted**; projects **may not
+  exceed five years**; a PI or Co-PI **may hold only one proposal with Spencer at a time**;
+  proposals must be *research* (a programme evaluation with no significant research component
+  is ineligible); programme contact **smallgrants@spencer.org**. The official page itself
+  currently reads as closed, which corroborates the pause. Third-party pages list an
+  **15 Apr 2026** sponsor deadline for the last cycle — consistent with a pause beginning after
+  it.
 - **Limit as printed:** the readable version of the document is not freshly dated; confirm on
   spencer.org before building a timeline around June.
 
@@ -157,11 +233,36 @@ Dated. Re-verify anything older than one cycle before repeating it in an email.
 is a reason to put two dates in a calendar, not to search harder. Printed as the lead of the
 section rather than buried.
 
-**NSTC 補助科學與技術人員國外短期研究 — verified 30 Nov 2026. CLOSED; next cycle mid-2027.**
+**NSTC 補助科學與技術人員國外短期研究 — verified 30 Nov 2026, CORRECTED the same day.
+CLOSED; next cycle mid-2027.**
+
+> **CORRECTION, issued 30 Nov 2026 in the Chinese re-send of issue 1.** The English issue said
+> the next round would "open around June and close in early August 2027." **The second half was
+> wrong, and wrong in the direction that costs her time.** The current 作業要點 gives the normal
+> cycle as 約6月來函、**7月底申請截止**、11月公布核定名單. The 116年度 round's 12 August was
+> *later than the standing pattern, not the pattern itself*. Told "early August," she would have
+> lost two to three weeks. **Report the earlier of two conflicting dates and say why** — now a
+> general rule, in the standing rules above.
 
 - 116年度 round closed **115/8/12 = 12 Aug 2026**. One round per year.
-- Next: **117年度, expected to open ~June and close early August 2027, for travel in 2028.**
+- **Next: 117年度, 約6月來函, 截止 END OF JULY 2027** (not early August), 11月公布核定名單, for
+  travel in 2028. Plan to the end of July; her university's date is earlier still.
+- **Conflict, reported not resolved:** the 作業要點 says end of July; 116年度 actually closed
+  12 August. Work to the end of July — the earlier date is the safe one.
+- Legal basis, worth citing because versions are in circulation:
+  〈補助科學與技術人員國外短期研究作業要點〉, 111年10月13日科會科字第1110063980F號函修正,
+  112年5月23日科會科字第1120029834B號函再修正. Several universities host older copies.
 - Internal cutoffs ran 5–11 August against NSTC's 12th. See rule 5.
+- **THREE LEVELS OF COMMITTEE REVIEW: 系所、院、校教評會**, before 研發處 forwards the batch.
+  This is the hardest constraint in the whole item — committee calendars cannot be joined late.
+- **Application documents** include a **語言能力證明** and a **國外研究計畫書**, plus 申請書
+  (表I120, containing 計畫摘要 表I121 and 計畫說明 表I122), 個人資料表, and **at most three**
+  publications from the last five years (表I127). Neither the language certificate nor the
+  five-year publication record can be produced in the week of the deadline.
+- **During and after:** 抵達通知 filed in NSTC's 短研系統 within **two weeks** of arriving;
+  撥款 requested 3–6 weeks before the research starts; 核銷 within two months of returning.
+  **返國停留累計不得超過30日** unless NSTC specifically agrees — this shapes any mid-stay trip
+  home, and is the kind of condition that only matters once it has been broken.
 - **Eligibility: full-time status.** Anyone who previously held NSTC funding for domestic or
   overseas study must have **discharged the resulting service obligation by 31 December of the
   preceding year.** This is the condition that cannot be fixed in August, so it is the one to
@@ -180,15 +281,26 @@ section rather than buried.
 - Full timeline, which explains the year's lead: nomination follows a Board meeting, **final
   approval from the US Foreign Scholarship Board ~March** of the following year, grant may
   start **any time between 1 Aug 2027 and 31 May 2028**, ending no later than 31 Aug 2028.
+- **Eligibility, found 30 Nov and printed with its limit:** the applicant must be **serving at
+  a domestic (Taiwanese) university or research institution**, and must have held the rank of
+  **助理教授 or 助研究員 (inclusive) or above for a full three years** at the time of
+  application. Listed fields include **社會科學與教育**. *Limit as printed:* this comes from a
+  university's compiled 2025-26 獎助總覽, not the foundation's own page — she was asked to check
+  it against fulbright.org.tw.
 - **Naming trap, printed:** Fulbright Taiwan names categories by award, not by rank, and
   **there is no page called "senior scholar"**. The relevant one is the **Senior Research
   Award**. The September and October 2026 deadlines that also surface belong to the
   postdoctoral and student awards and to the awards for US citizens — a live instance of the
   three-filter rule.
 
-**NTNU EMI 教學資源中心 移地培訓 — verified 30 Nov 2026. 2026 round closed. WATCH.**
+**NTNU EMI 教學資源中心 (RCEMI) 國外移地訓練 OUTA — verified 30 Nov 2026. 2026 round closed.
+WATCH.** https://rcemi.ntnu.edu.tw/
 
-- An overseas training placement, not a fellowship, and domestic in administration.
+- An overseas training placement, not a fellowship, and domestic in administration. The centre's
+  own name for it is **國外移地訓練 OUTA** — use that, not a description.
+- The centre was established in **2022**. Its programme areas: 跨校支持系統, 教師培訓,
+  教師專業社群, 學術英語人才與領導課程, 國外移地訓練 OUTA, 成果發表, 影音資源. It has hosted an
+  international conference, *Reimagining EMI Practices*.
 - **Eligibility: currently teaching at a tertiary institution in Taiwan AND having actually
   taught EMI courses within the past five years.**
 - Printed consequence: if she has taught EMI courses this is a short funded overseas placement
@@ -269,4 +381,5 @@ listing it.
 
 | Date | Lead item | Notes |
 |---|---|---|
-| 2026-11-30 | NSTC 116年度 專題研究計畫, closing late Dec, her university's date governs | Issue 1. Sent on a Monday rather than making her wait for Thursday. Three sections. Both visiting-scholar routes reported closed with next dates. Section 3 reported honestly as not yet a list, with the collision and the source set documented. |
+| 2026-11-30 | NSTC 116年度 專題研究計畫, closing late Dec, her university's date governs | Issue 1, English. Sent on a Monday rather than making her wait for Thursday. Three sections. Both visiting-scholar routes reported closed with next dates. Section 3 reported honestly as not yet a list, with the collision and the source set documented. |
+| 2026-11-30 | Same, re-sent as 中文版 with links | She asked for Chinese and for links on every resource. The re-send **led with a correction**: the next 國外短期研究 round closes **end of July**, not early August. Verification for the links also produced the three-level 教評會 requirement, the 表I120/I127 document list, the 30-day return limit, Fulbright's three-years-at-rank condition, the reverse-direction fulbrightscholars.org "Taiwan Award", and Spencer's no-indirect-costs and one-proposal-at-a-time rules. **The link rule paid for itself on the first issue** — verifying addresses is what surfaced all of it. |
