@@ -3899,6 +3899,14 @@ REST OF THE 2026 OFFICIAL RULES: **ages 8-18 as of 1 AUGUST.** Divisions Beginne
 8-12, Junior 13-15, Senior 16-18 — so **BOTH CHILDREN HAVE A DIVISION**, true of
 very few items in this file. FREE to enter.
 
+**UPDATED 2026-12-01 — THE 2027 SEASON RESTATES THE CONDITION DIFFERENTLY. SEE the
+2026-12-01 standing-findings block at the end of this file**, which tabulates the 2026
+and 2027 wordings side by side (the 2027 one adds "who want to be part of a
+female-identified environment" and drops the explicit assigned-male-at-birth exclusion),
+and records the new global registration platform, the **CO-ED STREAM PILOT**, and the
+**11 March 2027** global registration deadline. Quote the wording for the season being
+applied for, not this one.
+
 THE 2027 CYCLE IS THIRD-PARTY ONLY — flag every figure:
 - registration reportedly OPENED 12 Oct 2026 (so possibly open now), CLOSES
   **11 Mar 2027**, final submissions 5 May 2027;
@@ -4499,6 +4507,39 @@ factual claim carries a source link. Where a search turned up nothing solid,
 write "nothing new found today" — do not invent programs, deadlines, or
 prices. Fabricated application deadlines are the worst possible failure here.
 
+### STANDING RULE 9 — PRICE AND GATE *EVERY STAGE*, AND NAME WHICH ONE HAS THE JUDGES
+
+Learned 2026-12-01, and it cost a correction about money. **The Conrad Challenge was described
+as "worldwide, free" from October until 1 December.** Conrad's own Rules and Regulations page
+(https://conrad.spacecenter.org/the-challenge/rules-and-regulations/) says:
+
+- **Activation Stage and Lean Canvas Stage: free to submit.** The claim was true of these.
+- **Innovation Stage: US$499 PER TEAM.** Never stated.
+- Space Center Houston offers **discounts and fee waivers** to qualifying students and teams, so
+  $499 is the default rather than the final figure.
+
+**ROOT CAUSE: THE FREE STAGE IS THE ENTRY, AND THE PAID STAGE IS THE ONE WITH THE JUDGES.** The
+question asked was "does it cost anything to enter," the answer was "no," and the search
+stopped there. Entering was free; reaching the thing the competition exists for was not.
+
+**This is the same shape as the gate taxonomy's fourth type, recorded 30 Nov — A GATE ON ONE
+PART OF THE ACTIVITY** (eBird's media uploads at 18 while the rest of the site is unstated).
+A fee or gate on one stage is easy to miss *precisely because the other stages are open*, and
+a true statement about the open stage reads as a statement about the whole thing. So:
+
+**For anything with stages, phases or rounds — price every stage, gate every stage, and say
+which stage has the judges.** "Free" unqualified is now a reportable omission, not a finding.
+
+**What the error cost: nothing this year, by luck.** Activation closed 29 Oct 2026, so the
+2026-27 cycle was already shut to a team that had not entered and the $499 was unreachable. It
+would have landed in the 2027-28 cycle as a surprise invoice at the moment a team had something
+working — which is the worst possible moment for it.
+
+**Weakly-sourced extra, carried as a question not a figure:** a third-party guide says
+Innovation Summit attendance costs a *further* US$499 per attendee. Few sources, unconfirmable
+on Conrad's own pages. Ask; do not budget.
+Also recorded: Innovation Stage financial aid closed 3 Dec 2026 11:59pm ET, notifications 17 Dec.
+
 ### STANDING RULE 8 — EVERY RESOURCE CARRIES A LINK (added 30 Nov 2026, at the family's request)
 
 This section already said "every factual claim carries a source link," and the emails have
@@ -4527,3 +4568,210 @@ already known. The same rule and a verified URL table run in the scholar digest
 (`digest/scholar/spec.md`), where the first application of it immediately surfaced six
 substantive findings that plain searching had missed — verifying an address means opening the
 page, and opening the page is where the conditions are.
+
+
+---
+
+## 2026-12-01 — standing findings
+
+### SELF-CORRECTION TO LEAD WITH ON 2 DEC — I CALLED A RESOLVED ITEM NEWLY RESOLVED
+
+**The 1 Dec email said Technovation's gender condition "is now RESOLVED, after sitting
+unresolved in this file for weeks." That was wrong, and the mistake is mine about my own
+records.** It was resolved on **2026-10-29** and written into this file under "Section 7
+RESOLVED 2026-10-29 — TECHNOVATION'S GENDER CONDITION, STATED". The same entry already recorded
+that BOTH CHILDREN HAVE A DIVISION. Nothing in the email's *substance* was false — the
+condition, the divisions and the zero fee all match the file — but the claim of novelty was.
+
+**ROOT CAUSE, and it is the one failure this system is explicitly built to prevent: I READ THE
+STORED TRIGGER PROMPT INSTEAD OF THIS FILE.** The prompt still carries "TECHNOVATION (8-18,
+free, gender eligibility condition unresolved — state it, never assume)" because a prompt is
+written once and this file is updated daily. The prompt's own opening says: *READ digest/spec.md
+FIRST… Where the two differ, spec.md is newer and wins.* I quoted the stale half.
+
+**THE RULE THAT FOLLOWS, and it generalises past Technovation: BEFORE WRITING "UNRESOLVED",
+"BLOCKED", "STILL UNKNOWN" OR "NOW RESOLVED" ABOUT ANY ITEM, GREP THIS FILE FOR THAT ITEM'S
+NAME.** The prompt is a backup for when the repo is unreachable; it is not a status board. Every
+status word in an email is a claim about this file's contents and has to be checked against this
+file, not recalled. A stale "unresolved" is the easiest kind of error to ship because it reads
+as diligence.
+
+### TECHNOVATION — WHAT *IS* NEW AS OF 1 DEC 2026, stripped of the false novelty
+
+The item was already resolved. These four things are genuinely new today:
+
+**1. THE 2027 WORDING DIFFERS FROM THE 2026 WORDING, and the change is substantive.**
+
+| Season | Condition as the organiser states it |
+|---|---|
+| 2026 (recorded 29 Oct) | Accepts students who identify as **female, trans, nonbinary, or gender nonconforming.** Students assigned male at birth **and** who self-identify as male cannot enter |
+| 2027 (read 1 Dec, https://technovationchallenge.org/program-overview/) | Open to **girls as well as nonbinary, gender-fluid and transgender participants who want to be part of a female-identified environment** |
+
+The 2027 formulation **adds a self-selection clause** ("who want to be part of a
+female-identified environment") and **drops the explicit assigned-male-at-birth exclusion**.
+Do not treat the two as interchangeable, and quote the season being applied for.
+
+**2. A PILOT FOR A CO-ED STREAM** — newest and least documented item; may widen eligibility
+materially. Now obstacle 4 in the audit, unblocked by one email.
+
+**3. A NEW GLOBAL REGISTRATION PLATFORM** for the 2027 season.
+
+**4. The division bands are now pinned to AGE ON 1 AUGUST 2027:** Beginner **8–12**, Junior
+**13–15**, Senior **16–18**. The 11-year-old is a **Beginner** this coming season, the elder
+child Junior or Senior. **Both children have a division** — already known since 29 Oct, so
+state it as standing fact, not as a discovery.
+
+**STATE THE CONDITION, NEVER EVALUATE IT.** Neither child's gender has ever been stated to this
+digest. Give the organiser's wording for the relevant season and let the family decide.
+
+**Two changes for the 2027 season, both from official pages:** a **new global registration
+platform**, and **a pilot for a CO-ED STREAM**. The co-ed pilot is the newest and least
+documented thing here and could widen eligibility materially — it is now obstacle 4 in the
+audit, unblocked by one email.
+
+**DATE CONFLICT, reported not picked.** An official page says registration runs October to
+**11 MARCH 2027**. Toronto's chapter says the season opens on the new platform 29 October. A
+third-party summary says **12 October in its prose and 11 October in its own table** — an
+internal contradiction inside one page, which is all that source is worth. Waterloo's chapter
+closes 10 Feb 2027. **Trust 11 March as the global deadline; assume any chapter is earlier.**
+Eligibility is by citizenship or residency; "all countries eligible" is third-party and
+unconfirmed on an official page.
+
+### AMC 8: 九九文教 RUNS TWO DIFFERENT COMPETITIONS CALLED "AMC", AND THE FEE IS THE SAME
+
+The third confusable-source trap in this file, and **the first where the confusion sits inside a
+single legitimate organisation** rather than between a real site and a fake one.
+
+| | Organiser | 九九文教's role | Shape |
+|---|---|---|---|
+| **全美中學數學分級能力測驗** | Mathematical Association of America's AMC programme | Taiwan 承辦單位 | AMC 8/10/12; leads to AIME; exam 2027年1月22日(五) |
+| **澳洲AMC（澳洲數學分級能力測驗）** | Australian Mathematics Trust | co-administers with 學習成就測驗協會 | Levels J/I/S; different season; aimed at mathematical thinking rather than selection |
+
+**WHY THIS IS DANGEROUS AND NOT MERELY UNTIDY: the 2025 澳洲AMC registration fee was ALSO 700元**,
+and a 簡章 surfaced on 1 Dec carries a payment deadline of **9月30日**. Same foundation, same
+acronym, same price, different competition, different calendar. **If a search returns "AMC,
+九九文教, 700元, September," it may be the Australian test.**
+
+**THE TEST: check the full Chinese name, never the acronym.** 全美 = American, 澳洲 = Australian.
+This also means the NT$700 figure this file carried for the AMC 8 is doubly unsafe — it was last
+year's, and the same number belongs to a different competition.
+
+Registration mechanics recorded for when the 2027 window opens: 個別報名 runs 線上報名 →
+列印繳費單 → 繳費; (中)低收入戶 applicants register online first, then send documents by fax or
+email, with limited places; group registration goes to amc@99cef.org.tw. The 2027 fee, exact
+window and grade rule remain **unpublished** as of 1 Dec — 預計十二月開放, so watch this month.
+
+### CS50x's FREE CERTIFICATE: TWO CONDITIONS THAT BELONG BESIDE IT
+
+Harvard's own FAQ (https://cs50.harvard.edu/x/faqs/) sharpens the counterexample this file has
+leaned on since October:
+
+1. **Registration with edX is required either way**, free or verified. "Free" does not mean
+   "no third-party sign-up," and for a family in Taiwan an account requirement is never
+   automatically neutral (cf. Khanmigo).
+2. **In Harvard's own words, neither the free nor the verified certificate is an accredited
+   academic offering** from Harvard or any affiliate; both are offered for self-educational and
+   vocational purposes.
+
+**The honest line, now fixed: CS50x gives a real, free, checkable record that work was completed
+and assessed — and it is not academic credit, by Harvard's own statement.** For a homeschool
+portfolio that is still worth a great deal; it is not a qualification. The three-counterexample
+framing (CS50x, Exercism, freeCodeCamp) survives, but "a free certificate" must never again be
+written without "not accredited."
+
+### A MOVING ATTRIBUTION, THE SECOND INSTANCE — AND NOW A PATTERN, NOT AN ACCIDENT
+
+On 25 Nov a praise quote for Werth was attributed to *Science* in one search and the *New York
+Times* in another; it was printed with no attribution. On 1 Dec the same thing happened to
+Dobraszczyk: the "compelling lists" phrase appeared as **Andrew Robinson's Nature review** on a
+publisher-hosted page in one search and as **Tim Waterman's cover blurb** in the next.
+
+**Twice is a pattern. The common factor both times was a PUBLISHER-HOSTED PAGE**, which is where
+a real review's words and a commissioned blurb sit in the same typeface. The rule, now general:
+**a quote read from a publisher's page carries no attribution until a second, non-publisher
+source agrees on who said it** — and where the attribution moves between readings, print the
+movement rather than either candidate.
+
+### STANDING RULE 8 IN PRACTICE, FIRST FULL DAY
+
+Applied across a whole digest for the first time on 1 Dec, and it behaved as intended:
+
+- **It forced a refusal.** Exercism and freeCodeCamp were named **without links**, because
+  neither address could be confirmed from a page or search result that day. Said so in the
+  email. Looking pedantic is the correct trade against printing a plausible URL belonging to
+  someone else.
+- **It produced findings.** Verifying CS50x's address meant opening Harvard's FAQ, which is
+  where the "not accredited" condition was sitting. **Verifying an address means opening the
+  page, and opening the page is where the conditions are** — the same thing that happened in
+  the scholar digest the day before, where the rule immediately surfaced six substantive
+  findings.
+- **Addresses confirmed 1 Dec**, now reusable without re-verification:
+  `conrad.spacecenter.org/the-challenge/rules-and-regulations/`, `cs50.harvard.edu/x/`,
+  `cs50.harvard.edu/x/faqs/`, `technovationchallenge.org/program-overview/`,
+  `johnlockeinstitute.com/essay-competition`, `reaktionbooks.co.uk/work/the-matter-of-architecture`,
+  `morningstaronline.co.uk/article/towards-ecological-architecture`.
+- **Still unconfirmed, so still unlinked:** Exercism, freeCodeCamp.
+
+### ADVENT OF CODE 2026: WHAT IS CONFIRMABLE AND WHAT IS NOT
+
+adventofcode.com does not load from this container, so the file must not state the 2026 shape as
+fact. What is known: the **2025** edition was cut from 25 puzzles to **twelve**, running 1–12
+December, and Wastl's October 2025 announcement framed that as applying **going forward**, along
+with removal of the global leaderboard. A 2026 recap says the event returns in December 2026 but
+**does not state the day count**.
+
+So the line to use: **expect twelve days, 1–12 December, private leaderboards only — and say
+that today's page is the authority.** The 2026 specifics have never been read here.
+
+### JOHN LOCKE 2027: THE AGGREGATOR PATTERN, NAMED
+
+The 2027 cycle is **unannounced**; johnlockeinstitute.com/essay-competition still showed the
+2026 prize on 1 Dec and stated 2026 registration closed. The 2026 cycle opened registration
+**2 February**, so watch early February and treat "late April" estimates as noise.
+
+**A content-farm pattern worth naming, because it is subtler than the usual kind:** one
+aggregator's page says *"the first announced question for each category in 2027 is shown above"*
+— and then lists **no 2027 questions**. **A page that claims to answer your question and then
+does not is a worse source than one that says it does not know**, because the claim survives in
+a search snippet while the absence does not. Companion to the 27 Nov rule that a page answering
+your exact question in exact numbers deserves more suspicion, not less.
+
+### THE OBSTACLES AUDIT, AS OF 1 DEC
+
+1. **RSI's Taiwan partner — unidentified, and the deadline is 11 Dec.** TEN DAYS. One email to
+   CEE. The highest-value unknown in the file for weeks and now also the most urgent.
+2. **Teammates** — recurring, and the only obstacle no institution controls. Four real routes
+   (自學 and 共學團體 networks; the UT department asked for STUDENTS; the Ethics Olympiad's
+   homeschool permission; the World Scholar's Cup's independent teams). Never recommend paying a
+   consultant.
+3. **Ethics Olympiad's Taiwan status and 2027 price** — blocked six weeks. One email to
+   admin@ethicsolympiad.org.
+4. **Technovation's co-ed pilot** — NEW 1 Dec, undocumented, may widen eligibility. One email.
+5. **AMC 8's 2027 fee and window** — unpublished, and now doubly unsafe to guess (see the
+   澳洲AMC trap). Blocked by nobody: watch 99cef.org.tw this month.
+6. **MOE olympiad pipeline** — genuinely requires the 縣市主管機關. A phone call, now rather than
+   during a selection round.
+
+### INDEX 4 QUEUE AFTER 1 DEC
+
+**USED 1 Dec: _The Matter of Architecture_ (Dobraszczyk)** — fifth consecutive turn filled from
+the queue in order. **FIVE NAMED UNUSED TITLES REMAIN:** _Darwin_ (Browne), _The Book of Clouds_
+(Levizzani), _When the Forest Breathes_ (Simard), _The Unconscious_ (Melechi), _The Dark
+Frontier_ (Marlow).
+
+**REPLENISHMENT ATTEMPTED AND ONLY PARTLY SUCCEEDED — recorded honestly.** The rule says extract
+one new installment on the turn that draws from the queue. The target was the **26/27 Oct
+single full review, "Women might have invented language — but not alone"**, whose book was never
+named in the listing. Searching for it did not surface the Nature review itself, so the title is
+**NOT CONFIRMED**. Two **CANDIDATES** only, neither verified as the reviewed book:
+
+- **_The Revolutionary Origins of Language_ — Jerome Lewis and Chris Knight** (Yale UP,
+  17 Nov 2026). UCL announcement: https://www.ucl.ac.uk/social-historical-sciences/news/ucl-anthropologists-launch-new-book-exploring-revolutionary-origins-language
+  Thematically exact — coalitions of women using laughter, song and dance to constrain male
+  violence. But a 26 Oct review of a 17 Nov book is possible, not established.
+- **_The Origin of Language_ — Madeleine Beekman.** Reviewed somewhere reachable; relation to the
+  Nature piece unknown.
+
+**Do not promote either to the queue until the review is read and the book named.** The queue
+therefore went out at five rather than growing, and the next index-4 turn should try the **9 Oct
+big-tech installment** instead.
