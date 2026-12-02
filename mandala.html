@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>My Mandala Chart</title>
 <style>
-  :root{
+  :root{ color-scheme: light;
     --bg:#fff7ec; --card:#fff; --ink:#2d2a26; --muted:#8a7a66;
     --accent:#ff8a3d; --accent-dark:#e96f1f; --good:#36b37e; --bad:#ef5b5b;
     --soft:#ffe3c7; --line:#f0d9bf; --gold:#f2b705;
@@ -274,7 +274,83 @@ function load() {
   return blankState();
 }
 let S = load();
-function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  if (cloud && cloudReady) { clearTimeout(save.t); save.t = setTimeout(pushCloud, 500); }
+}
+
+/* ---------- cloud sync (when opened as a claude.ai artifact) ----------
+   Core settings live in one doc; daily logs are split by month so no
+   document grows too big. Falls back to this-device-only storage. */
+let cloud = null, cloudReady = false, syncState = "local";
+const lastSent = {}, chains = {};
+function writeDoc(path, body) {
+  const js = JSON.stringify(body);
+  if (lastSent[path] === js) return;
+  lastSent[path] = js;
+  chains[path] = (chains[path] || Promise.resolve())
+    .then(() => cloud.doc(path).set({json: js}))
+    .then(() => { syncState = "cloud"; })
+    .catch(e => { lastSent[path] = null; syncState = "error"; console.warn("sync failed", e); });
+}
+function pushCloud() {
+  if (!cloud) return;
+  const {log, ...core} = S, months = {};
+  for (const d in log) (months[d.slice(0, 7)] ||= {})[d] = log[d];
+  writeDoc("tracker/core", core);
+  for (const m in months) writeDoc("logs/" + m, months[m]);
+}
+function wipeCloudLogs() {
+  if (!cloud) return;
+  Object.keys(lastSent).filter(p => p.startsWith("logs/")).forEach(p => {
+    delete lastSent[p]; chains[p] = (chains[p] || Promise.resolve()).then(() => cloud.doc(p).delete()).catch(() => {});
+  });
+}
+async function initCloud() {
+  if (!window.claude || !window.claude.use) return;
+  let db = null; try { db = await window.claude.use("db"); } catch (e) {}
+  if (!db) return;
+  cloud = db; syncState = "loading";
+  let core, logs, gotCore = false, gotLogs = false;
+  const timer = setTimeout(() => { if (!cloudReady) syncState = "offline"; }, 10000);
+  const apply = () => {
+    if (!gotCore || !gotLogs) return;
+    if (!cloudReady) {
+      cloudReady = true; clearTimeout(timer); syncState = "cloud";
+      if (core == null) { if (S.setupDone || S.name || S.goal) pushCloud(); return; }
+    }
+    if (core == null) return;
+    lastSent["tracker/core"] = core;
+    for (const m in logs) lastSent["logs/" + m] = logs[m];
+    if (!$("#wizard").classList.contains("hide") && S.setupDone) return; // don't disturb editing
+    let remote;
+    try { remote = Object.assign(blankState(), JSON.parse(core)); remote.log = {};
+      for (const m in logs) Object.assign(remote.log, JSON.parse(logs[m])); } catch (e) { return; }
+    if (JSON.stringify(remote) === JSON.stringify(S)) return;
+    S = remote; try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    if (!S.setupDone) { if ($("#wizard").classList.contains("hide")) openWizard(0); }
+    else { showWizard(false); render(); }
+  };
+  const fail = e => { clearTimeout(timer); syncState = "error"; console.warn(e); };
+  db.doc("tracker/core").onSnapshot(snap => {
+    if (snap.metadata.hasPendingWrites) return;
+    core = snap.exists ? snap.data().json : null; gotCore = true; apply();
+  }, fail);
+  db.collection("logs").onSnapshot(q => {
+    if (q.metadata.hasPendingWrites) return;
+    logs = {}; q.docs.forEach(d => { logs[d.id] = d.data().json; }); gotLogs = true; apply();
+  }, fail);
+}
+async function offerFile(filename, data, mime) {
+  if (window.claude && window.claude.use) {
+    let dl = null; try { dl = await window.claude.use("downloads"); } catch (e) {}
+    if (!dl) { toast("Saving files isn't available here"); return false; }
+    try { await dl.save({filename, data}); return true; } catch (e) { toast("File not saved"); return false; }
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([data], {type: mime})); a.download = filename; a.click();
+  return true;
+}
 
 /* ---------- core model ---------- */
 function acts() {
@@ -1022,7 +1098,10 @@ function parentPanel() {
       <label class="btn ghost sm">⬆️ Import<input type="file" id="imp" accept="application/json" hidden></label>
       <button class="btn ghost sm" id="chPin">Change PIN</button>
       <button class="btn ghost sm" id="reset" style="color:var(--bad)">Reset everything</button></div>
-    <p class="small muted">Progress is saved only in this browser on this device. Export a backup now and then.</p>
+    <p class="small muted">${({cloud: "☁️ Progress syncs to your Claude account, so it's the same on every device where you're signed in.",
+      loading: "☁️ Connecting to your Claude account…", offline: "⚠️ Can't reach your Claude account right now. Changes are kept on this device.",
+      error: "⚠️ Online saving failed. Changes are kept on this device. Export a backup to be safe."})[syncState] ||
+      "Progress is saved only in this browser on this device. Export a backup now and then."}</p>
     <div style="text-align:right;margin-top:12px"><button class="btn" data-close>Done</button></div>`;
   const close = modal(html(), mount);
   function mount(m, closeFn) {
@@ -1044,17 +1123,18 @@ function parentPanel() {
         if (!("Notification" in window)) return toast("This browser doesn't support alerts");
         const p = await Notification.requestPermission(); toast(p === "granted" ? "🔔 Alerts on (while page is open)" : "Alerts blocked");
       };
-      m.querySelector("#exp").onclick = () => {
-        const blob = new Blob([JSON.stringify(S, null, 1)], {type: "application/json"});
-        const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `mandala-backup-${today()}.json`; a.click();
+      m.querySelector("#exp").onclick = async () => {
+        if (await offerFile(`mandala-backup-${today()}.json`, JSON.stringify(S, null, 1), "application/json")) toast("Backup saved ✓");
       };
       m.querySelector("#imp").onchange = e => {
         const f = e.target.files[0]; if (!f) return;
-        f.text().then(t => { try { const d = JSON.parse(t); if (!d.pillars) throw 0; S = Object.assign(blankState(), d); save(); toast("Backup restored ✓"); closeFn(); boot(); } catch (_) { toast("That file didn't work"); } });
+        f.text().then(t => { try { const d = JSON.parse(t); if (!d.pillars) throw 0; wipeCloudLogs(); S = Object.assign(blankState(), d); save(); toast("Backup restored ✓"); closeFn(); boot(); } catch (_) { toast("That file didn't work"); } });
       };
       m.querySelector("#chPin").onclick = () => { S.pin = ""; save(); closeFn(); $("#parentBtn").click(); };
       m.querySelector("#reset").onclick = () => {
-        if (confirm("Erase the whole chart, history, coins and badges? This can't be undone.")) { S = blankState(); save(); closeFn(); boot(); }
+        const b = m.querySelector("#reset");
+        if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = "Tap again to erase EVERYTHING"; b.style.background = "#ffecec"; return; }
+        wipeCloudLogs(); S = blankState(); save(); closeFn(); boot();
       };
     }
     m.querySelectorAll("[data-close]").forEach(b => b.onclick = () => { closeFn(); render(); });
@@ -1072,9 +1152,7 @@ function downloadICS() {
     "DESCRIPTION:Tick off today's actions and keep your streak alive 🔥",
     "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Mandala check-in time!","TRIGGER:PT0M","END:VALARM",
     "END:VEVENT","END:VCALENDAR"].join("\r\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([ics], {type: "text/calendar"})); a.download = "mandala-reminder.ics"; a.click();
-  toast("📅 Open the file to add the daily reminder");
+  offerFile("mandala-reminder.ics", ics, "text/calendar").then(ok => { if (ok) toast("📅 Open the file to add the daily reminder"); });
 }
 function reminderTick() {
   if (!S.setupDone) return;
@@ -1095,6 +1173,7 @@ function boot() {
 document.addEventListener("visibilitychange", () => { if (!document.hidden && S.setupDone) { viewDay = today(); render(); } });
 setInterval(reminderTick, 60000);
 boot();
+initCloud();
 </script>
 </body>
 </html>
