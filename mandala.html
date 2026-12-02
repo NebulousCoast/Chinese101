@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>My Mandala Chart</title>
+<style>
+  :root{
+    --bg:#fff7ec; --card:#fff; --ink:#2d2a26; --muted:#8a7a66;
+    --accent:#ff8a3d; --accent-dark:#e96f1f; --good:#36b37e; --bad:#ef5b5b;
+    --soft:#ffe3c7; --line:#f0d9bf; --gold:#f2b705;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:"Nunito","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    background:radial-gradient(circle at 20% -10%,#ffe9d2,var(--bg)) fixed;color:var(--ink);min-height:100vh;
+    padding:12px 16px 90px}
+  .wrap{max-width:680px;margin:0 auto}
+  button{font:inherit;cursor:pointer}
+  input,textarea,select{font:inherit;color:inherit}
+  h1,h2,h3{margin:0}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:12px 0;
+    box-shadow:0 8px 20px -16px #c9864a}
+  .muted{color:var(--muted)}
+  .small{font-size:.82rem}
+  .row{display:flex;gap:8px;align-items:center}
+  .between{justify-content:space-between}
+  .wrapflex{flex-wrap:wrap}
+  .btn{border:none;border-radius:14px;padding:11px 18px;font-weight:800;color:#fff;
+    background:linear-gradient(135deg,var(--accent),#ffb066);box-shadow:0 6px 14px -8px var(--accent-dark)}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .btn.ghost{background:#fff;color:#a9826a;border:1px solid var(--line);box-shadow:none}
+  .btn.green{background:linear-gradient(135deg,#2fa56f,#5cd69a)}
+  .btn.sm{padding:6px 12px;font-size:.85rem;border-radius:10px}
+  .chip{display:inline-block;border:1px dashed var(--accent);color:var(--accent-dark);background:#fff8f1;
+    border-radius:99px;padding:4px 11px;margin:3px 4px 3px 0;font-size:.82rem;cursor:pointer}
+  .chip:hover{background:var(--soft)}
+  .field{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:#fffdf9;outline:none}
+  .field:focus{border-color:var(--accent)}
+  label.q{display:block;font-weight:800;margin:14px 0 6px}
+  .hint{font-size:.8rem;margin-top:3px;min-height:1em}
+  .hint.warn{color:#c76a12}.hint.ok{color:var(--good)}
+
+  /* header */
+  header{display:flex;align-items:center;justify-content:space-between;gap:8px}
+  header h1{font-size:1.25rem}
+  .pills{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .pill{background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-weight:800;font-size:.85rem;white-space:nowrap}
+  .gear{background:none;border:none;font-size:1.2rem;padding:2px 4px}
+
+  /* progress */
+  .bar{height:16px;background:var(--soft);border-radius:99px;overflow:hidden;position:relative}
+  .bar>i{display:block;height:100%;width:0;border-radius:99px;
+    background:linear-gradient(90deg,var(--accent),#ffc14d);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .bar.green>i{background:linear-gradient(90deg,#2fa56f,#7be3ad)}
+  .bar.thin{height:9px}
+  .bar .mark{position:absolute;top:0;bottom:0;width:2px;background:#fff;opacity:.9}
+  .nudge{border-radius:14px;padding:10px 12px;font-weight:700;background:#fff3e2;border:1px solid #ffd5a8;margin-bottom:10px}
+  .nudge.done{background:#e8f8ef;border-color:#a9e3c3;color:#1f7a50}
+  .nudge.late{background:#ffecec;border-color:#f5b3b3;color:#a63b3b}
+
+  /* today list */
+  .daytabs{display:flex;gap:6px}
+  .daytabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:700;color:#a9826a}
+  .daytabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .group h3{font-size:.95rem;margin:12px 0 6px;display:flex;align-items:center;gap:6px}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:0 0 auto}
+  .task{display:flex;align-items:center;gap:10px;padding:10px 12px;border:2px solid var(--line);border-radius:14px;
+    background:#fff;margin:6px 0;cursor:pointer;user-select:none;transition:transform .08s,background .2s}
+  .task:active{transform:scale(.98)}
+  .task .box{width:28px;height:28px;border-radius:9px;border:2.5px solid #d9c3a8;display:flex;align-items:center;
+    justify-content:center;font-size:1rem;flex:0 0 auto;color:#fff;transition:all .2s}
+  .task.done{background:#f0fbf5;border-color:#a9e3c3}
+  .task.done .box{background:var(--good);border-color:var(--good)}
+  .task.done .txt{text-decoration:line-through;color:#7aa68e}
+  .task .txt{flex:1;font-weight:700}
+  .task .tag{font-size:.72rem;color:var(--muted);white-space:nowrap}
+  .task .plus{font-size:.75rem;font-weight:800;color:var(--gold)}
+
+  /* tabs nav */
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#fffaf3;border-top:1px solid var(--line);
+    display:flex;justify-content:center;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
+  nav.tabs .in{display:flex;max-width:680px;width:100%}
+  nav.tabs button{flex:1;background:none;border:none;padding:8px 2px 10px;font-size:.72rem;font-weight:800;color:#b49a7e}
+  nav.tabs button b{display:block;font-size:1.35rem;line-height:1.2}
+  nav.tabs button.on{color:var(--accent-dark)}
+
+  /* mandala */
+  .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+  .blk{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;border-radius:8px;padding:2px;cursor:pointer}
+  .blk.sel{outline:3px solid var(--ink)}
+  .cell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:5px;
+    font-size:clamp(6.5px,1.75vw,10.5px);line-height:1.08;padding:2px;overflow:hidden;word-break:break-word;
+    background:#fff;border:1px solid #f1e4d2}
+  .cell.empty{background:repeating-linear-gradient(45deg,#fffaf4,#fffaf4 4px,#fbefe0 4px,#fbefe0 8px);color:#c9b49a}
+  .cell.pil{color:#fff;font-weight:800}
+  .cell.goal{background:linear-gradient(135deg,#2d2a26,#5b4a39);color:#ffd977;font-weight:900}
+  .zoom{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+  .zoom .cell{font-size:.8rem;border-radius:12px;padding:6px;cursor:pointer;flex-direction:column;gap:3px}
+  .zoom .cell small{font-size:.66rem;opacity:.8}
+  .legend{display:flex;align-items:center;gap:6px;font-size:.72rem;color:var(--muted);margin-top:8px}
+  .legend span{width:18px;height:12px;border-radius:3px;display:inline-block;border:1px solid #eee}
+
+  /* progress page */
+  .pbar-row{margin:9px 0}
+  .pbar-row .lbl{display:flex;justify-content:space-between;font-size:.86rem;font-weight:700;margin-bottom:3px}
+  .heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .heat div{aspect-ratio:1;border-radius:6px;font-size:.66rem;display:flex;align-items:center;justify-content:center;color:#8a7a66;background:#f6ede1}
+  .heat .hd{background:none;font-weight:800;aspect-ratio:auto}
+  .heat .today{outline:2px solid var(--ink)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+  .stats div{background:#fff8f1;border-radius:12px;padding:8px 4px}
+  .stats b{display:block;font-size:1.35rem}
+  .badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+  .badge{text-align:center;border:1px solid var(--line);border-radius:14px;padding:8px 4px;background:#fff}
+  .badge .i{font-size:1.8rem}
+  .badge .n{font-weight:800;font-size:.78rem}
+  .badge .d{font-size:.66rem;color:var(--muted)}
+  .badge.locked{filter:grayscale(1);opacity:.45}
+
+  /* rewards */
+  .coinbig{font-size:2.2rem;font-weight:900}
+  .reward{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;margin:8px 0;background:#fff}
+  .reward .ic{font-size:1.8rem}
+  .reward .body{flex:1}
+  .reward .nm{font-weight:800}
+
+  /* modal, toast, confetti */
+  .modal-bg{position:fixed;inset:0;background:rgba(45,42,38,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50;padding:12px}
+  .modal{background:#fff;border-radius:20px;padding:18px;width:100%;max-width:520px;max-height:88vh;overflow:auto;
+    animation:up .25s ease-out}
+  @media(min-width:600px){.modal-bg{align-items:center}}
+  @keyframes up{from{transform:translateY(30px);opacity:0}}
+  .toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;
+    border-radius:99px;font-weight:800;z-index:60;font-size:.9rem;animation:up .25s;max-width:92vw;text-align:center}
+  .conf{position:fixed;top:-12px;width:9px;height:14px;z-index:70;pointer-events:none;animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+  .mood button{font-size:1.6rem;background:none;border:2px solid transparent;border-radius:12px;padding:2px 5px}
+  .mood button.on{border-color:var(--accent);background:#fff3e2}
+
+  /* wizard */
+  .steps{display:flex;gap:5px;margin:8px 0 2px}
+  .steps i{flex:1;height:6px;border-radius:9px;background:var(--soft)}
+  .steps i.on{background:var(--accent)}
+  .story{background:#fff8ef;border-left:4px solid var(--accent);padding:10px 12px;border-radius:10px;font-size:.92rem}
+  .pcard{border:2px solid var(--line);border-radius:14px;padding:10px;margin:8px 0;background:#fff}
+  .pcard .top{display:flex;gap:8px;align-items:center}
+  .pcard .emo{width:48px;text-align:center;font-size:1.3rem;padding:6px 2px}
+  .qbox{font-size:.84rem;color:#7a6a55;margin:6px 0 2px}
+  .arow{display:flex;gap:6px;margin-top:8px}
+  .arow input{flex:1;min-width:0}
+  .arow select{border:2px solid var(--line);border-radius:12px;background:#fffdf9;padding:0 4px;max-width:118px;font-size:.8rem}
+  .tip{background:#eef7ff;border:1px solid #cfe5fb;border-radius:12px;padding:8px 10px;font-size:.84rem;margin:8px 0}
+  .load{position:sticky;bottom:0;background:#fffaf3;border-top:1px solid var(--line);padding:8px 0 0;margin-top:10px}
+  .checklist label{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font-size:.9rem}
+  .hide{display:none !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="wizard" class="hide"></div>
+  <div id="app" class="hide">
+    <header>
+      <div>
+        <h1 id="hello">My Mandala</h1>
+        <div class="small muted" id="levelLine"></div>
+      </div>
+      <div class="pills">
+        <span class="pill" id="pStreak" title="Streak">🔥 0</span>
+        <span class="pill" id="pCoins" title="Coins">🪙 0</span>
+        <button class="gear" id="parentBtn" title="Parent zone" aria-label="Parent zone">⚙️</button>
+      </div>
+    </header>
+    <section id="tab-today"></section>
+    <section id="tab-chart" class="hide"></section>
+    <section id="tab-progress" class="hide"></section>
+    <section id="tab-rewards" class="hide"></section>
+  </div>
+</div>
+<nav class="tabs hide" id="nav"><div class="in">
+  <button data-tab="today" class="on"><b>✅</b>Today</button>
+  <button data-tab="chart"><b>🪷</b>My Chart</button>
+  <button data-tab="progress"><b>📈</b>Progress</button>
+  <button data-tab="rewards"><b>🎁</b>Rewards</button>
+</div></nav>
+
+<script>
+/* =========================================================
+   Mandala Chart Tracker — inspired by the 9x9 "Mandalart"
+   goal chart Shohei Ohtani made in high school.
+   Everything is saved in this browser (localStorage).
+   ========================================================= */
+const KEY = "mandala_tracker_v1";
+const COLORS = ["#ff8a3d","#36b37e","#4ea8ff","#a86bff","#e0a800","#ef5b5b","#14b8a6","#ec4899"];
+// order of the 8 cells around a centre in a 3x3 (index in 0..8, skipping 4)
+const RING = [0,1,2,5,8,7,6,3];
+
+const GUIDE = [
+  {icon:"🎯",name:"Skills",q:"What is the #1 skill you need to get better at for your dream?",
+   ex:["Core skill","Technique","Speed","Accuracy"],
+   acts:["Practice the main skill 15 min","Work on my weakest move 10 times","Watch 1 how-to video and copy it","Time myself and beat my record"]},
+  {icon:"💪",name:"Body",q:"What does your body need to be strong, healthy and full of energy?",
+   ex:["Strong body","Sleep & food","Energy"],
+   acts:["In bed by 9:30 pm","Eat a fruit or veggie at every meal","20 push-ups","Drink 6 cups of water","Stretch for 5 minutes","Play outside 30 minutes"]},
+  {icon:"🧠",name:"Mind",q:"How will you stay focused and calm, and keep going when it gets hard?",
+   ex:["Focus","Calm mind","Never give up"],
+   acts:["3 deep breaths before I start","Tablet away while I practice","Say \"not yet\" instead of \"I can't\"","Write 1 thing I'm proud of"]},
+  {icon:"📚",name:"Learning",q:"What do you need to learn or study to get there?",
+   ex:["Reading","Know the rules","Study smart"],
+   acts:["Read for 20 minutes","Ask one question in class","Homework before screens","Learn 5 new words"]},
+  {icon:"⏰",name:"Habits",q:"What routine will make you practice, even when nobody reminds you?",
+   ex:["Daily routine","Organized","Time master"],
+   acts:["Pack my bag the night before","Make my bed","Check this chart before dinner","Practice at the same time every day"]},
+  {icon:"💛",name:"Character",q:"What kind of person do you want to be while you chase your dream?",
+   ex:["Kind","Honest","Good teammate"],
+   acts:["Say thank you to someone","Tell the truth even when it's hard","Cheer for a friend","Clean up without being asked"]},
+  {icon:"🍀",name:"Luck",q:"Ohtani picked up trash to \"collect luck\". What good deeds could bring YOU luck?",
+   ex:["Luck","Good deeds","Good vibes"],
+   acts:["Pick up 1 piece of trash","Greet people with a smile","Help at home for 10 minutes","Say something nice to my family"]},
+  {icon:"🤝",name:"Helpers",q:"Who can help you, and how can you help them back?",
+   ex:["Team","Family & coach","Friends"],
+   acts:["Ask a parent or coach for 1 tip","Practice with a friend","Teach someone what I learned","Tell my family about my progress"]}
+];
+const DREAM_EX = ["Make the school basketball team","Read 40 books this year","Type 40 words a minute in Chinese",
+  "Get my next karate belt","Run a 5K without stopping","Win a prize at the science fair","Play a full song on piano"];
+const REFLECT = [
+  "What's one thing you did today that future-you will thank you for?",
+  "What was tricky today? What will you try differently tomorrow?",
+  "Who helped you today, or who did you help?",
+  "What are you proud of today, even if it's small?",
+  "Which action felt easiest? Which felt hardest?",
+  "If your dream could talk, what would it say to you today?",
+  "What did you learn today that you didn't know yesterday?",
+  "When did you feel like giving up? What did you do?",
+  "What's one tiny thing that would make tomorrow better?",
+  "How did you collect some luck today? 🍀",
+  "What would Ohtani say if he saw your chart today?",
+  "Rate your effort today from 1 to 5. Why that number?"
+];
+const LEVELS = [[0,"Rookie","🐣"],[100,"Trainee","🌱"],[300,"Rising Star","✨"],[600,"Varsity","🎽"],
+  [1000,"All-Star","⭐"],[1600,"MVP","🏅"],[2500,"Champion","🏆"],[4000,"Legend","🐉"],[6000,"Hall of Fame","👑"]];
+const DEFAULT_REWARDS = [
+  {id:"r1",icon:"🎮",name:"15 min extra screen time",cost:60},
+  {id:"r2",icon:"🍕",name:"Pick what's for dinner",cost:120},
+  {id:"r3",icon:"🌙",name:"Stay up 20 min later",cost:150},
+  {id:"r4",icon:"🎳",name:"Choose the weekend activity",cost:300},
+  {id:"r5",icon:"📖",name:"A new book or small toy",cost:600},
+  {id:"r6",icon:"🎢",name:"Big outing of my choice",cost:1500}
+];
+
+/* ---------- utils ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const uid = () => Math.random().toString(36).slice(2, 9);
+const pad = n => String(n).padStart(2, "0");
+const dk = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const parseK = k => { const [y, m, d] = k.split("-").map(Number); return new Date(y, m - 1, d); };
+const addD = (k, n) => { const d = parseK(k); d.setDate(d.getDate() + n); return dk(d); };
+const today = () => dk(new Date());
+const monday = k => { const d = parseK(k); d.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return dk(d); };
+const daysBetween = (a, b) => Math.round((parseK(b) - parseK(a)) / 864e5);
+
+/* ---------- state ---------- */
+function blankState() {
+  return {
+    v: 1, name: "", goal: "", measure: "", why: "", createdAt: today(), setupDone: false,
+    pillars: GUIDE.map(g => ({ title: "", icon: g.icon, actions: Array.from({length: 8}, () => ({id: uid(), text: "", freq: "weekly", times: 3})) })),
+    log: {}, onceDone: {}, badges: {}, reviews: [], bonus: [], redeemed: [],
+    rewards: DEFAULT_REWARDS.map(r => ({...r})), pin: "", remindAt: "19:00", lastNotified: ""
+  };
+}
+function load() {
+  try { const raw = localStorage.getItem(KEY); if (raw) return Object.assign(blankState(), JSON.parse(raw)); } catch (e) {}
+  return blankState();
+}
+let S = load();
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+/* ---------- core model ---------- */
+function acts() {
+  const out = [];
+  S.pillars.forEach((p, pi) => p.actions.forEach((a, ai) => { if (a.text.trim()) out.push({...a, pi, ai}); }));
+  return out;
+}
+const activePillars = () => S.pillars.map((p, i) => i).filter(i => S.pillars[i].title.trim());
+const L = day => S.log[day] || {done: []};
+const doneOn = (day, id) => L(day).done.includes(id);
+function weekCount(id, day, inclusive) {
+  let c = 0; const m = monday(day);
+  for (let d = m; inclusive ? d <= day : d < day; d = addD(d, 1)) if (doneOn(d, id)) c++;
+  return c;
+}
+function dueList(day) {
+  return acts().filter(a => a.freq === "daily" ||
+    (a.freq === "weekly" && (weekCount(a.id, day, false) < a.times || doneOn(day, a.id))));
+}
+// Today's target: every daily action + a fair share of the weekly ones still left this week.
+function weeklyShare(day) {
+  const daysLeft = 7 - ((parseK(day).getDay() + 6) % 7);
+  let remaining = 0, doneToday = 0;
+  acts().filter(a => a.freq === "weekly").forEach(a => {
+    remaining += Math.max(0, a.times - weekCount(a.id, day, false));
+    if (doneOn(day, a.id)) doneToday++;
+  });
+  return Math.max(doneToday, Math.round(remaining / daysLeft));
+}
+function dayGoal(day) {
+  const list = dueList(day);
+  return Math.min(list.length, list.filter(a => a.freq === "daily").length + weeklyShare(day));
+}
+function dayNums(day) {
+  const live = day >= addD(today(), -1);
+  const due = live ? dayGoal(day) : (L(day).due || 0);
+  return {done: L(day).done.length, due};
+}
+const isPerfect = day => { const n = dayNums(day); return n.due > 0 && n.done >= n.due; };
+const isGood = day => { const n = dayNums(day); return n.done > 0 && n.done >= Math.ceil(n.due / 2); };
+const needForGood = day => { const n = dayNums(day); return Math.max(0, Math.max(1, Math.ceil(n.due / 2)) - n.done); };
+
+function earned() {
+  let c = 0; const t = today();
+  for (const d in S.log) {
+    if (d > t) continue;
+    const l = S.log[d]; c += (l.done || []).length * 10;
+    if (isPerfect(d)) c += 30;
+    if (l.reflect) c += 5;
+  }
+  c += Object.keys(S.onceDone).length * 50;
+  c += Object.keys(S.badges).length * 25;
+  c += S.reviews.length * 30;
+  c += S.bonus.reduce((s, b) => s + (+b.amt || 0), 0);
+  return c;
+}
+const spent = () => S.redeemed.reduce((s, r) => s + r.cost, 0);
+const coins = () => earned() - spent();
+function level(xp) {
+  let i = 0; while (i + 1 < LEVELS.length && xp >= LEVELS[i + 1][0]) i++;
+  const cur = LEVELS[i], nxt = LEVELS[i + 1];
+  return {i, name: cur[1], icon: cur[2], from: cur[0], to: nxt ? nxt[0] : null, next: nxt};
+}
+function streak() {
+  let s = 0, d = today();
+  if (isGood(d)) s = 1;
+  d = addD(d, -1);
+  while (isGood(d)) { s++; d = addD(d, -1); }
+  return s;
+}
+function bestStreak() {
+  const days = Object.keys(S.log).sort(); if (!days.length) return 0;
+  let best = 0, run = 0;
+  for (let d = days[0]; d <= today(); d = addD(d, 1)) { if (isGood(d)) { run++; best = Math.max(best, run); } else run = 0; }
+  return best;
+}
+const totalDone = () => Object.values(S.log).reduce((s, l) => s + (l.done || []).length, 0);
+const perfectDays = () => Object.keys(S.log).filter(isPerfect).length;
+function windowDays() { return Math.max(1, Math.min(7, daysBetween(S.createdAt, today()) + 1)); }
+function actRate(a) {
+  if (a.freq === "once") return S.onceDone[a.id] ? 1 : 0;
+  const w = windowDays(); let cnt = 0;
+  for (let i = 0; i < w; i++) if (doneOn(addD(today(), -i), a.id)) cnt++;
+  const exp = a.freq === "daily" ? w : Math.max(1, Math.round(a.times * w / 7));
+  return Math.min(1, cnt / exp);
+}
+function pillarRate(pi) {
+  const list = acts().filter(a => a.pi === pi && a.freq !== "once");
+  if (!list.length) return null;
+  return list.reduce((s, a) => s + actRate(a), 0) / list.length;
+}
+function freqLabel(a) { return a.freq === "daily" ? "every day" : a.freq === "once" ? "one-time goal" : a.times + "× a week"; }
+
+/* ---------- badges ---------- */
+const BADGES = [
+  {id:"first",i:"👣",n:"First Step",d:"Check off your first action",t:()=>totalDone()>=1},
+  {id:"perfect",i:"🌟",n:"Perfect Day",d:"Finish everything in one day",t:()=>perfectDays()>=1},
+  {id:"s3",i:"🔥",n:"On Fire",d:"3-day streak",t:()=>bestStreak()>=3},
+  {id:"s7",i:"🚀",n:"Week Warrior",d:"7-day streak",t:()=>bestStreak()>=7},
+  {id:"s14",i:"🏅",n:"Unstoppable",d:"14-day streak",t:()=>bestStreak()>=14},
+  {id:"s30",i:"👑",n:"Habit Royalty",d:"30-day streak",t:()=>bestStreak()>=30},
+  {id:"rainbow",i:"🌈",n:"Rainbow Day",d:"Do something from every area in one day",t:()=>{
+    const map = {}; acts().forEach(a => map[a.id] = a.pi);
+    const need = new Set(acts().filter(a => a.freq !== "once").map(a => a.pi));
+    return need.size >= 4 && Object.values(S.log).some(l => { const s = new Set((l.done||[]).map(id => map[id])); return [...need].every(p => s.has(p)); });
+  }},
+  {id:"star",i:"⭐",n:"Area Star",d:"Get one area to 80% this week",t:()=>S.pillars.some((p,i)=>(pillarRate(i)??0)>=.8)},
+  {id:"mandala",i:"🪷",n:"Full Mandala",d:"Every area at 70%+ in one week",t:()=>{const r=activePillars().map(pillarRate).filter(x=>x!==null);return r.length>=4&&r.every(x=>x>=.7);}},
+  {id:"mile",i:"🏔️",n:"Summit",d:"Finish a one-time goal",t:()=>Object.keys(S.onceDone).length>=1},
+  {id:"ref5",i:"📝",n:"Deep Thinker",d:"Write 5 reflections",t:()=>Object.values(S.log).filter(l=>l.reflect).length>=5},
+  {id:"review",i:"🔍",n:"Own Coach",d:"Finish a weekly review",t:()=>S.reviews.length>=1},
+  {id:"c100",i:"💯",n:"Century",d:"100 actions done",t:()=>totalDone()>=100},
+  {id:"c500",i:"🏆",n:"Machine",d:"500 actions done",t:()=>totalDone()>=500},
+  {id:"shop",i:"🎁",n:"Treat Yourself",d:"Redeem your first reward",t:()=>S.redeemed.length>=1}
+];
+function checkBadges() {
+  const lvlBefore = level(earned()).i;
+  const fresh = BADGES.filter(b => !S.badges[b.id] && b.t());
+  fresh.forEach(b => S.badges[b.id] = today());
+  if (fresh.length) {
+    save();
+    fresh.forEach((b, k) => setTimeout(() => toast(`${b.i} New badge: ${b.n}! +25 🪙`), 900 * k));
+    confetti(60);
+  }
+  const lv = level(earned());
+  if (lv.i > lvlBefore) setTimeout(() => { toast(`${lv.icon} LEVEL UP! You're now a ${lv.name}!`); confetti(120); }, 900 * fresh.length);
+}
+
+/* ---------- feedback ---------- */
+function toast(msg) {
+  const t = document.createElement("div"); t.className = "toast"; t.textContent = msg;
+  document.body.appendChild(t); setTimeout(() => t.remove(), 2600);
+}
+function confetti(n = 80) {
+  for (let i = 0; i < n; i++) {
+    const c = document.createElement("div"); c.className = "conf";
+    c.style.left = Math.random() * 100 + "vw";
+    c.style.background = COLORS[i % 8];
+    c.style.animationDuration = 1.6 + Math.random() * 1.6 + "s";
+    c.style.animationDelay = Math.random() * .4 + "s";
+    document.body.appendChild(c); setTimeout(() => c.remove(), 3800);
+  }
+}
+function modal(html, onMount) {
+  const bg = document.createElement("div"); bg.className = "modal-bg";
+  bg.innerHTML = `<div class="modal">${html}</div>`;
+  bg.addEventListener("click", e => { if (e.target === bg) bg.remove(); });
+  document.body.appendChild(bg);
+  const close = () => bg.remove();
+  bg.querySelectorAll("[data-close]").forEach(b => b.onclick = close);
+  onMount && onMount(bg, close);
+  return close;
+}
+
+/* =========================================================
+   SETUP WIZARD (scaffolded questions)
+   ========================================================= */
+let wiz = {step: 0, pi: 0};
+function openWizard(step = 0) { wiz = {step, pi: 0}; showWizard(true); renderWizard(); }
+function showWizard(on) {
+  $("#wizard").classList.toggle("hide", !on);
+  $("#app").classList.toggle("hide", on);
+  $("#nav").classList.toggle("hide", on);
+}
+function stepsBar(n) { return `<div class="steps">${[0,1,2,3,4].map(i => `<i class="${i <= n ? "on" : ""}"></i>`).join("")}</div>`; }
+
+function vagueHint(text) {
+  const t = text.trim(); if (!t) return ["", ""];
+  const hasNum = /\d|one|two|three|five|ten|every|each|before|after|minute|min\b|hour|page|time/i.test(t);
+  const vague = /\b(better|more|good|harder|try|improve|lots?|always|never|well)\b/i.test(t);
+  if (vague && !hasNum) return ["warn", "🤔 Hmm, how would you check this off? Add a number, time or place. (\"Read more\" → \"Read 20 min before bed\")"];
+  if (t.split(/\s+/).length < 2) return ["warn", "✏️ Add a little more: what exactly will you DO?"];
+  if (hasNum) return ["ok", "✅ Clear and checkable. Nice!"];
+  return ["ok", "👍 Good. Could you add a number or a time to make it even clearer?"];
+}
+function dailyLoad() {
+  return acts().reduce((s, a) => s + (a.freq === "daily" ? 1 : a.freq === "weekly" ? a.times / 7 : 0), 0);
+}
+
+function renderWizard() {
+  const W = $("#wizard"); const st = wiz.step;
+  if (st === 0) {
+    W.innerHTML = `${stepsBar(0)}
+    <div class="card">
+      <h2>🪷 Build your Dream Chart</h2>
+      <p class="story">When <b>Shohei Ohtani</b> was 16, he drew a 9×9 grid. In the middle he wrote his BIG dream:
+      <i>"Get drafted first by 8 pro teams."</i> Around it he wrote <b>8 things</b> he needed (body, mind, speed, even <i>luck</i>!),
+      and for each one, <b>8 actions</b> he could actually do, like "eat 7 bowls of rice a day" and "pick up trash."
+      He grew up to be one of the greatest baseball players ever. ⚾</p>
+      <p>Today you'll make <b>your own</b> chart. I'll ask you questions step by step. There are no wrong answers, and you can change it any time.</p>
+      <label class="q">First, what's your name?</label>
+      <input class="field" id="wName" maxlength="24" placeholder="Your name" value="${esc(S.name)}">
+      <div style="margin-top:16px" class="row between">
+        <span class="small muted">5 short steps · about 15 minutes</span>
+        <button class="btn" id="next">Let's go →</button>
+      </div>
+    </div>`;
+    $("#wName").oninput = e => { S.name = e.target.value; save(); };
+    $("#next").onclick = () => { wiz.step = 1; renderWizard(); };
+  }
+  if (st === 1) {
+    W.innerHTML = `${stepsBar(1)}
+    <div class="card">
+      <h2>Step 1 · Your BIG dream 🌟</h2>
+      <p class="muted small">This goes in the very centre of your chart. Think about these:</p>
+      <ul class="small" style="margin:6px 0 0;padding-left:18px">
+        <li>What do you love doing so much you forget the time?</li>
+        <li>Imagine it's one year from now and you feel super proud. What happened?</li>
+        <li>What's something hard but possible if you work at it every week?</li>
+      </ul>
+      <label class="q">My big dream for this year is…</label>
+      <input class="field" id="wGoal" maxlength="60" placeholder="e.g. Make the school basketball team" value="${esc(S.goal)}">
+      <div style="margin-top:6px">${DREAM_EX.map(x => `<span class="chip" data-dream="${esc(x)}">${esc(x)}</span>`).join("")}</div>
+      <label class="q">How will I know I made it? 🏁</label>
+      <input class="field" id="wMeasure" maxlength="90" placeholder="e.g. My name is on the team list in March" value="${esc(S.measure)}">
+      <label class="q">Why does this matter to me? 💛</label>
+      <input class="field" id="wWhy" maxlength="120" placeholder="e.g. I love playing with my friends and want to get really good" value="${esc(S.why)}">
+      <div class="tip"><b>Dream check</b> (tick the ones that are true):
+        <div class="checklist">
+          <label><input type="checkbox"> It's exciting to ME (not just to my parents)</label>
+          <label><input type="checkbox"> I can work on it a little bit every week</label>
+          <label><input type="checkbox"> It's hard, but I believe it's possible in a year</label>
+        </div>
+        <span class="small muted">If you can't tick all three, try changing your dream a little. That's totally fine!</span>
+      </div>
+      <div class="row between" style="margin-top:14px">
+        <button class="btn ghost" id="back">← Back</button>
+        <button class="btn" id="next">Next →</button>
+      </div>
+    </div>`;
+    const upd = () => { $("#next").disabled = !S.goal.trim(); };
+    $("#wGoal").oninput = e => { S.goal = e.target.value; save(); upd(); };
+    $("#wMeasure").oninput = e => { S.measure = e.target.value; save(); };
+    $("#wWhy").oninput = e => { S.why = e.target.value; save(); };
+    W.querySelectorAll("[data-dream]").forEach(c => c.onclick = () => { S.goal = c.dataset.dream; $("#wGoal").value = S.goal; save(); upd(); });
+    $("#back").onclick = () => { wiz.step = 0; renderWizard(); };
+    $("#next").onclick = () => { wiz.step = 2; renderWizard(); };
+    upd();
+  }
+  if (st === 2) {
+    W.innerHTML = `${stepsBar(2)}
+    <div class="card">
+      <h2>Step 2 · 8 Power Areas ⚡</h2>
+      <p class="small">Your dream: <b>${esc(S.goal)}</b></p>
+      <p class="small muted">What do you need to be great at to reach your dream? Answer each question with a short name (1–3 words).
+      Tap an example if you're stuck. You can change the emoji too!</p>
+      <div id="pcards"></div>
+      <div class="row between" style="margin-top:12px">
+        <button class="btn ghost" id="back">← Back</button>
+        <span class="small muted" id="pcount"></span>
+        <button class="btn" id="next">Next →</button>
+      </div>
+    </div>`;
+    $("#pcards").innerHTML = S.pillars.map((p, i) => `
+      <div class="pcard" style="border-left:6px solid ${COLORS[i]}">
+        <div class="qbox"><b>${i + 1}.</b> ${esc(GUIDE[i].q)}</div>
+        <div class="top">
+          <input class="field emo" data-emo="${i}" maxlength="4" value="${esc(p.icon)}" aria-label="emoji">
+          <input class="field" data-title="${i}" maxlength="22" placeholder="${esc(GUIDE[i].name)}" value="${esc(p.title)}">
+        </div>
+        <div>${GUIDE[i].ex.map(x => `<span class="chip" data-pex="${i}" data-v="${esc(x)}">${esc(x)}</span>`).join("")}</div>
+      </div>`).join("");
+    const upd = () => {
+      const n = activePillars().length;
+      $("#pcount").textContent = n + "/8 filled";
+      $("#next").disabled = n < 4;
+      $("#next").title = n < 4 ? "Fill at least 4 areas" : "";
+    };
+    W.querySelectorAll("[data-title]").forEach(inp => inp.oninput = () => { S.pillars[+inp.dataset.title].title = inp.value; save(); upd(); });
+    W.querySelectorAll("[data-emo]").forEach(inp => inp.oninput = () => { S.pillars[+inp.dataset.emo].icon = inp.value; save(); });
+    W.querySelectorAll("[data-pex]").forEach(c => c.onclick = () => {
+      const i = +c.dataset.pex; S.pillars[i].title = c.dataset.v; W.querySelector(`[data-title="${i}"]`).value = c.dataset.v; save(); upd();
+    });
+    $("#back").onclick = () => { wiz.step = 1; renderWizard(); };
+    $("#next").onclick = () => { wiz.step = 3; wiz.pi = activePillars()[0]; renderWizard(); };
+    upd();
+  }
+  if (st === 3) {
+    const list = activePillars();
+    if (!list.includes(wiz.pi)) wiz.pi = list[0];
+    const pos = list.indexOf(wiz.pi), i = wiz.pi, p = S.pillars[i], g = GUIDE[i];
+    const opt = a => `<option value="daily" ${a.freq === "daily" ? "selected" : ""}>Every day</option>` +
+      [1,2,3,4,5,6].map(n => `<option value="w${n}" ${a.freq === "weekly" && a.times === n ? "selected" : ""}>${n}× a week</option>`).join("") +
+      `<option value="once" ${a.freq === "once" ? "selected" : ""}>One-time goal</option>`;
+    W.innerHTML = `${stepsBar(3)}
+    <div class="card" style="border-top:6px solid ${COLORS[i]}">
+      <div class="row between"><h2>Step 3 · Actions</h2><span class="small muted">Area ${pos + 1} of ${list.length}</span></div>
+      <h3 style="margin-top:8px">${esc(p.icon)} ${esc(p.title)}</h3>
+      <p class="small muted">What can you actually <b>DO</b> to grow your <b>${esc(p.title)}</b>? Write up to 8 actions.</p>
+      <div class="tip">💡 <b>A great action is something you can check off.</b><br>
+        ❌ "Get better at math" → ✅ "Do 10 math problems"<br>
+        ❌ "Be healthy" → ✅ "Eat a fruit after school"<br>
+        <span class="muted">Start with 2–4. You can add more later!</span></div>
+      <div id="arows"></div>
+      <div class="small muted" style="margin-top:8px">Stuck? Tap an idea:</div>
+      <div>${g.acts.map(x => `<span class="chip" data-aex="${esc(x)}">${esc(x)}</span>`).join("")}</div>
+      <div class="load"><div class="row between small"><b>How busy is my day?</b><span id="loadTxt"></span></div>
+        <div class="bar thin" style="margin:5px 0 8px"><i id="loadBar"></i></div>
+        <div class="row between">
+          <button class="btn ghost" id="back">← Back</button>
+          <button class="btn" id="next">${pos === list.length - 1 ? "Finish →" : "Next area →"}</button>
+        </div>
+      </div>
+    </div>`;
+    $("#arows").innerHTML = p.actions.map((a, k) => `
+      <div><div class="arow">
+        <input class="field" data-a="${k}" maxlength="50" placeholder="Action ${k + 1}${k < 2 ? "" : " (optional)"}" value="${esc(a.text)}">
+        <select data-f="${k}" aria-label="how often">${opt(a)}</select>
+      </div><div class="hint" id="h${k}"></div></div>`).join("");
+    const showHint = k => { const [c, m] = vagueHint(p.actions[k].text); const h = $("#h" + k); h.className = "hint " + c; h.textContent = m; };
+    const updLoad = () => {
+      const l = dailyLoad(); const pct = Math.min(100, l / 15 * 100);
+      $("#loadBar").style.width = pct + "%";
+      $("#loadBar").style.background = l <= 8 ? "linear-gradient(90deg,#2fa56f,#7be3ad)" : l <= 12 ? "linear-gradient(90deg,#ff8a3d,#ffc14d)" : "#ef5b5b";
+      $("#loadTxt").textContent = `≈ ${l.toFixed(1)} actions/day ` + (l <= 8 ? "👍 just right" : l <= 12 ? "😅 busy!" : "🥵 too much. Make some \"× a week\"");
+    };
+    p.actions.forEach((a, k) => showHint(k));
+    W.querySelectorAll("[data-a]").forEach(inp => inp.oninput = () => { const k = +inp.dataset.a; p.actions[k].text = inp.value; save(); showHint(k); updLoad(); });
+    W.querySelectorAll("[data-f]").forEach(sel => sel.onchange = () => {
+      const a = p.actions[+sel.dataset.f], v = sel.value;
+      if (v === "daily" || v === "once") a.freq = v; else { a.freq = "weekly"; a.times = +v.slice(1); }
+      save(); updLoad();
+    });
+    W.querySelectorAll("[data-aex]").forEach(c => c.onclick = () => {
+      const k = p.actions.findIndex(a => !a.text.trim()); if (k < 0) return toast("All 8 boxes are full!");
+      p.actions[k].text = c.dataset.aex; W.querySelector(`[data-a="${k}"]`).value = c.dataset.aex; save(); showHint(k); updLoad();
+    });
+    $("#back").onclick = () => { if (pos === 0) wiz.step = 2; else wiz.pi = list[pos - 1]; renderWizard(); window.scrollTo(0, 0); };
+    $("#next").onclick = () => {
+      if (!p.actions.some(a => a.text.trim())) return toast("Add at least one action for this area 🙂");
+      if (pos === list.length - 1) wiz.step = 4; else wiz.pi = list[pos + 1];
+      renderWizard(); window.scrollTo(0, 0);
+    };
+    updLoad();
+  }
+  if (st === 4) {
+    W.innerHTML = `${stepsBar(4)}
+    <div class="card">
+      <h2>Step 4 · Your chart is ready! 🎉</h2>
+      <p class="small muted">Here's your Mandala. Every day you check off actions, the squares light up. Fill up the colours!</p>
+      <div id="wPrev"></div>
+      <div class="tip" style="margin-top:12px">
+        <b>How you earn 🪙 coins</b><br>
+        ✅ Each action: <b>+10</b> · 🌟 Perfect Day (all done): <b>+30</b> · 📝 Reflection: <b>+5</b><br>
+        🏔️ One-time goal: <b>+50</b> · 🏅 New badge: <b>+25</b> · 🔍 Weekly review: <b>+30</b><br>
+        Spend coins on rewards your family sets up. Coins also give you XP to level up from 🐣 Rookie to 👑 Hall of Fame!
+      </div>
+      <label class="q">⏰ When should I remind you to check in?</label>
+      <div class="row"><input type="time" class="field" id="wTime" style="max-width:150px" value="${esc(S.remindAt)}">
+        <button class="btn ghost sm" id="ics">📅 Add to calendar</button></div>
+      <p class="small muted">The calendar reminder works even when this page is closed.</p>
+      <div class="row between" style="margin-top:14px">
+        <button class="btn ghost" id="back">← Back</button>
+        <button class="btn green" id="start">${S.setupDone ? "Save changes ✓" : "Start my journey 🚀"}</button>
+      </div>
+    </div>`;
+    $("#wPrev").innerHTML = mandalaHTML(false);
+    $("#wTime").onchange = e => { S.remindAt = e.target.value; save(); };
+    $("#ics").onclick = downloadICS;
+    $("#back").onclick = () => { wiz.step = 3; wiz.pi = activePillars().slice(-1)[0]; renderWizard(); };
+    $("#start").onclick = () => {
+      const first = !S.setupDone; S.setupDone = true; save();
+      showWizard(false); switchTab("today"); render();
+      if (first) { confetti(120); toast("Your journey begins! 🚀"); }
+    };
+  }
+  window.scrollTo(0, 0);
+}
+
+/* =========================================================
+   MAIN APP
+   ========================================================= */
+let tab = "today", viewDay = today(), zoomP = null;
+function switchTab(t) {
+  tab = t;
+  document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
+  ["today","chart","progress","rewards"].forEach(x => $("#tab-" + x).classList.toggle("hide", x !== t));
+  render(); window.scrollTo(0, 0);
+}
+document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+
+function render() {
+  if (!S.setupDone) return;
+  const xp = earned(), lv = level(xp);
+  $("#hello").textContent = (S.name ? S.name + "'s" : "My") + " Mandala";
+  $("#levelLine").textContent = `${lv.icon} ${lv.name} · ${xp} XP`;
+  $("#pStreak").textContent = "🔥 " + streak();
+  $("#pCoins").textContent = "🪙 " + coins();
+  ({today: renderToday, chart: renderChart, progress: renderProgress, rewards: renderRewards})[tab]();
+}
+
+/* ---------- TODAY ---------- */
+function nudgeMsg() {
+  const t = today(), n = dayNums(t), left = n.due - n.done, h = new Date().getHours(), s = streak();
+  const [rh, rm] = (S.remindAt || "19:00").split(":").map(Number);
+  const late = h * 60 + new Date().getMinutes() >= rh * 60 + rm;
+  if (!n.due) return ["", "No actions due today. Maybe a one-time goal below? Or add more actions in your chart."];
+  if (left <= 0) return ["done", "🎉 Perfect Day! Every action done. Your Mandala is glowing!"];
+  const g = needForGood(t);
+  if (g > 0 && s > 0) return [late ? "late" : "", `🔥 Do ${g} more to keep your ${s}-day streak alive!`];
+  if (n.done === 0) {
+    if (late) return ["late", `⏰ Check-in time! Even 1 action counts. You have ${left} waiting.`];
+    if (h < 12) return ["", `🌅 Good morning${S.name ? ", " + S.name : ""}! Pick the easiest action and start there.`];
+    return ["", `💪 ${left} actions are waiting for you today. Start with just one!`];
+  }
+  if (left <= 2) return [late ? "late" : "", `⚡ So close! Only ${left} more for a Perfect Day (+30 🪙).`];
+  return [late ? "late" : "", `👍 ${n.done} done, ${left} to go. Keep the momentum!`];
+}
+
+function renderToday() {
+  const T = $("#tab-today"), t = today(), yest = addD(t, -1);
+  if (viewDay !== t && viewDay !== yest) viewDay = t;
+  const due = dueList(viewDay), n = dayNums(viewDay), pct = n.due ? Math.round(n.done / n.due * 100) : 0;
+  const [cls, msg] = nudgeMsg();
+  const goodLine = n.due ? Math.max(1, Math.ceil(n.due / 2)) / n.due * 100 : 50;
+  const order = a => a.pi * 10 + a.ai;
+  const daily = due.filter(a => a.freq === "daily").sort((a, b) => order(a) - order(b));
+  const weekly = due.filter(a => a.freq === "weekly").sort((a, b) => (doneOn(viewDay, a.id) - doneOn(viewDay, b.id)) ||
+    ((b.times - weekCount(b.id, viewDay, false)) - (a.times - weekCount(a.id, viewDay, false))) || order(a) - order(b));
+  const share = weeklyShare(viewDay);
+  const taskHTML = a => {
+    const d = doneOn(viewDay, a.id);
+    const wk = a.freq === "weekly" ? `${weekCount(a.id, viewDay, true)}/${a.times} this week` : "";
+    return `<div class="task ${d ? "done" : ""}" data-id="${a.id}" role="checkbox" aria-checked="${d}" tabindex="0">
+      <span class="box">${d ? "✓" : ""}</span><span class="dot" style="background:${COLORS[a.pi]}" title="${esc(S.pillars[a.pi].title)}"></span>
+      <span class="txt">${esc(S.pillars[a.pi].icon)} ${esc(a.text)}</span>
+      <span class="tag">${wk}</span><span class="plus">+10</span></div>`;
+  };
+  const miles = acts().filter(a => a.freq === "once");
+  const reviewDue = daysBetween(S.reviews.length ? S.reviews[S.reviews.length - 1].date : S.createdAt, t) >= 7;
+  const qi = (Math.floor(parseK(viewDay) / 864e5)) % REFLECT.length;
+  const lg = L(viewDay);
+
+  T.innerHTML = `
+  <div class="card">
+    ${viewDay === t ? `<div class="nudge ${cls}">${msg}</div>` : `<div class="nudge">📅 Catching up on <b>yesterday</b>. Be honest. Only tick what you really did!</div>`}
+    <div class="row between">
+      <b>${viewDay === t ? "Today" : "Yesterday"}: ${n.done} / ${n.due} done</b>
+      <div class="daytabs"><button data-day="${yest}" class="${viewDay === yest ? "on" : ""}">Yesterday</button><button data-day="${t}" class="${viewDay === t ? "on" : ""}">Today</button></div>
+    </div>
+    <div class="bar ${pct >= 100 ? "green" : ""}" style="margin-top:8px" title="Streak line at ${Math.round(goodLine)}%">
+      <i style="width:${pct}%"></i>${n.due ? `<span class="mark" style="left:${goodLine}%"></span>` : ""}</div>
+    <div class="row between small muted" style="margin-top:4px"><span>White line = 🔥 streak saved</span><span>100% = 🌟 +30</span></div>
+  </div>
+  ${reviewDue && viewDay === t ? `<div class="card" style="background:#f3edff;border-color:#d9c8ff">
+    <b>🔍 Weekly Coach Time!</b><div class="small">It's been a week. Look back, then tweak your chart. (+30 🪙)</div>
+    <button class="btn sm" style="margin-top:8px" id="doReview">Start review</button></div>` : ""}
+  <div class="card group" id="list">
+    ${due.length ? `
+      ${daily.length ? `<h3>⭐ Every day</h3>${daily.map(taskHTML).join("")}` : ""}
+      ${weekly.length ? `<h3>🎲 Pick ${share} from your weekly actions</h3>
+        <div class="small muted">Choose the ones that fit your day. Each has its own goal for the week.</div>
+        ${weekly.map(taskHTML).join("")}` : ""}` : `<p class="muted">Nothing on the list. 🎈 Add actions in <b>My Chart → Edit</b>.</p>`}
+  </div>
+  ${miles.length ? `<div class="card"><h3 style="font-size:.95rem">🏔️ One-time goals <span class="small muted">(+50 each)</span></h3>
+    ${miles.map(a => { const d = S.onceDone[a.id]; return `<div class="task ${d ? "done" : ""}" data-mile="${a.id}">
+      <span class="box">${d ? "✓" : ""}</span><span class="txt">${esc(a.text)}</span>
+      <span class="tag">${d ? "done " + d.slice(5) : esc(S.pillars[a.pi].icon)}</span></div>`; }).join("")}</div>` : ""}
+  <div class="card">
+    <b>📝 Think about it</b> <span class="small muted">(+5 🪙)</span>
+    <p class="small" style="margin:6px 0">${esc(REFLECT[qi])}</p>
+    <div class="mood row" id="mood">${["😫","😕","😐","🙂","🤩"].map(m => `<button data-m="${m}" class="${lg.mood === m ? "on" : ""}">${m}</button>`).join("")}</div>
+    <textarea class="field" id="refl" rows="2" placeholder="Write a sentence or two…" style="margin-top:6px">${esc(lg.reflect || "")}</textarea>
+    <div class="row between" style="margin-top:6px"><span class="small muted" id="reflMsg">${lg.reflect ? "✓ Saved" : ""}</span>
+      <button class="btn sm" id="saveRefl">Save</button></div>
+  </div>`;
+
+  T.querySelectorAll("[data-day]").forEach(b => b.onclick = () => { viewDay = b.dataset.day; renderToday(); });
+  T.querySelectorAll("[data-id]").forEach(el => {
+    el.onclick = () => toggle(el.dataset.id);
+    el.onkeydown = e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggle(el.dataset.id); } };
+  });
+  T.querySelectorAll("[data-mile]").forEach(el => el.onclick = () => toggleMile(el.dataset.mile));
+  T.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+    const l = S.log[viewDay] ||= {done: []}; l.mood = b.dataset.m; save(); renderToday();
+  });
+  $("#saveRefl").onclick = () => {
+    const v = $("#refl").value.trim(); const l = S.log[viewDay] ||= {done: []};
+    const first = !l.reflect && v; l.reflect = v; save();
+    if (first) toast("📝 Nice thinking! +5 🪙");
+    checkBadges(); render();
+  };
+  const rv = $("#doReview"); if (rv) rv.onclick = weeklyReview;
+}
+
+function toggle(id) {
+  const day = viewDay; const l = S.log[day] ||= {done: []};
+  const was = l.done.includes(id);
+  l.done = was ? l.done.filter(x => x !== id) : [...l.done, id];
+  l.due = dayGoal(day);
+  save();
+  if (!was) {
+    const n = dayNums(day);
+    if (n.done >= n.due && !l.celebrated) { l.celebrated = true; save(); confetti(140); toast("🌟 PERFECT DAY! +30 bonus 🪙"); }
+    else if (n.done === Math.max(1, Math.ceil(n.due / 2)) && day === today()) toast("🔥 Streak saved for today!");
+  }
+  checkBadges(); render();
+}
+function toggleMile(id) {
+  if (S.onceDone[id]) {
+    modal(`<h3>Undo this goal?</h3><p class="small">You'll lose the 50 coins for it.</p>
+      <div class="row between"><button class="btn ghost" data-close>Keep it</button><button class="btn" id="ok">Undo</button></div>`,
+      (m, close) => m.querySelector("#ok").onclick = () => { delete S.onceDone[id]; save(); close(); render(); });
+    return;
+  }
+  modal(`<h2>🏔️ Did you really finish it?</h2><p>Big goals deserve big honesty. If yes, go tell someone in your family!</p>
+    <div class="row between"><button class="btn ghost" data-close>Not yet</button><button class="btn green" id="ok">Yes, I did it! 🎉</button></div>`,
+    (m, close) => m.querySelector("#ok").onclick = () => { S.onceDone[id] = today(); save(); close(); confetti(150); toast("🏔️ Summit reached! +50 🪙"); checkBadges(); render(); });
+}
+
+function weeklyReview() {
+  const ps = activePillars();
+  const btns = name => ps.map(i => `<span class="chip" data-${name}="${i}">${esc(S.pillars[i].icon)} ${esc(S.pillars[i].title)} · ${Math.round((pillarRate(i) ?? 0) * 100)}%</span>`).join("");
+  modal(`<h2>🔍 Weekly Coach Time</h2>
+    <p class="small muted">Great athletes look back to get better. Answer like you're your own coach.</p>
+    <label class="q">1. Which area did you rock this week? 💪</label><div>${btns("best")}</div>
+    <label class="q">2. Which area needs more love? 🌱</label><div>${btns("low")}</div>
+    <label class="q">3. Was any action too easy or too hard? What will you change?</label>
+    <textarea class="field" id="rvChange" rows="2" placeholder="e.g. 20 push-ups is too hard, I'll do 10"></textarea>
+    <label class="q">4. My mini-goal for next week is…</label>
+    <input class="field" id="rvGoal" placeholder="e.g. Get Body to 80%">
+    <div class="row between" style="margin-top:14px"><button class="btn ghost" data-close>Later</button><button class="btn" id="ok">Done (+30 🪙)</button></div>`,
+    (m, close) => {
+      const sel = {};
+      ["best","low"].forEach(k => m.querySelectorAll(`[data-${k}]`).forEach(c => c.onclick = () => {
+        m.querySelectorAll(`[data-${k}]`).forEach(x => x.style.background = ""); c.style.background = "#ffd9b5"; sel[k] = +c.dataset[k];
+      }));
+      m.querySelector("#ok").onclick = () => {
+        S.reviews.push({date: today(), best: sel.best, low: sel.low, change: m.querySelector("#rvChange").value, goal: m.querySelector("#rvGoal").value});
+        save(); close(); confetti(80); toast("🔍 Review done! +30 🪙"); checkBadges(); render();
+        if (m.querySelector("#rvChange").value.trim())
+          setTimeout(() => modal(`<h3>Want to change your chart now?</h3><p class="small">You said: "${esc(m.querySelector("#rvChange").value)}"</p>
+            <div class="row between"><button class="btn ghost" data-close>Not now</button><button class="btn" id="go">Edit chart ✏️</button></div>`,
+            (m2, c2) => m2.querySelector("#go").onclick = () => { c2(); openWizard(2); }), 400);
+      };
+    });
+}
+
+/* ---------- CHART ---------- */
+function cellBg(col, rate) { return `color-mix(in srgb, ${col} ${Math.round(8 + rate * 82)}%, white)`; }
+function mandalaHTML(interactive) {
+  const blocks = [];
+  for (let b = 0; b < 9; b++) {
+    const cells = [];
+    if (b === 4) {
+      for (let c = 0; c < 9; c++) {
+        if (c === 4) { cells.push(`<div class="cell goal">${esc(S.goal || "My dream")}</div>`); continue; }
+        const pi = RING.indexOf(c), p = S.pillars[pi];
+        if (!p.title.trim()) cells.push(`<div class="cell empty">·</div>`);
+        else cells.push(`<div class="cell pil" style="background:${COLORS[pi]}">${esc(p.icon)}<br>${esc(p.title)}</div>`);
+      }
+    } else {
+      const pi = RING.indexOf(b), p = S.pillars[pi];
+      for (let c = 0; c < 9; c++) {
+        if (c === 4) {
+          if (!p.title.trim()) cells.push(`<div class="cell empty">·</div>`);
+          else { const r = pillarRate(pi); cells.push(`<div class="cell pil" style="background:${COLORS[pi]}">${esc(p.title)}${r !== null && interactive ? `<br>${Math.round(r * 100)}%` : ""}</div>`); }
+          continue;
+        }
+        const a = p.actions[RING.indexOf(c)];
+        if (!p.title.trim() || !a.text.trim()) { cells.push(`<div class="cell empty"></div>`); continue; }
+        const r = interactive ? actRate({...a}) : .15;
+        cells.push(`<div class="cell" style="background:${cellBg(COLORS[pi], r)};color:${r > .55 ? "#fff" : "#2d2a26"}">${esc(a.text)}</div>`);
+      }
+    }
+    const pi = b === 4 ? -1 : RING.indexOf(b);
+    blocks.push(`<div class="blk ${zoomP === pi && interactive ? "sel" : ""}" data-blk="${pi}">${cells.join("")}</div>`);
+  }
+  return `<div class="mgrid">${blocks.join("")}</div>`;
+}
+function renderChart() {
+  const C = $("#tab-chart");
+  const rates = activePillars().map(pillarRate).filter(x => x !== null);
+  const glow = rates.length ? rates.reduce((a, b) => a + b, 0) / rates.length : 0;
+  C.innerHTML = `
+  <div class="card">
+    <div class="row between"><h2 style="font-size:1.05rem">🪷 ${esc(S.goal)}</h2><button class="btn ghost sm" id="edit">✏️ Edit</button></div>
+    ${S.measure ? `<div class="small muted">🏁 ${esc(S.measure)}</div>` : ""}
+    ${S.why ? `<div class="small muted">💛 ${esc(S.why)}</div>` : ""}
+    <div class="pbar-row"><div class="lbl"><span>Mandala glow this week</span><span>${Math.round(glow * 100)}%</span></div><div class="bar"><i style="width:${glow * 100}%"></i></div></div>
+    ${mandalaHTML(true)}
+    <div class="legend">Colour = how often you did it in the last 7 days:
+      <span style="background:${cellBg("#ff8a3d", 0)}"></span><span style="background:${cellBg("#ff8a3d", .5)}"></span><span style="background:${cellBg("#ff8a3d", 1)}"></span></div>
+    <p class="small muted">Tap an area to zoom in.</p>
+    <div id="zoomBox"></div>
+  </div>`;
+  $("#edit").onclick = () => openWizard(1);
+  C.querySelectorAll("[data-blk]").forEach(b => b.onclick = () => {
+    const pi = +b.dataset.blk; if (pi < 0) return;
+    zoomP = zoomP === pi ? null : pi; renderChart();
+    if (zoomP !== null) $("#zoomBox").scrollIntoView({behavior: "smooth", block: "nearest"});
+  });
+  C.querySelectorAll(".mgrid .blk:nth-child(5) .cell.pil").forEach((c, k) => {
+    const idx = [...c.parentNode.children].indexOf(c); const pi = RING.indexOf(idx);
+    c.onclick = e => { e.stopPropagation(); zoomP = pi; renderChart(); $("#zoomBox").scrollIntoView({behavior: "smooth", block: "nearest"}); };
+  });
+  if (zoomP !== null && S.pillars[zoomP].title.trim()) {
+    const pi = zoomP, p = S.pillars[pi], r = pillarRate(pi);
+    const cells = [];
+    for (let c = 0; c < 9; c++) {
+      if (c === 4) { cells.push(`<div class="cell pil" style="background:${COLORS[pi]};font-size:.95rem">${esc(p.icon)} ${esc(p.title)}<small>${r === null ? "" : Math.round(r * 100) + "%"}</small></div>`); continue; }
+      const k = RING.indexOf(c), a = p.actions[k];
+      if (!a.text.trim()) { cells.push(`<div class="cell empty" data-addp="${pi}">＋</div>`); continue; }
+      const ar = actRate({...a});
+      cells.push(`<div class="cell" data-det="${pi}_${k}" style="background:${cellBg(COLORS[pi], ar)};color:${ar > .55 ? "#fff" : "#2d2a26"}">${esc(a.text)}<small>${freqLabel(a)} · ${Math.round(ar * 100)}%</small></div>`);
+    }
+    $("#zoomBox").innerHTML = `<div class="zoom">${cells.join("")}</div>`;
+    $("#zoomBox").querySelectorAll("[data-det]").forEach(el => el.onclick = () => { const [a, b] = el.dataset.det.split("_").map(Number); actionDetail(a, b); });
+    $("#zoomBox").querySelectorAll("[data-addp]").forEach(el => el.onclick = () => { openWizard(3); wiz.pi = +el.dataset.addp; renderWizard(); });
+  }
+}
+function actionDetail(pi, k) {
+  const a = {...S.pillars[pi].actions[k], pi};
+  const days = Array.from({length: 14}, (_, i) => addD(today(), i - 13));
+  const dots = days.map(d => `<div title="${d}" style="background:${a.freq === "once" ? (S.onceDone[a.id] === d ? COLORS[pi] : "#f6ede1") : doneOn(d, a.id) ? COLORS[pi] : "#f6ede1"};color:${doneOn(d, a.id) ? "#fff" : ""}">${parseK(d).getDate()}</div>`).join("");
+  const total = Object.values(S.log).filter(l => (l.done || []).includes(a.id)).length;
+  modal(`<div class="small muted">${esc(S.pillars[pi].icon)} ${esc(S.pillars[pi].title)}</div>
+    <h2>${esc(a.text)}</h2>
+    <p class="small">${freqLabel(a)} · done <b>${a.freq === "once" ? (S.onceDone[a.id] ? "✓" : "not yet") : total + " times"}</b> so far</p>
+    <div class="small muted" style="margin-bottom:4px">Last 14 days</div>
+    <div class="heat">${dots}</div>
+    <div class="row between" style="margin-top:14px"><button class="btn ghost" data-close>Close</button><button class="btn" id="ed">Edit this area</button></div>`,
+    (m, close) => m.querySelector("#ed").onclick = () => { close(); openWizard(3); wiz.pi = pi; renderWizard(); });
+}
+
+/* ---------- PROGRESS ---------- */
+function renderProgress() {
+  const P = $("#tab-progress"), xp = earned(), lv = level(xp);
+  const lvPct = lv.to ? (xp - lv.from) / (lv.to - lv.from) * 100 : 100;
+  const t = today(), start = addD(monday(t), -21);
+  const heat = [];
+  ["M","T","W","T","F","S","S"].forEach(h => heat.push(`<div class="hd">${h}</div>`));
+  for (let d = start; d <= addD(monday(t), 6); d = addD(d, 1)) {
+    const n = dayNums(d), r = n.due ? Math.min(1, n.done / n.due) : 0;
+    const fut = d > t;
+    heat.push(`<div class="${d === t ? "today" : ""}" title="${d}: ${n.done}/${n.due}" style="${fut ? "opacity:.35" : n.done ? `background:${cellBg("#36b37e", r)};color:${r > .55 ? "#fff" : ""}` : ""}">${isPerfect(d) ? "🌟" : parseK(d).getDate()}</div>`);
+  }
+  P.innerHTML = `
+  <div class="card">
+    <div class="row between"><b style="font-size:1.1rem">${lv.icon} ${lv.name}</b><span class="small muted">${xp} XP</span></div>
+    <div class="bar" style="margin-top:8px"><i style="width:${lvPct}%"></i></div>
+    <div class="small muted" style="margin-top:4px">${lv.to ? `${lv.to - xp} XP to ${lv.next[2]} ${lv.next[1]}` : "Max level. You're a legend!"}</div>
+  </div>
+  <div class="card stats">
+    <div><b>🔥 ${streak()}</b><span class="small muted">streak</span></div>
+    <div><b>🏆 ${bestStreak()}</b><span class="small muted">best streak</span></div>
+    <div><b>✅ ${totalDone()}</b><span class="small muted">actions done</span></div>
+  </div>
+  <div class="card">
+    <b>Power Areas · last 7 days</b>
+    ${activePillars().map(pi => { const r = pillarRate(pi); const v = r === null ? 0 : Math.round(r * 100);
+      return `<div class="pbar-row"><div class="lbl"><span>${esc(S.pillars[pi].icon)} ${esc(S.pillars[pi].title)}</span><span>${r === null ? "only one-time goals" : v + "%" + (v >= 80 ? " ⭐" : v < 30 ? " 🌱" : "")}</span></div>
+        <div class="bar thin"><i style="width:${v}%;background:${COLORS[pi]}"></i></div></div>`; }).join("")}
+  </div>
+  <div class="card">
+    <b>Last 4 weeks</b> <span class="small muted">· 🌟 = Perfect Day</span>
+    <div class="heat" style="margin-top:8px">${heat.join("")}</div>
+  </div>
+  <div class="card">
+    <b>Badges</b> <span class="small muted">${Object.keys(S.badges).length}/${BADGES.length} · each +25 🪙</span>
+    <div class="badges" style="margin-top:8px">${BADGES.map(b => `<div class="badge ${S.badges[b.id] ? "" : "locked"}">
+      <div class="i">${b.i}</div><div class="n">${b.n}</div><div class="d">${b.d}</div></div>`).join("")}</div>
+  </div>
+  ${S.reviews.length ? `<div class="card"><b>🔍 My coach notes</b>${S.reviews.slice(-4).reverse().map(r => `<div class="small" style="margin-top:8px;border-top:1px dashed var(--line);padding-top:6px">
+    <b>${r.date}</b>${r.best != null ? ` · rocked ${esc(S.pillars[r.best].title)}` : ""}${r.low != null ? ` · needs love: ${esc(S.pillars[r.low].title)}` : ""}
+    ${r.change ? `<br>🔧 ${esc(r.change)}` : ""}${r.goal ? `<br>🎯 ${esc(r.goal)}` : ""}</div>`).join("")}</div>` : ""}`;
+}
+
+/* ---------- REWARDS ---------- */
+function renderRewards() {
+  const R = $("#tab-rewards"), c = coins();
+  const sorted = [...S.rewards].sort((a, b) => a.cost - b.cost);
+  const nextR = sorted.find(r => r.cost > c);
+  R.innerHTML = `
+  <div class="card" style="text-align:center">
+    <div class="small muted">My coins</div><div class="coinbig">🪙 ${c}</div>
+    ${nextR ? `<div class="small">${nextR.cost - c} more to unlock ${esc(nextR.icon)} <b>${esc(nextR.name)}</b></div>` : `<div class="small">You can afford everything! 🤑</div>`}
+  </div>
+  <div class="card">
+    <b>Reward shop</b> <span class="small muted">· your family sets these up</span>
+    ${sorted.map(r => { const p = Math.min(100, c / r.cost * 100); return `<div class="reward">
+      <span class="ic">${esc(r.icon)}</span>
+      <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">🪙 ${r.cost}</div>
+        <div class="bar thin" style="margin-top:4px"><i style="width:${p}%"></i></div></div>
+      <button class="btn sm" data-buy="${r.id}" ${c < r.cost ? "disabled" : ""}>${c < r.cost ? "🔒" : "Get it"}</button></div>`; }).join("")}
+  </div>
+  ${S.redeemed.length ? `<div class="card"><b>My rewards</b>
+    ${S.redeemed.slice().reverse().map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span>
+      <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">${r.date} · 🪙 ${r.cost}</div></div>
+      <span class="small" style="font-weight:800;color:${r.given ? "var(--good)" : "#c76a12"}">${r.given ? "✓ received" : "✋ show a parent"}</span></div>`).join("")}</div>` : ""}`;
+  R.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => {
+    const r = S.rewards.find(x => x.id === b.dataset.buy);
+    modal(`<h2>${esc(r.icon)} ${esc(r.name)}</h2><p>Spend <b>🪙 ${r.cost}</b>? You'll have 🪙 ${c - r.cost} left.</p>
+      <div class="row between"><button class="btn ghost" data-close>Save my coins</button><button class="btn green" id="ok">Yes, get it!</button></div>`,
+      (m, close) => m.querySelector("#ok").onclick = () => {
+        S.redeemed.push({id: uid(), rid: r.id, name: r.name, icon: r.icon, cost: r.cost, date: today(), given: false});
+        save(); close(); confetti(90); toast("🎁 Show this to a parent to claim it!"); checkBadges(); render();
+      });
+  });
+}
+
+/* ---------- PARENT ZONE ---------- */
+$("#parentBtn").onclick = () => {
+  const setting = !S.pin;
+  modal(`<h2>⚙️ Parent zone</h2>
+    <p class="small muted">${setting ? "Create a 4-digit PIN so only grown-ups can change rewards and coins." : "Enter the parent PIN."}</p>
+    <input class="field" id="pin" inputmode="numeric" maxlength="4" type="password" placeholder="••••" style="max-width:140px">
+    <div class="row between" style="margin-top:12px"><button class="btn ghost" data-close>Cancel</button><button class="btn" id="ok">${setting ? "Set PIN" : "Open"}</button></div>
+    <p class="small muted" id="pinMsg"></p>`,
+    (m, close) => {
+      const go = () => {
+        const v = m.querySelector("#pin").value;
+        if (setting) { if (!/^\d{4}$/.test(v)) { m.querySelector("#pinMsg").textContent = "Please use 4 digits."; return; } S.pin = v; save(); }
+        else if (v !== S.pin) { m.querySelector("#pinMsg").textContent = "Wrong PIN."; return; }
+        close(); parentPanel();
+      };
+      m.querySelector("#ok").onclick = go;
+      m.querySelector("#pin").onkeydown = e => { if (e.key === "Enter") go(); };
+      m.querySelector("#pin").focus();
+    });
+};
+function parentPanel() {
+  const html = () => `<h2>⚙️ Parent zone</h2>
+    <div class="tip small">💡 <b>Tips:</b> Let your child write the chart in their own words; ask the questions, don't give the answers.
+    Celebrate effort (streaks, reflections) more than perfection. Do the weekly review together on the weekend.
+    About 🪙 150–250 a week is typical if most actions get done, so price rewards with that in mind.</div>
+    <h3 style="margin-top:12px">Rewards</h3>
+    <div id="rwList">${S.rewards.map((r, i) => `<div class="arow">
+      <input class="field" style="max-width:52px;text-align:center" data-ri="${i}" data-k="icon" value="${esc(r.icon)}">
+      <input class="field" data-ri="${i}" data-k="name" value="${esc(r.name)}">
+      <input class="field" style="max-width:80px" type="number" min="1" data-ri="${i}" data-k="cost" value="${r.cost}">
+      <button class="btn ghost sm" data-rdel="${i}">✕</button></div>`).join("")}</div>
+    <button class="btn ghost sm" id="rwAdd" style="margin-top:8px">＋ Add reward</button>
+    <h3 style="margin-top:16px">Rewards to hand out</h3>
+    ${S.redeemed.filter(r => !r.given).length ? S.redeemed.filter(r => !r.given).map(r => `<div class="row between small" style="margin:6px 0">
+      <span>${esc(r.icon)} ${esc(r.name)} · ${r.date}</span><button class="btn green sm" data-give="${r.id}">Given ✓</button></div>`).join("") : `<p class="small muted">Nothing waiting.</p>`}
+    <h3 style="margin-top:16px">Bonus coins</h3>
+    <div class="arow"><input class="field" id="bAmt" type="number" placeholder="+20" style="max-width:90px"><input class="field" id="bWhy" placeholder="Why? e.g. Great attitude at practice"><button class="btn sm" id="bAdd">Give</button></div>
+    <h3 style="margin-top:16px">Daily reminder</h3>
+    <div class="row wrapflex"><input type="time" class="field" id="pTime" style="max-width:140px" value="${esc(S.remindAt)}">
+      <button class="btn ghost sm" id="pIcs">📅 Calendar file</button><button class="btn ghost sm" id="pNotif">🔔 Browser alerts</button></div>
+    <p class="small muted">The calendar file adds a repeating daily reminder to a phone or tablet calendar. Browser alerts only fire while this page is open.</p>
+    <h3 style="margin-top:16px">Backup</h3>
+    <div class="row wrapflex"><button class="btn ghost sm" id="exp">⬇️ Export backup</button>
+      <label class="btn ghost sm">⬆️ Import<input type="file" id="imp" accept="application/json" hidden></label>
+      <button class="btn ghost sm" id="chPin">Change PIN</button>
+      <button class="btn ghost sm" id="reset" style="color:var(--bad)">Reset everything</button></div>
+    <p class="small muted">Progress is saved only in this browser on this device. Export a backup now and then.</p>
+    <div style="text-align:right;margin-top:12px"><button class="btn" data-close>Done</button></div>`;
+  const close = modal(html(), mount);
+  function mount(m, closeFn) {
+    const rerender = () => { m.querySelector(".modal").innerHTML = html(); m.querySelectorAll("[data-close]").forEach(b => b.onclick = () => { closeFn(); render(); }); mount2(); };
+    function mount2() {
+      m.querySelectorAll("[data-ri]").forEach(inp => inp.onchange = () => {
+        const r = S.rewards[+inp.dataset.ri]; r[inp.dataset.k] = inp.dataset.k === "cost" ? Math.max(1, +inp.value || 1) : inp.value; save();
+      });
+      m.querySelectorAll("[data-rdel]").forEach(b => b.onclick = () => { S.rewards.splice(+b.dataset.rdel, 1); save(); rerender(); });
+      m.querySelector("#rwAdd").onclick = () => { S.rewards.push({id: uid(), icon: "🎉", name: "New reward", cost: 100}); save(); rerender(); };
+      m.querySelectorAll("[data-give]").forEach(b => b.onclick = () => { S.redeemed.find(r => r.id === b.dataset.give).given = true; save(); rerender(); });
+      m.querySelector("#bAdd").onclick = () => {
+        const a = parseInt(m.querySelector("#bAmt").value, 10); if (!a) return;
+        S.bonus.push({amt: a, why: m.querySelector("#bWhy").value, date: today()}); save(); toast(`🪙 ${a > 0 ? "+" : ""}${a} coins`); rerender();
+      };
+      m.querySelector("#pTime").onchange = e => { S.remindAt = e.target.value; save(); };
+      m.querySelector("#pIcs").onclick = downloadICS;
+      m.querySelector("#pNotif").onclick = async () => {
+        if (!("Notification" in window)) return toast("This browser doesn't support alerts");
+        const p = await Notification.requestPermission(); toast(p === "granted" ? "🔔 Alerts on (while page is open)" : "Alerts blocked");
+      };
+      m.querySelector("#exp").onclick = () => {
+        const blob = new Blob([JSON.stringify(S, null, 1)], {type: "application/json"});
+        const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `mandala-backup-${today()}.json`; a.click();
+      };
+      m.querySelector("#imp").onchange = e => {
+        const f = e.target.files[0]; if (!f) return;
+        f.text().then(t => { try { const d = JSON.parse(t); if (!d.pillars) throw 0; S = Object.assign(blankState(), d); save(); toast("Backup restored ✓"); closeFn(); boot(); } catch (_) { toast("That file didn't work"); } });
+      };
+      m.querySelector("#chPin").onclick = () => { S.pin = ""; save(); closeFn(); $("#parentBtn").click(); };
+      m.querySelector("#reset").onclick = () => {
+        if (confirm("Erase the whole chart, history, coins and badges? This can't be undone.")) { S = blankState(); save(); closeFn(); boot(); }
+      };
+    }
+    m.querySelectorAll("[data-close]").forEach(b => b.onclick = () => { closeFn(); render(); });
+    mount2();
+  }
+}
+
+/* ---------- reminders ---------- */
+function downloadICS() {
+  const [h, mi] = (S.remindAt || "19:00").split(":");
+  const d = today().replace(/-/g, "");
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Mandala Tracker//EN","BEGIN:VEVENT",
+    "UID:mandala-" + uid() + "@local", "DTSTAMP:" + d + "T000000", `DTSTART:${d}T${h}${mi}00`, `DTEND:${d}T${h}${mi}00`,
+    "RRULE:FREQ=DAILY", "SUMMARY:🪷 Check my Mandala chart!",
+    "DESCRIPTION:Tick off today's actions and keep your streak alive 🔥",
+    "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Mandala check-in time!","TRIGGER:PT0M","END:VALARM",
+    "END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], {type: "text/calendar"})); a.download = "mandala-reminder.ics"; a.click();
+  toast("📅 Open the file to add the daily reminder");
+}
+function reminderTick() {
+  if (!S.setupDone) return;
+  const t = today(), now = new Date(), [h, m] = (S.remindAt || "19:00").split(":").map(Number);
+  if (now.getHours() * 60 + now.getMinutes() < h * 60 + m || S.lastNotified === t) return;
+  const n = dayNums(t); if (n.due && n.done >= n.due) return;
+  S.lastNotified = t; save();
+  if ("Notification" in window && Notification.permission === "granted")
+    try { new Notification("🪷 Mandala check-in!", {body: `${n.done}/${n.due} done today. ${streak() ? "Keep your 🔥 " + streak() + "-day streak!" : "Let's start a streak!"}`}); } catch (e) {}
+  if (tab === "today") render();
+}
+
+/* ---------- boot ---------- */
+function boot() {
+  if (!S.setupDone) { openWizard(0); return; }
+  showWizard(false); viewDay = today(); switchTab("today"); checkBadges();
+}
+document.addEventListener("visibilitychange", () => { if (!document.hidden && S.setupDone) { viewDay = today(); render(); } });
+setInterval(reminderTick, 60000);
+boot();
+</script>
+</body>
+</html>
