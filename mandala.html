@@ -266,7 +266,7 @@ function blankState() {
     v: 1, name: "", goal: "", measure: "", why: "", createdAt: today(), setupDone: false,
     pillars: GUIDE.map(g => ({ title: "", icon: g.icon, actions: Array.from({length: 8}, () => ({id: uid(), text: "", freq: "weekly", times: 3})) })),
     log: {}, onceDone: {}, badges: {}, reviews: [], bonus: [], redeemed: [],
-    rewards: DEFAULT_REWARDS.map(r => ({...r})), pin: "", remindAt: "19:00", lastNotified: ""
+    rewards: DEFAULT_REWARDS.map(r => ({...r})), quests: [], pin: "", remindAt: "19:00", lastNotified: ""
   };
 }
 function load() {
@@ -380,14 +380,23 @@ function weeklyShare(day) {
   });
   return Math.max(doneToday, Math.round(remaining / daysLeft));
 }
+/* Daily quests: homework & chores, scheduled by weekday (or one date), worth their own points */
+const WHEN = {morning: ["🌅 Morning", "早上"], afternoon: ["🎒 After school", "放學後"], evening: ["🌙 Evening", "晚上"]};
+const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+function questsFor(day) {
+  const dow = parseK(day).getDay();
+  return (S.quests || []).filter(q => q.kind === "once" ? q.date === day : (!q.startDate || day >= q.startDate) && (q.days || []).includes(dow));
+}
+const questDone = (day, id) => (L(day).quests || {})[id] != null;
 function dayGoal(day) {
   const list = dueList(day);
-  return Math.min(list.length, list.filter(a => a.freq === "daily").length + weeklyShare(day));
+  return Math.min(list.length, list.filter(a => a.freq === "daily").length + weeklyShare(day)) + questsFor(day).length;
 }
 function dayNums(day) {
   const live = day >= addD(today(), -1);
   const due = live ? dayGoal(day) : (L(day).due || 0);
-  return {done: L(day).done.length, due};
+  const q = live ? questsFor(day).filter(x => questDone(day, x.id)).length : Object.keys(L(day).quests || {}).length;
+  return {done: L(day).done.length + q, due};
 }
 const isPerfect = day => { const n = dayNums(day); return n.due > 0 && n.done >= n.due; };
 const isGood = day => { const n = dayNums(day); return n.done > 0 && n.done >= Math.ceil(n.due / 2); };
@@ -398,6 +407,7 @@ function earned() {
   for (const d in S.log) {
     if (d > t) continue;
     const l = S.log[d]; c += (l.done || []).length * 10;
+    for (const k in (l.quests || {})) c += +l.quests[k] || 0;
     if (isPerfect(d)) c += 30;
     if (l.reflect) c += 5;
   }
@@ -427,7 +437,7 @@ function bestStreak() {
   for (let d = days[0]; d <= today(); d = addD(d, 1)) { if (isGood(d)) { run++; best = Math.max(best, run); } else run = 0; }
   return best;
 }
-const totalDone = () => Object.values(S.log).reduce((s, l) => s + (l.done || []).length, 0);
+const totalDone = () => Object.values(S.log).reduce((s, l) => s + (l.done || []).length + Object.keys(l.quests || {}).length, 0);
 const perfectDays = () => Object.keys(S.log).filter(isPerfect).length;
 function windowDays() { return Math.max(1, Math.min(7, daysBetween(S.createdAt, today()) + 1)); }
 function actRate(a) {
@@ -780,6 +790,7 @@ function renderToday() {
       <span class="tag">${wk}</span><span class="plus">+10</span></div>`;
   };
   const miles = acts().filter(a => a.freq === "once");
+  const quests = questsFor(viewDay);
   const reviewDue = daysBetween(S.reviews.length ? S.reviews[S.reviews.length - 1].date : S.createdAt, t) >= 7;
   const qi = (Math.floor(parseK(viewDay) / 864e5)) % REFLECT.length;
   const lg = L(viewDay);
@@ -798,7 +809,23 @@ function renderToday() {
   ${reviewDue && viewDay === t ? `<div class="card" style="background:#f3edff;border-color:#d9c8ff">
     <b>🔍 Weekly Coach Time!</b><div class="small">It's been a week. Look back, then tweak your chart. (+30 🪙)</div>
     <button class="btn sm" style="margin-top:8px" id="doReview">Start review</button></div>` : ""}
+  <div class="card group">
+    <div class="row between"><h3 style="margin:0">📋 Daily quests <span class="small muted">每日任務</span></h3>
+      <button class="btn ghost sm" id="editQuests">✏️ Edit</button></div>
+    ${quests.length ? ["morning","afternoon","evening"].map(w => { const items = quests.filter(q => (q.when || "afternoon") === w); if (!items.length) return "";
+      return `<h3>${WHEN[w][0]} <span class="small muted">${WHEN[w][1]} · ${items.filter(q => questDone(viewDay, q.id)).length}/${items.length}</span></h3>` +
+        items.map(q => { const d = questDone(viewDay, q.id); return `<div class="task ${d ? "done" : ""}" data-q="${q.id}" role="checkbox" aria-checked="${d}" tabindex="0">
+          <span class="box">${d ? "✓" : ""}</span><span class="txt">${esc(q.title)}</span>
+          <span class="tag">${q.kind === "once" ? "extra today" : "routine"}</span><span class="plus">+${q.points}</span></div>`; }).join(""); }).join("")
+      : `<p class="small muted">Homework, chores, practice… Tap <b>Edit</b> to add the things you do on school days.</p>`}
+    <div class="arow" style="margin-top:10px">
+      <input class="field" id="quickQ" maxlength="80" placeholder="Something extra ${viewDay === t ? "today" : "yesterday"}? e.g. Return library book">
+      <select id="quickW" aria-label="When"><option value="morning">Morning</option><option value="afternoon" selected>After school</option><option value="evening">Evening</option></select>
+      <button class="btn sm" id="quickAdd">Add</button>
+    </div>
+  </div>
   <div class="card group" id="list">
+    <h3 style="margin-top:0">🪷 Mandala actions <span class="small muted">夢想行動</span></h3>
     ${due.length ? `
       ${daily.length ? `<h3>⭐ Every day</h3>${daily.map(taskHTML).join("")}` : ""}
       ${weekly.length ? `<h3>🎲 Pick ${share} from your weekly actions</h3>
@@ -823,6 +850,19 @@ function renderToday() {
     el.onclick = () => toggle(el.dataset.id);
     el.onkeydown = e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggle(el.dataset.id); } };
   });
+  T.querySelectorAll("[data-q]").forEach(el => {
+    el.onclick = () => toggleQuest(el.dataset.q);
+    el.onkeydown = e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggleQuest(el.dataset.q); } };
+  });
+  $("#editQuests").onclick = questEditor;
+  const qa = () => {
+    const v = $("#quickQ").value.trim(); if (!v) return $("#quickQ").focus();
+    S.quests.push({id: uid(), title: v, kind: "once", date: viewDay, when: $("#quickW").value, points: 10, createdAt: Date.now()});
+    const l = S.log[viewDay]; if (l) l.due = dayGoal(viewDay);
+    save(); toast("Added: " + v); render();
+  };
+  $("#quickAdd").onclick = qa;
+  $("#quickQ").onkeydown = e => { if (e.key === "Enter") qa(); };
   T.querySelectorAll("[data-mile]").forEach(el => el.onclick = () => toggleMile(el.dataset.mile));
   T.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
     const l = S.log[viewDay] ||= {done: []}; l.mood = b.dataset.m; save(); renderToday();
@@ -840,9 +880,20 @@ function toggle(id) {
   const day = viewDay; const l = S.log[day] ||= {done: []};
   const was = l.done.includes(id);
   l.done = was ? l.done.filter(x => x !== id) : [...l.done, id];
+  afterToggle(day, l, was, 10);
+}
+function toggleQuest(id) {
+  const day = viewDay, q = S.quests.find(x => x.id === id); if (!q) return;
+  const l = S.log[day] ||= {done: []}; l.quests ||= {};
+  const was = l.quests[id] != null;
+  if (was) delete l.quests[id]; else l.quests[id] = +q.points || 10;
+  afterToggle(day, l, was, +q.points || 10);
+}
+function afterToggle(day, l, was, pts) {
   l.due = dayGoal(day);
   save();
   if (!was) {
+    if (pts !== 10) toast(`+${pts} 🪙`);
     const n = dayNums(day);
     if (n.done >= n.due && !l.celebrated) { l.celebrated = true; save(); confetti(140); toast("🌟 PERFECT DAY! +30 bonus 🪙"); }
     else if (n.done === Math.max(1, Math.ceil(n.due / 2)) && day === today()) toast("🔥 Streak saved for today!");
@@ -1019,10 +1070,69 @@ function renderProgress() {
     ${r.change ? `<br>🔧 ${esc(r.change)}` : ""}${r.goal ? `<br>🎯 ${esc(r.goal)}` : ""}</div>`).join("")}</div>` : ""}`;
 }
 
+/* ---------- QUEST EDITOR ---------- */
+function questEditor() {
+  let kind = "daily", days = [1, 2, 3, 4, 5];
+  const body = () => {
+    const routines = S.quests.filter(q => q.kind !== "once");
+    const once = S.quests.filter(q => q.kind === "once" && q.date >= today()).sort((a, b) => a.date.localeCompare(b.date));
+    const row = (q, sched) => `<div class="task" style="cursor:default"><span class="txt">${esc(q.title)}<br>
+      <span class="small muted">${sched} · ${WHEN[q.when || "afternoon"][0]} · +${q.points}</span></span>
+      <button class="btn ghost sm" data-qdel="${q.id}">✕</button></div>`;
+    const sched = q => (q.days || []).length === 7 ? "Every day" : [1,2,3,4,5,6,0].filter(d => (q.days || []).includes(d)).map(d => DOW[d]).join(" ");
+    return `<div class="row between"><h2>📋 Daily quests <span class="small muted">每日任務</span></h2><button class="btn ghost sm" data-close>Done</button></div>
+    <p class="small muted">Things you need to do anyway, like homework, chores and practice. They show up on the right days and earn points.</p>
+    <label class="q">What do you need to do?</label>
+    <input class="field" id="qTitle" maxlength="80" placeholder="e.g. Math homework, Piano 20 min">
+    <div class="row wrapflex" style="margin-top:10px">
+      <button class="chip" data-kind="daily" style="${kind === "daily" ? "background:#ffd9b5" : ""}">Routine (repeats) 固定</button>
+      <button class="chip" data-kind="once" style="${kind === "once" ? "background:#ffd9b5" : ""}">One-time 臨時</button>
+    </div>
+    ${kind === "daily" ? `<div class="row wrapflex" style="margin-top:6px;gap:4px">${[1,2,3,4,5,6,0].map(d => `<button class="chip" data-dow="${d}" style="margin:0;${days.includes(d) ? "background:#ffd9b5;border-style:solid" : ""}">${DOW[d]}</button>`).join("")}
+      <button class="chip" data-preset="wk" style="margin:0">Mon–Fri</button><button class="chip" data-preset="all" style="margin:0">All</button></div>`
+      : `<input type="date" class="field" id="qDate" style="margin-top:6px;max-width:200px" value="${today()}">`}
+    <div class="arow">
+      <select id="qWhen" aria-label="When" style="max-width:none;flex:1;height:44px"><option value="morning">Morning 早上</option><option value="afternoon" selected>After school 放學後</option><option value="evening">Evening 晚上</option></select>
+      <select id="qPts" aria-label="Points" style="max-width:none;flex:1"><option value="5">5 · quick</option><option value="10" selected>10 · normal</option><option value="15">15 · takes effort</option><option value="20">20 · big job</option></select>
+      <button class="btn sm" id="qAdd">Add</button>
+    </div>
+    <h3 style="margin-top:16px">Routines 固定任務</h3>
+    ${routines.length ? routines.map(q => row(q, sched(q))).join("") : `<p class="small muted">None yet.</p>`}
+    <h3 style="margin-top:12px">Coming up 即將到來</h3>
+    ${once.length ? once.map(q => row(q, q.date === today() ? "Today" : q.date.slice(5))).join("") : `<p class="small muted">Nothing coming up.</p>`}`;
+  };
+  modal(`<div id="qe"></div>`, (m, close) => {
+    const box = m.querySelector("#qe");
+    const draw = () => {
+      const keep = box.querySelector("#qTitle")?.value || "";
+      box.innerHTML = body(); box.querySelector("#qTitle").value = keep;
+      box.querySelector("[data-close]").onclick = () => { close(); render(); };
+      box.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => { kind = b.dataset.kind; draw(); });
+      box.querySelectorAll("[data-dow]").forEach(b => b.onclick = () => { const d = +b.dataset.dow; days = days.includes(d) ? days.filter(x => x !== d) : [...days, d]; draw(); });
+      box.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => { days = b.dataset.preset === "wk" ? [1,2,3,4,5] : [0,1,2,3,4,5,6]; draw(); });
+      box.querySelectorAll("[data-qdel]").forEach(b => b.onclick = () => {
+        if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = "Delete?"; return; }
+        S.quests = S.quests.filter(q => q.id !== b.dataset.qdel); const l = S.log[today()]; if (l) l.due = dayGoal(today()); save(); draw();
+      });
+      box.querySelector("#qAdd").onclick = () => {
+        const title = box.querySelector("#qTitle").value.trim();
+        if (!title) { toast("Type what the quest is first"); return box.querySelector("#qTitle").focus(); }
+        if (kind === "daily" && !days.length) return toast("Pick at least one day");
+        const q = {id: uid(), title, kind, when: box.querySelector("#qWhen").value, points: +box.querySelector("#qPts").value, createdAt: Date.now()};
+        if (kind === "daily") { q.days = days.slice().sort(); q.startDate = today(); } else q.date = box.querySelector("#qDate").value || today();
+        S.quests.push(q); const l = S.log[today()]; if (l) l.due = dayGoal(today()); save();
+        box.querySelector("#qTitle").value = ""; toast("Added: " + title); draw();
+      };
+    };
+    draw();
+  });
+}
+
 /* ---------- REWARDS ---------- */
 function renderRewards() {
   const R = $("#tab-rewards"), c = coins();
-  const sorted = [...S.rewards].sort((a, b) => a.cost - b.cost);
+  const sorted = S.rewards.filter(r => r.approved !== false).sort((a, b) => a.cost - b.cost);
+  const pending = S.rewards.filter(r => r.approved === false);
   const nextR = sorted.find(r => r.cost > c);
   R.innerHTML = `
   <div class="card" style="text-align:center">
@@ -1037,10 +1147,28 @@ function renderRewards() {
         <div class="bar thin" style="margin-top:4px"><i style="width:${p}%"></i></div></div>
       <button class="btn sm" data-buy="${r.id}" ${c < r.cost ? "disabled" : ""}>${c < r.cost ? "🔒" : "Get it"}</button></div>`; }).join("")}
   </div>
+  <div class="card">
+    <b>🌠 Make a wish to Mommy</b> <span class="small muted">跟媽咪許願</span>
+    <p class="small muted" style="margin:4px 0 8px">Wish for something and guess how many coins it's worth. Mommy will say yes, maybe with a different number.
+    A really good day earns about 100–150 🪙.</p>
+    <input class="field" id="wTitle" maxlength="80" placeholder="I wish for… e.g. A trip to the batting cages">
+    <div class="arow"><input class="field" id="wCost" type="number" min="10" step="10" placeholder="Coins, e.g. 300" style="max-width:170px">
+      <button class="btn sm" id="wAdd" style="flex:1">Send my wish</button></div>
+    ${pending.length ? `<div class="small" style="margin-top:10px;font-weight:800">Waiting for Mommy 等媽咪確認</div>
+      ${pending.map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span><div class="body"><div class="nm">${esc(r.name)}</div>
+        <div class="small muted">I guessed 🪙 ${r.cost}</div></div><span class="small muted">⏳</span></div>`).join("")}` : ""}
+  </div>
   ${S.redeemed.length ? `<div class="card"><b>My rewards</b>
     ${S.redeemed.slice().reverse().map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span>
       <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">${r.date} · 🪙 ${r.cost}</div></div>
       <span class="small" style="font-weight:800;color:${r.given ? "var(--good)" : "#c76a12"}">${r.given ? "✓ received" : "✋ show a parent"}</span></div>`).join("")}</div>` : ""}`;
+  $("#wAdd").onclick = () => {
+    const name = $("#wTitle").value.trim(), cost = Math.round(+$("#wCost").value);
+    if (!name) { toast("Write your wish first"); return $("#wTitle").focus(); }
+    if (!(cost > 0)) { toast("Guess how many coins it's worth"); return $("#wCost").focus(); }
+    S.rewards.push({id: uid(), icon: "🌠", name, cost, approved: false, wish: true}); save();
+    toast("🌠 Wish sent to Mommy!"); render();
+  };
   R.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => {
     const r = S.rewards.find(x => x.id === b.dataset.buy);
     modal(`<h2>${esc(r.icon)} ${esc(r.name)}</h2><p>Spend <b>🪙 ${r.cost}</b>? You'll have 🪙 ${c - r.cost} left.</p>
@@ -1076,9 +1204,15 @@ function parentPanel() {
   const html = () => `<h2>⚙️ Parent zone</h2>
     <div class="tip small">💡 <b>Tips:</b> Let your child write the chart in their own words; ask the questions, don't give the answers.
     Celebrate effort (streaks, reflections) more than perfection. Do the weekly review together on the weekend.
-    About 🪙 150–250 a week is typical if most actions get done, so price rewards with that in mind.</div>
+    A full day of quests and Mandala actions earns about 100–150 🪙, so price rewards and wishes with that in mind. Your child's wishes wait here for your OK.</div>
+    <h3 style="margin-top:12px">Wishes waiting 心願</h3>
+    ${S.rewards.some(r => r.approved === false) ? S.rewards.map((r, i) => r.approved !== false ? "" : `<div class="pcard">
+      <b>${esc(r.name)}</b> <span class="small muted">· guessed 🪙 ${r.cost}</span>
+      <div class="arow"><input class="field" type="number" min="1" id="wa${i}" value="${r.cost}" style="max-width:110px" aria-label="Coins">
+        <button class="btn green sm" data-wok="${i}">Approve</button><button class="btn ghost sm" data-wno="${i}">Not this time</button></div></div>`).join("")
+      : `<p class="small muted">No new wishes.</p>`}
     <h3 style="margin-top:12px">Rewards</h3>
-    <div id="rwList">${S.rewards.map((r, i) => `<div class="arow">
+    <div id="rwList">${S.rewards.map((r, i) => r.approved === false ? "" : `<div class="arow">
       <input class="field" style="max-width:52px;text-align:center" data-ri="${i}" data-k="icon" value="${esc(r.icon)}">
       <input class="field" data-ri="${i}" data-k="name" value="${esc(r.name)}">
       <input class="field" style="max-width:80px" type="number" min="1" data-ri="${i}" data-k="cost" value="${r.cost}">
@@ -1112,6 +1246,12 @@ function parentPanel() {
       });
       m.querySelectorAll("[data-rdel]").forEach(b => b.onclick = () => { S.rewards.splice(+b.dataset.rdel, 1); save(); rerender(); });
       m.querySelector("#rwAdd").onclick = () => { S.rewards.push({id: uid(), icon: "🎉", name: "New reward", cost: 100}); save(); rerender(); };
+      m.querySelectorAll("[data-wok]").forEach(b => b.onclick = () => {
+        const i = +b.dataset.wok, v = Math.round(+m.querySelector("#wa" + i).value);
+        if (!(v > 0)) return toast("Enter the coins for this wish");
+        S.rewards[i].cost = v; S.rewards[i].approved = true; save(); toast("Approved ✓"); rerender();
+      });
+      m.querySelectorAll("[data-wno]").forEach(b => b.onclick = () => { S.rewards.splice(+b.dataset.wno, 1); save(); rerender(); });
       m.querySelectorAll("[data-give]").forEach(b => b.onclick = () => { S.redeemed.find(r => r.id === b.dataset.give).given = true; save(); rerender(); });
       m.querySelector("#bAdd").onclick = () => {
         const a = parseInt(m.querySelector("#bAmt").value, 10); if (!a) return;
