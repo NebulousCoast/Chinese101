@@ -6,36 +6,36 @@
 <title>My Mandala Chart</title>
 <style>
   :root{ color-scheme: light;
-    --bg:#fff7ec; --card:#fff; --ink:#2d2a26; --muted:#8a7a66;
-    --accent:#ff8a3d; --accent-dark:#e96f1f; --good:#36b37e; --bad:#ef5b5b;
-    --soft:#ffe3c7; --line:#f0d9bf; --gold:#f2b705;
+    --bg:#eef3f8; --card:#fff; --ink:#16263d; --muted:#5b6b82;
+    --accent:#2456c9; --accent-dark:#1a3f99; --good:#36b37e; --bad:#ef5b5b;
+    --soft:#dfe8f4; --line:#d5dfeb; --gold:#f2b705;
   }
   *{box-sizing:border-box}
   html,body{margin:0}
   body{font-family:"Nunito","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
-    background:radial-gradient(circle at 20% -10%,#ffe9d2,var(--bg)) fixed;color:var(--ink);min-height:100vh;
+    background:radial-gradient(circle at 20% -10%,#dde8f7,var(--bg)) fixed;color:var(--ink);min-height:100vh;
     padding:12px 16px 90px}
   .wrap{max-width:680px;margin:0 auto}
   button{font:inherit;cursor:pointer}
   input,textarea,select{font:inherit;color:inherit}
   h1,h2,h3{margin:0}
   .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:12px 0;
-    box-shadow:0 8px 20px -16px #c9864a}
+    box-shadow:0 8px 20px -16px #7f9cc7}
   .muted{color:var(--muted)}
   .small{font-size:.82rem}
   .row{display:flex;gap:8px;align-items:center}
   .between{justify-content:space-between}
   .wrapflex{flex-wrap:wrap}
   .btn{border:none;border-radius:14px;padding:11px 18px;font-weight:800;color:#fff;
-    background:linear-gradient(135deg,var(--accent),#ffb066);box-shadow:0 6px 14px -8px var(--accent-dark)}
+    background:linear-gradient(135deg,var(--accent),#4f86f0);box-shadow:0 6px 14px -8px var(--accent-dark)}
   .btn:disabled{opacity:.45;cursor:not-allowed}
-  .btn.ghost{background:#fff;color:#a9826a;border:1px solid var(--line);box-shadow:none}
+  .btn.ghost{background:#fff;color:#4a6488;border:1px solid var(--line);box-shadow:none}
   .btn.green{background:linear-gradient(135deg,#2fa56f,#5cd69a)}
   .btn.sm{padding:6px 12px;font-size:.85rem;border-radius:10px}
-  .chip{display:inline-block;border:1px dashed var(--accent);color:var(--accent-dark);background:#fff8f1;
+  .chip{display:inline-block;border:1px dashed var(--accent);color:var(--accent-dark);background:#f4f8fd;
     border-radius:99px;padding:4px 11px;margin:3px 4px 3px 0;font-size:.82rem;cursor:pointer}
   .chip:hover{background:var(--soft)}
-  .field{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:#fffdf9;outline:none}
+  .field{width:100%;border:2px solid var(--line);border-radius:12px;padding:10px 12px;background:#fbfdff;outline:none}
   .field:focus{border-color:var(--accent)}
   label.q{display:block;font-weight:800;margin:14px 0 6px}
   .hint{font-size:.8rem;margin-top:3px;min-height:1em}
@@ -51,24 +51,24 @@
   /* progress */
   .bar{height:16px;background:var(--soft);border-radius:99px;overflow:hidden;position:relative}
   .bar>i{display:block;height:100%;width:0;border-radius:99px;
-    background:linear-gradient(90deg,var(--accent),#ffc14d);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+    background:linear-gradient(90deg,var(--accent),#4fb3f0);transition:width .6s cubic-bezier(.2,.8,.2,1)}
   .bar.green>i{background:linear-gradient(90deg,#2fa56f,#7be3ad)}
   .bar.thin{height:9px}
   .bar .mark{position:absolute;top:0;bottom:0;width:2px;background:#fff;opacity:.9}
-  .nudge{border-radius:14px;padding:10px 12px;font-weight:700;background:#fff3e2;border:1px solid #ffd5a8;margin-bottom:10px}
+  .nudge{border-radius:14px;padding:10px 12px;font-weight:700;background:#e8f0fc;border:1px solid #bcd0f0;margin-bottom:10px}
   .nudge.done{background:#e8f8ef;border-color:#a9e3c3;color:#1f7a50}
   .nudge.late{background:#ffecec;border-color:#f5b3b3;color:#a63b3b}
 
   /* today list */
   .daytabs{display:flex;gap:6px}
-  .daytabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:700;color:#a9826a}
+  .daytabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:4px 12px;font-size:.82rem;font-weight:700;color:#4a6488}
   .daytabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
   .group h3{font-size:.95rem;margin:12px 0 6px;display:flex;align-items:center;gap:6px}
   .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:0 0 auto}
   .task{display:flex;align-items:center;gap:10px;padding:10px 12px;border:2px solid var(--line);border-radius:14px;
     background:#fff;margin:6px 0;cursor:pointer;user-select:none;transition:transform .08s,background .2s}
   .task:active{transform:scale(.98)}
-  .task .box{width:28px;height:28px;border-radius:9px;border:2.5px solid #d9c3a8;display:flex;align-items:center;
+  .task .box{width:28px;height:28px;border-radius:9px;border:2.5px solid #b9c7da;display:flex;align-items:center;
     justify-content:center;font-size:1rem;flex:0 0 auto;color:#fff;transition:all .2s}
   .task.done{background:#f0fbf5;border-color:#a9e3c3}
   .task.done .box{background:var(--good);border-color:var(--good)}
@@ -78,10 +78,10 @@
   .task .plus{font-size:.75rem;font-weight:800;color:var(--gold)}
 
   /* tabs nav */
-  nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#fffaf3;border-top:1px solid var(--line);
+  nav.tabs{position:fixed;left:0;right:0;bottom:0;background:#f7faff;border-top:1px solid var(--line);
     display:flex;justify-content:center;z-index:20;padding-bottom:env(safe-area-inset-bottom)}
   nav.tabs .in{display:flex;max-width:680px;width:100%}
-  nav.tabs button{flex:1;background:none;border:none;padding:8px 2px 10px;font-size:.72rem;font-weight:800;color:#b49a7e}
+  nav.tabs button{flex:1;background:none;border:none;padding:8px 2px 10px;font-size:.72rem;font-weight:800;color:#8698b0}
   nav.tabs button b{display:block;font-size:1.35rem;line-height:1.2}
   nav.tabs button.on{color:var(--accent-dark)}
 
@@ -91,10 +91,10 @@
   .blk.sel{outline:3px solid var(--ink)}
   .cell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:5px;
     font-size:clamp(6.5px,1.75vw,10.5px);line-height:1.08;padding:2px;overflow:hidden;word-break:break-word;
-    background:#fff;border:1px solid #f1e4d2}
-  .cell.empty{background:repeating-linear-gradient(45deg,#fffaf4,#fffaf4 4px,#fbefe0 4px,#fbefe0 8px);color:#c9b49a}
+    background:#fff;border:1px solid #dde6f1}
+  .cell.empty{background:repeating-linear-gradient(45deg,#f7faff,#f7faff 4px,#e9eff8 4px,#e9eff8 8px);color:#a3b3c8}
   .cell.pil{color:#fff;font-weight:800}
-  .cell.goal{background:linear-gradient(135deg,#2d2a26,#5b4a39);color:#ffd977;font-weight:900}
+  .cell.goal{background:linear-gradient(135deg,#16263d,#2a4a7f);color:#ffd977;font-weight:900}
   .zoom{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
   .zoom .cell{font-size:.8rem;border-radius:12px;padding:6px;cursor:pointer;flex-direction:column;gap:3px}
   .zoom .cell small{font-size:.66rem;opacity:.8}
@@ -105,11 +105,11 @@
   .pbar-row{margin:9px 0}
   .pbar-row .lbl{display:flex;justify-content:space-between;font-size:.86rem;font-weight:700;margin-bottom:3px}
   .heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
-  .heat div{aspect-ratio:1;border-radius:6px;font-size:.66rem;display:flex;align-items:center;justify-content:center;color:#8a7a66;background:#f6ede1}
+  .heat div{aspect-ratio:1;border-radius:6px;font-size:.66rem;display:flex;align-items:center;justify-content:center;color:#8a7a66;background:#e9eff7}
   .heat .hd{background:none;font-weight:800;aspect-ratio:auto}
   .heat .today{outline:2px solid var(--ink)}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
-  .stats div{background:#fff8f1;border-radius:12px;padding:8px 4px}
+  .stats div{background:#f4f8fd;border-radius:12px;padding:8px 4px}
   .stats b{display:block;font-size:1.35rem}
   .badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
   .badge{text-align:center;border:1px solid var(--line);border-radius:14px;padding:8px 4px;background:#fff}
@@ -118,6 +118,10 @@
   .badge .d{font-size:.66rem;color:var(--muted)}
   .badge.locked{filter:grayscale(1);opacity:.45}
 
+  .hist{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;height:130px;margin-top:10px}
+  .hcol{display:grid;grid-template-rows:1fr auto;gap:3px;min-width:0;text-align:center;font-size:.62rem;color:var(--muted);font-weight:700}
+  .hbar{background:var(--soft);border-radius:6px 6px 3px 3px;position:relative;overflow:hidden}
+  .hbar i{position:absolute;left:0;right:0;bottom:0;background:var(--accent);border-radius:6px 6px 3px 3px}
   /* rewards */
   .coinbig{font-size:2.2rem;font-weight:900}
   .reward{display:flex;gap:10px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;margin:8px 0;background:#fff}
@@ -136,22 +140,22 @@
   .conf{position:fixed;top:-12px;width:9px;height:14px;z-index:70;pointer-events:none;animation:fall linear forwards}
   @keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
   .mood button{font-size:1.6rem;background:none;border:2px solid transparent;border-radius:12px;padding:2px 5px}
-  .mood button.on{border-color:var(--accent);background:#fff3e2}
+  .mood button.on{border-color:var(--accent);background:#e8f0fc}
 
   /* wizard */
   .steps{display:flex;gap:5px;margin:8px 0 2px}
   .steps i{flex:1;height:6px;border-radius:9px;background:var(--soft)}
   .steps i.on{background:var(--accent)}
-  .story{background:#fff8ef;border-left:4px solid var(--accent);padding:10px 12px;border-radius:10px;font-size:.92rem}
+  .story{background:#f4f8fd;border-left:4px solid var(--accent);padding:10px 12px;border-radius:10px;font-size:.92rem}
   .pcard{border:2px solid var(--line);border-radius:14px;padding:10px;margin:8px 0;background:#fff}
   .pcard .top{display:flex;gap:8px;align-items:center}
   .pcard .emo{width:48px;text-align:center;font-size:1.3rem;padding:6px 2px}
-  .qbox{font-size:.84rem;color:#7a6a55;margin:6px 0 2px}
+  .qbox{font-size:.84rem;color:#4d5d75;margin:6px 0 2px}
   .arow{display:flex;gap:6px;margin-top:8px}
   .arow input{flex:1;min-width:0}
-  .arow select{border:2px solid var(--line);border-radius:12px;background:#fffdf9;padding:0 4px;max-width:118px;font-size:.8rem}
+  .arow select{border:2px solid var(--line);border-radius:12px;background:#fbfdff;padding:0 4px;max-width:118px;font-size:.8rem}
   .tip{background:#eef7ff;border:1px solid #cfe5fb;border-radius:12px;padding:8px 10px;font-size:.84rem;margin:8px 0}
-  .load{position:sticky;bottom:0;background:#fffaf3;border-top:1px solid var(--line);padding:8px 0 0;margin-top:10px}
+  .load{position:sticky;bottom:0;background:#f7faff;border-top:1px solid var(--line);padding:8px 0 0;margin-top:10px}
   .checklist label{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font-size:.9rem}
   .hide{display:none !important}
 </style>
@@ -173,15 +177,17 @@
     </header>
     <section id="tab-today"></section>
     <section id="tab-chart" class="hide"></section>
+    <section id="tab-tasks" class="hide"></section>
     <section id="tab-progress" class="hide"></section>
     <section id="tab-rewards" class="hide"></section>
   </div>
 </div>
 <nav class="tabs hide" id="nav"><div class="in">
   <button data-tab="today" class="on"><b>✅</b>Today</button>
+  <button data-tab="tasks"><b>📋</b>My Tasks</button>
   <button data-tab="chart"><b>🪷</b>My Chart</button>
-  <button data-tab="progress"><b>📈</b>Progress</button>
-  <button data-tab="rewards"><b>🎁</b>Rewards</button>
+  <button data-tab="rewards"><b>🌠</b>Wishes</button>
+  <button data-tab="progress"><b>📅</b>History</button>
 </div></nav>
 
 <script>
@@ -674,7 +680,7 @@ function renderWizard() {
     const updLoad = () => {
       const l = dailyLoad(); const pct = Math.min(100, l / 15 * 100);
       $("#loadBar").style.width = pct + "%";
-      $("#loadBar").style.background = l <= 8 ? "linear-gradient(90deg,#2fa56f,#7be3ad)" : l <= 12 ? "linear-gradient(90deg,#ff8a3d,#ffc14d)" : "#ef5b5b";
+      $("#loadBar").style.background = l <= 8 ? "linear-gradient(90deg,#2fa56f,#7be3ad)" : l <= 12 ? "linear-gradient(90deg,#ff8a3d,#4fb3f0)" : "#ef5b5b";
       $("#loadTxt").textContent = `≈ ${l.toFixed(1)} actions/day ` + (l <= 8 ? "👍 just right" : l <= 12 ? "😅 busy!" : "🥵 too much. Make some \"× a week\"");
     };
     p.actions.forEach((a, k) => showHint(k));
@@ -737,7 +743,7 @@ let tab = "today", viewDay = today(), zoomP = null;
 function switchTab(t) {
   tab = t;
   document.querySelectorAll("nav.tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === t));
-  ["today","chart","progress","rewards"].forEach(x => $("#tab-" + x).classList.toggle("hide", x !== t));
+  ["today","tasks","chart","progress","rewards"].forEach(x => $("#tab-" + x).classList.toggle("hide", x !== t));
   render(); window.scrollTo(0, 0);
 }
 document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
@@ -749,7 +755,7 @@ function render() {
   $("#levelLine").textContent = `${lv.icon} ${lv.name} · ${xp} XP`;
   $("#pStreak").textContent = "🔥 " + streak();
   $("#pCoins").textContent = "🪙 " + coins();
-  ({today: renderToday, chart: renderChart, progress: renderProgress, rewards: renderRewards})[tab]();
+  ({today: renderToday, tasks: renderTasks, chart: renderChart, progress: renderProgress, rewards: renderRewards})[tab]();
 }
 
 /* ---------- TODAY ---------- */
@@ -775,6 +781,7 @@ function renderToday() {
   if (viewDay !== t && viewDay !== yest) viewDay = t;
   const due = dueList(viewDay), n = dayNums(viewDay), pct = n.due ? Math.round(n.done / n.due * 100) : 0;
   const [cls, msg] = nudgeMsg();
+  const xp = earned(), lv = level(xp), lvPct = lv.to ? (xp - lv.from) / (lv.to - lv.from) * 100 : 100;
   const goodLine = n.due ? Math.max(1, Math.ceil(n.due / 2)) / n.due * 100 : 50;
   const order = a => a.pi * 10 + a.ai;
   const daily = due.filter(a => a.freq === "daily").sort((a, b) => order(a) - order(b));
@@ -799,12 +806,15 @@ function renderToday() {
   <div class="card">
     ${viewDay === t ? `<div class="nudge ${cls}">${msg}</div>` : `<div class="nudge">📅 Catching up on <b>yesterday</b>. Be honest. Only tick what you really did!</div>`}
     <div class="row between">
-      <b>${viewDay === t ? "Today" : "Yesterday"}: ${n.done} / ${n.due} done</b>
+      <b><span style="font-size:1.5rem">${pct}%</span> ${viewDay === t ? "Today" : "Yesterday"}: ${n.done} / ${n.due} done</b>
       <div class="daytabs"><button data-day="${yest}" class="${viewDay === yest ? "on" : ""}">Yesterday</button><button data-day="${t}" class="${viewDay === t ? "on" : ""}">Today</button></div>
     </div>
     <div class="bar ${pct >= 100 ? "green" : ""}" style="margin-top:8px" title="Streak line at ${Math.round(goodLine)}%">
       <i style="width:${pct}%"></i>${n.due ? `<span class="mark" style="left:${goodLine}%"></span>` : ""}</div>
     <div class="row between small muted" style="margin-top:4px"><span>White line = 🔥 streak saved</span><span>100% = 🌟 +30</span></div>
+    <div class="row between small" style="margin-top:10px;font-weight:800"><span>${lv.icon} ${lv.name} · 🪙 ${coins()} points to spend</span>
+      <span class="muted">${lv.to ? (lv.to - xp) + " XP to " + lv.next[1] : "Max level!"}</span></div>
+    <div class="bar thin" style="margin-top:4px"><i style="width:${lvPct}%;background:linear-gradient(90deg,#e0a800,#ffd24d)"></i></div>
   </div>
   ${reviewDue && viewDay === t ? `<div class="card" style="background:#f3edff;border-color:#d9c8ff">
     <b>🔍 Weekly Coach Time!</b><div class="small">It's been a week. Look back, then tweak your chart. (+30 🪙)</div>
@@ -854,7 +864,7 @@ function renderToday() {
     el.onclick = () => toggleQuest(el.dataset.q);
     el.onkeydown = e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggleQuest(el.dataset.q); } };
   });
-  $("#editQuests").onclick = questEditor;
+  $("#editQuests").onclick = () => switchTab("tasks");
   const qa = () => {
     const v = $("#quickQ").value.trim(); if (!v) return $("#quickQ").focus();
     S.quests.push({id: uid(), title: v, kind: "once", date: viewDay, when: $("#quickW").value, points: 10, createdAt: Date.now()});
@@ -927,7 +937,7 @@ function weeklyReview() {
     (m, close) => {
       const sel = {};
       ["best","low"].forEach(k => m.querySelectorAll(`[data-${k}]`).forEach(c => c.onclick = () => {
-        m.querySelectorAll(`[data-${k}]`).forEach(x => x.style.background = ""); c.style.background = "#ffd9b5"; sel[k] = +c.dataset[k];
+        m.querySelectorAll(`[data-${k}]`).forEach(x => x.style.background = ""); c.style.background = "#cfdcf5"; sel[k] = +c.dataset[k];
       }));
       m.querySelector("#ok").onclick = () => {
         S.reviews.push({date: today(), best: sel.best, low: sel.low, change: m.querySelector("#rvChange").value, goal: m.querySelector("#rvGoal").value});
@@ -964,7 +974,7 @@ function mandalaHTML(interactive) {
         const a = p.actions[RING.indexOf(c)];
         if (!p.title.trim() || !a.text.trim()) { cells.push(`<div class="cell empty"></div>`); continue; }
         const r = interactive ? actRate({...a}) : .15;
-        cells.push(`<div class="cell" style="background:${cellBg(COLORS[pi], r)};color:${r > .55 ? "#fff" : "#2d2a26"}">${esc(a.text)}</div>`);
+        cells.push(`<div class="cell" style="background:${cellBg(COLORS[pi], r)};color:${r > .55 ? "#fff" : "#16263d"}">${esc(a.text)}</div>`);
       }
     }
     const pi = b === 4 ? -1 : RING.indexOf(b);
@@ -984,7 +994,7 @@ function renderChart() {
     <div class="pbar-row"><div class="lbl"><span>Mandala glow this week</span><span>${Math.round(glow * 100)}%</span></div><div class="bar"><i style="width:${glow * 100}%"></i></div></div>
     ${mandalaHTML(true)}
     <div class="legend">Colour = how often you did it in the last 7 days:
-      <span style="background:${cellBg("#ff8a3d", 0)}"></span><span style="background:${cellBg("#ff8a3d", .5)}"></span><span style="background:${cellBg("#ff8a3d", 1)}"></span></div>
+      <span style="background:${cellBg("#2456c9", 0)}"></span><span style="background:${cellBg("#2456c9", .5)}"></span><span style="background:${cellBg("#2456c9", 1)}"></span></div>
     <p class="small muted">Tap an area to zoom in.</p>
     <div id="zoomBox"></div>
   </div>`;
@@ -1006,7 +1016,7 @@ function renderChart() {
       const k = RING.indexOf(c), a = p.actions[k];
       if (!a.text.trim()) { cells.push(`<div class="cell empty" data-addp="${pi}">＋</div>`); continue; }
       const ar = actRate({...a});
-      cells.push(`<div class="cell" data-det="${pi}_${k}" style="background:${cellBg(COLORS[pi], ar)};color:${ar > .55 ? "#fff" : "#2d2a26"}">${esc(a.text)}<small>${freqLabel(a)} · ${Math.round(ar * 100)}%</small></div>`);
+      cells.push(`<div class="cell" data-det="${pi}_${k}" style="background:${cellBg(COLORS[pi], ar)};color:${ar > .55 ? "#fff" : "#16263d"}">${esc(a.text)}<small>${freqLabel(a)} · ${Math.round(ar * 100)}%</small></div>`);
     }
     $("#zoomBox").innerHTML = `<div class="zoom">${cells.join("")}</div>`;
     $("#zoomBox").querySelectorAll("[data-det]").forEach(el => el.onclick = () => { const [a, b] = el.dataset.det.split("_").map(Number); actionDetail(a, b); });
@@ -1016,7 +1026,7 @@ function renderChart() {
 function actionDetail(pi, k) {
   const a = {...S.pillars[pi].actions[k], pi};
   const days = Array.from({length: 14}, (_, i) => addD(today(), i - 13));
-  const dots = days.map(d => `<div title="${d}" style="background:${a.freq === "once" ? (S.onceDone[a.id] === d ? COLORS[pi] : "#f6ede1") : doneOn(d, a.id) ? COLORS[pi] : "#f6ede1"};color:${doneOn(d, a.id) ? "#fff" : ""}">${parseK(d).getDate()}</div>`).join("");
+  const dots = days.map(d => `<div title="${d}" style="background:${a.freq === "once" ? (S.onceDone[a.id] === d ? COLORS[pi] : "#e9eff7") : doneOn(d, a.id) ? COLORS[pi] : "#e9eff7"};color:${doneOn(d, a.id) ? "#fff" : ""}">${parseK(d).getDate()}</div>`).join("");
   const total = Object.values(S.log).filter(l => (l.done || []).includes(a.id)).length;
   modal(`<div class="small muted">${esc(S.pillars[pi].icon)} ${esc(S.pillars[pi].title)}</div>
     <h2>${esc(a.text)}</h2>
@@ -1039,7 +1049,16 @@ function renderProgress() {
     const fut = d > t;
     heat.push(`<div class="${d === t ? "today" : ""}" title="${d}: ${n.done}/${n.due}" style="${fut ? "opacity:.35" : n.done ? `background:${cellBg("#36b37e", r)};color:${r > .55 ? "#fff" : ""}` : ""}">${isPerfect(d) ? "🌟" : parseK(d).getDate()}</div>`);
   }
+  const bars = Array.from({length: 14}, (_, i) => addD(t, i - 13)).map(d => {
+    const n = dayNums(d), r = n.due ? Math.min(1, n.done / n.due) : 0;
+    return `<div class="hcol" title="${d}: ${n.done}/${n.due}"><div class="hbar"><i style="height:${r * 100}%;${isPerfect(d) ? "background:var(--good)" : ""}"></i></div>
+      <span>${DOW[parseK(d).getDay()].slice(0, 2)}</span></div>`;
+  }).join("");
   P.innerHTML = `
+  <div class="card">
+    <b>Last 14 days</b> <span class="small muted">最近兩週 · green = Perfect Day</span>
+    <div class="hist">${bars}</div>
+  </div>
   <div class="card">
     <div class="row between"><b style="font-size:1.1rem">${lv.icon} ${lv.name}</b><span class="small muted">${xp} XP</span></div>
     <div class="bar" style="margin-top:8px"><i style="width:${lvPct}%"></i></div>
@@ -1065,14 +1084,20 @@ function renderProgress() {
     <div class="badges" style="margin-top:8px">${BADGES.map(b => `<div class="badge ${S.badges[b.id] ? "" : "locked"}">
       <div class="i">${b.i}</div><div class="n">${b.n}</div><div class="d">${b.d}</div></div>`).join("")}</div>
   </div>
+  <div class="card"><b>Wishes used</b> <span class="small muted">心願兌換紀錄</span>
+    ${S.redeemed.length ? S.redeemed.slice().reverse().map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span>
+      <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">${r.date} · −${r.cost}</div></div>
+      <span class="small" style="font-weight:800;color:${r.given ? "var(--good)" : "#c76a12"}">${r.given ? "Granted ✓" : "Mommy owes you"}</span></div>`).join("")
+      : `<p class="small muted">No wishes used yet.</p>`}</div>
   ${S.reviews.length ? `<div class="card"><b>🔍 My coach notes</b>${S.reviews.slice(-4).reverse().map(r => `<div class="small" style="margin-top:8px;border-top:1px dashed var(--line);padding-top:6px">
     <b>${r.date}</b>${r.best != null ? ` · rocked ${esc(S.pillars[r.best].title)}` : ""}${r.low != null ? ` · needs love: ${esc(S.pillars[r.low].title)}` : ""}
     ${r.change ? `<br>🔧 ${esc(r.change)}` : ""}${r.goal ? `<br>🎯 ${esc(r.goal)}` : ""}</div>`).join("")}</div>` : ""}`;
 }
 
 /* ---------- QUEST EDITOR ---------- */
-function questEditor() {
-  let kind = "daily", days = [1, 2, 3, 4, 5];
+let qKind = "daily", qDays = [1, 2, 3, 4, 5];
+function renderTasks() {
+  let kind = qKind, days = qDays;
   const body = () => {
     const routines = S.quests.filter(q => q.kind !== "once");
     const once = S.quests.filter(q => q.kind === "once" && q.date >= today()).sort((a, b) => a.date.localeCompare(b.date));
@@ -1080,15 +1105,15 @@ function questEditor() {
       <span class="small muted">${sched} · ${WHEN[q.when || "afternoon"][0]} · +${q.points}</span></span>
       <button class="btn ghost sm" data-qdel="${q.id}">✕</button></div>`;
     const sched = q => (q.days || []).length === 7 ? "Every day" : [1,2,3,4,5,6,0].filter(d => (q.days || []).includes(d)).map(d => DOW[d]).join(" ");
-    return `<div class="row between"><h2>📋 Daily quests <span class="small muted">每日任務</span></h2><button class="btn ghost sm" data-close>Done</button></div>
+    return `<div class="card"><h2>📋 Add a task <span class="small muted">新增任務</span></h2>
     <p class="small muted">Things you need to do anyway, like homework, chores and practice. They show up on the right days and earn points.</p>
     <label class="q">What do you need to do?</label>
     <input class="field" id="qTitle" maxlength="80" placeholder="e.g. Math homework, Piano 20 min">
     <div class="row wrapflex" style="margin-top:10px">
-      <button class="chip" data-kind="daily" style="${kind === "daily" ? "background:#ffd9b5" : ""}">Routine (repeats) 固定</button>
-      <button class="chip" data-kind="once" style="${kind === "once" ? "background:#ffd9b5" : ""}">One-time 臨時</button>
+      <button class="chip" data-kind="daily" style="${kind === "daily" ? "background:#cfdcf5" : ""}">Routine (repeats) 固定</button>
+      <button class="chip" data-kind="once" style="${kind === "once" ? "background:#cfdcf5" : ""}">One-time 臨時</button>
     </div>
-    ${kind === "daily" ? `<div class="row wrapflex" style="margin-top:6px;gap:4px">${[1,2,3,4,5,6,0].map(d => `<button class="chip" data-dow="${d}" style="margin:0;${days.includes(d) ? "background:#ffd9b5;border-style:solid" : ""}">${DOW[d]}</button>`).join("")}
+    ${kind === "daily" ? `<div class="row wrapflex" style="margin-top:6px;gap:4px">${[1,2,3,4,5,6,0].map(d => `<button class="chip" data-dow="${d}" style="margin:0;${days.includes(d) ? "background:#cfdcf5;border-style:solid" : ""}">${DOW[d]}</button>`).join("")}
       <button class="chip" data-preset="wk" style="margin:0">Mon–Fri</button><button class="chip" data-preset="all" style="margin:0">All</button></div>`
       : `<input type="date" class="field" id="qDate" style="margin-top:6px;max-width:200px" value="${today()}">`}
     <div class="arow">
@@ -1096,17 +1121,19 @@ function questEditor() {
       <select id="qPts" aria-label="Points" style="max-width:none;flex:1"><option value="5">5 · quick</option><option value="10" selected>10 · normal</option><option value="15">15 · takes effort</option><option value="20">20 · big job</option></select>
       <button class="btn sm" id="qAdd">Add</button>
     </div>
-    <h3 style="margin-top:16px">Routines 固定任務</h3>
+    </div><div class="card">
+    <p class="small muted" style="margin-top:0">Dream actions for your Mandala live in <b>My Chart → Edit</b>. These are your everyday tasks.</p>
+    <h3>Routine tasks 固定任務</h3>
     ${routines.length ? routines.map(q => row(q, sched(q))).join("") : `<p class="small muted">None yet.</p>`}
     <h3 style="margin-top:12px">Coming up 即將到來</h3>
-    ${once.length ? once.map(q => row(q, q.date === today() ? "Today" : q.date.slice(5))).join("") : `<p class="small muted">Nothing coming up.</p>`}`;
+    ${once.length ? once.map(q => row(q, q.date === today() ? "Today" : q.date.slice(5))).join("") : `<p class="small muted">Nothing coming up.</p>`}</div>`;
   };
-  modal(`<div id="qe"></div>`, (m, close) => {
-    const box = m.querySelector("#qe");
+  {
+    const box = $("#tab-tasks");
     const draw = () => {
+      qKind = kind; qDays = days;
       const keep = box.querySelector("#qTitle")?.value || "";
       box.innerHTML = body(); box.querySelector("#qTitle").value = keep;
-      box.querySelector("[data-close]").onclick = () => { close(); render(); };
       box.querySelectorAll("[data-kind]").forEach(b => b.onclick = () => { kind = b.dataset.kind; draw(); });
       box.querySelectorAll("[data-dow]").forEach(b => b.onclick = () => { const d = +b.dataset.dow; days = days.includes(d) ? days.filter(x => x !== d) : [...days, d]; draw(); });
       box.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => { days = b.dataset.preset === "wk" ? [1,2,3,4,5] : [0,1,2,3,4,5,6]; draw(); });
@@ -1125,57 +1152,67 @@ function questEditor() {
       };
     };
     draw();
-  });
+  }
 }
 
 /* ---------- REWARDS ---------- */
+function badgesHTML() {
+  return `<div class="badges" style="margin-top:8px">${BADGES.map(b => `<div class="badge ${S.badges[b.id] ? "" : "locked"}">
+      <div class="i">${b.i}</div><div class="n">${b.n}</div><div class="d">${b.d}</div></div>`).join("")}</div>`;
+}
 function renderRewards() {
-  const R = $("#tab-rewards"), c = coins();
-  const sorted = S.rewards.filter(r => r.approved !== false).sort((a, b) => a.cost - b.cost);
-  const pending = S.rewards.filter(r => r.approved === false);
-  const nextR = sorted.find(r => r.cost > c);
+  const R = $("#tab-rewards"), c = coins(), xp = earned();
+  const list = [...S.rewards].sort((a, b) => ((a.approved === false) - (b.approved === false)) || a.cost - b.cost);
+  const nextR = list.filter(r => r.approved !== false).find(r => r.cost > c);
   R.innerHTML = `
-  <div class="card" style="text-align:center">
-    <div class="small muted">My coins</div><div class="coinbig">🪙 ${c}</div>
-    ${nextR ? `<div class="small">${nextR.cost - c} more to unlock ${esc(nextR.icon)} <b>${esc(nextR.name)}</b></div>` : `<div class="small">You can afford everything! 🤑</div>`}
-  </div>
-  <div class="card">
-    <b>Reward shop</b> <span class="small muted">· your family sets these up</span>
-    ${sorted.map(r => { const p = Math.min(100, c / r.cost * 100); return `<div class="reward">
-      <span class="ic">${esc(r.icon)}</span>
-      <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">🪙 ${r.cost}</div>
-        <div class="bar thin" style="margin-top:4px"><i style="width:${p}%"></i></div></div>
-      <button class="btn sm" data-buy="${r.id}" ${c < r.cost ? "disabled" : ""}>${c < r.cost ? "🔒" : "Get it"}</button></div>`; }).join("")}
+  <div class="card" style="background:#fff3d6;border-color:#f6d98b">
+    <div class="row between wrapflex">
+      <div><div class="small muted" style="font-weight:800">Points to spend <span>可用點數</span></div>
+        <div class="coinbig">🪙 ${c}</div></div>
+      <div class="small muted" style="text-align:right;font-weight:700">Earned all-time: ${xp}<br>Spent: ${spent()}</div>
+    </div>
+    ${nextR ? `<div class="small" style="margin-top:4px">${nextR.cost - c} more to get ${esc(nextR.icon)} <b>${esc(nextR.name)}</b></div>` : ""}
   </div>
   <div class="card">
     <b>🌠 Make a wish to Mommy</b> <span class="small muted">跟媽咪許願</span>
-    <p class="small muted" style="margin:4px 0 8px">Wish for something and guess how many coins it's worth. Mommy will say yes, maybe with a different number.
-    A really good day earns about 100–150 🪙.</p>
+    <p class="small muted" style="margin:4px 0 8px">Wish for something and guess how many points it's worth. Mommy will say yes, maybe with a different number.
+    A really good day earns about 100–150 points. 媽咪會確認你的心願和點數。</p>
     <input class="field" id="wTitle" maxlength="80" placeholder="I wish for… e.g. A trip to the batting cages">
-    <div class="arow"><input class="field" id="wCost" type="number" min="10" step="10" placeholder="Coins, e.g. 300" style="max-width:170px">
+    <div class="arow"><input class="field" id="wCost" type="number" min="10" step="10" placeholder="Points, e.g. 300" style="max-width:170px">
       <button class="btn sm" id="wAdd" style="flex:1">Send my wish</button></div>
-    ${pending.length ? `<div class="small" style="margin-top:10px;font-weight:800">Waiting for Mommy 等媽咪確認</div>
-      ${pending.map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span><div class="body"><div class="nm">${esc(r.name)}</div>
-        <div class="small muted">I guessed 🪙 ${r.cost}</div></div><span class="small muted">⏳</span></div>`).join("")}` : ""}
   </div>
-  ${S.redeemed.length ? `<div class="card"><b>My rewards</b>
-    ${S.redeemed.slice().reverse().map(r => `<div class="reward"><span class="ic">${esc(r.icon)}</span>
-      <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">${r.date} · 🪙 ${r.cost}</div></div>
-      <span class="small" style="font-weight:800;color:${r.given ? "var(--good)" : "#c76a12"}">${r.given ? "✓ received" : "✋ show a parent"}</span></div>`).join("")}</div>` : ""}`;
+  <div class="card">
+    <b>My wish list</b> <span class="small muted">我的心願清單</span>
+    ${list.length ? list.map(r => {
+      if (r.approved === false) return `<div class="reward"><span class="ic">${esc(r.icon)}</span>
+        <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">I guessed 🪙 ${r.cost}</div>
+        <span class="small" style="font-weight:800;color:#c76a12">⏳ Waiting for Mommy 等媽咪確認</span></div></div>`;
+      const p = Math.min(100, c / r.cost * 100);
+      return `<div class="reward"><span class="ic">${esc(r.icon)}</span>
+        <div class="body"><div class="nm">${esc(r.name)}</div><div class="small muted">🪙 ${r.cost}${r.wish ? " · Mommy said yes ♥" : ""}</div>
+          <div class="bar thin" style="margin-top:4px"><i style="width:${p}%"></i></div></div>
+        <button class="btn sm" data-buy="${r.id}" ${c < r.cost ? "disabled" : ""}>${c < r.cost ? "Need " + (r.cost - c) : "Use points"}</button></div>`;
+    }).join("") : `<p class="small muted">No wishes yet. Write your first wish above!</p>`}
+  </div>
+  <div class="card">
+    <b>Badges</b> <span class="small muted">徽章 · ${Object.keys(S.badges).length}/${BADGES.length} · each +25 🪙</span>
+    ${badgesHTML()}
+  </div>
+`;
   $("#wAdd").onclick = () => {
     const name = $("#wTitle").value.trim(), cost = Math.round(+$("#wCost").value);
     if (!name) { toast("Write your wish first"); return $("#wTitle").focus(); }
-    if (!(cost > 0)) { toast("Guess how many coins it's worth"); return $("#wCost").focus(); }
+    if (!(cost > 0)) { toast("Guess how many points it's worth"); return $("#wCost").focus(); }
     S.rewards.push({id: uid(), icon: "🌠", name, cost, approved: false, wish: true}); save();
     toast("🌠 Wish sent to Mommy!"); render();
   };
   R.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => {
     const r = S.rewards.find(x => x.id === b.dataset.buy);
-    modal(`<h2>${esc(r.icon)} ${esc(r.name)}</h2><p>Spend <b>🪙 ${r.cost}</b>? You'll have 🪙 ${c - r.cost} left.</p>
-      <div class="row between"><button class="btn ghost" data-close>Save my coins</button><button class="btn green" id="ok">Yes, get it!</button></div>`,
+    modal(`<h2>${esc(r.icon)} ${esc(r.name)}</h2><p>Use <b>🪙 ${r.cost}</b> points? You'll have 🪙 ${c - r.cost} left.</p>
+      <div class="row between"><button class="btn ghost" data-close>Save my points</button><button class="btn green" id="ok">Yes, use them!</button></div>`,
       (m, close) => m.querySelector("#ok").onclick = () => {
         S.redeemed.push({id: uid(), rid: r.id, name: r.name, icon: r.icon, cost: r.cost, date: today(), given: false});
-        save(); close(); confetti(90); toast("🎁 Show this to a parent to claim it!"); checkBadges(); render();
+        save(); close(); confetti(90); toast("🎁 Wish sent to Mommy: " + r.name + "!"); checkBadges(); render();
       });
   });
 }
