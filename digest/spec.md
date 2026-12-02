@@ -4507,6 +4507,34 @@ factual claim carries a source link. Where a search turned up nothing solid,
 write "nothing new found today" — do not invent programs, deadlines, or
 prices. Fabricated application deadlines are the worst possible failure here.
 
+### STANDING RULE 11 — RUN THE HEADING COUNT. MECHANICALLY. BEFORE SENDING.
+
+Added 2026-12-02, after shipping a digest with **section 5 missing**.
+
+The 2 Dec email ran sections 1, 2, 3, 4, **6**, a 7-placeholder, and 8 — **six content sections
+where seven were required.** Competitions for the 11-year-old is a daily section and it simply
+was not there. It went out as a follow-up in the same thread within minutes, with the omission
+stated plainly rather than quietly patched.
+
+**The check already existed and was skipped.** The format spec requires counting the section
+headings in the plain-text body and the HTML body **separately**, before sending, because they
+are two documents and a heading can exist in one and not the other. Writing the sections in order
+is not the check; *counting them* is. Do it as a mechanical step with the expected number in
+hand: **on an even date expect 1,2,3,4,5,6,8; on an odd date expect 1,2,3,4,5,7,8. Seven either
+way.**
+
+**Aggravating circumstance, recorded rather than softened: this happened in the same email whose
+lead item was a correction about reading my own instructions carelessly.** Writing a careful
+paragraph about a process failure is not the same as fixing the process, and on 2 Dec the two
+came apart within one document.
+
+**A second, smaller deviation the same day, and it is causally linked to the first:** the email
+printed a **"7 — Challenges" heading on an even date**, saying only that section 7 was not
+running. The alternation rule is 6 **or** 7, *never both*, so a stub under a numbered heading is
+a deviation — and it pushed the visible heading count to eight, which is part of why the missing
+five did not look wrong. **Never print a heading for the section that is not running.** Standing
+Rule 3's purpose is already served by the deadline board carrying dated items from both sections.
+
 ### STANDING RULE 9 — PRICE AND GATE *EVERY STAGE*, AND NAME WHICH ONE HAS THE JUDGES
 
 Learned 2026-12-01, and it cost a correction about money. **The Conrad Challenge was described
@@ -4775,3 +4803,124 @@ named in the listing. Searching for it did not surface the Nature review itself,
 **Do not promote either to the queue until the review is read and the book named.** The queue
 therefore went out at five rather than growing, and the next index-4 turn should try the **9 Oct
 big-tech installment** instead.
+
+
+---
+
+## 2026-12-02 — standing findings
+
+### A FIFTH KIND OF GATE: A GATE ON THE TOOL
+
+The taxonomy had four types. Astrometrica adds a fifth.
+
+| # | Type | Examples |
+|---|---|---|
+| 1 | On the **work** | JEI 13, GitHub 13, FIRST Global 14 |
+| 2 | On the **account**, with a published route through | Zooniverse parental sign-off, iNaturalist child accounts, Seek, Project Euler, anonymous 中文維基百科 editing |
+| 3 | One **nobody will state** | Foldit, Eterna |
+| 4 | On **one part of the activity** | eBird's media uploads at 18; the Conrad Innovation Stage's US$499 (1 Dec) |
+| 5 | **On the TOOL** — NEW 2 Dec | **Astrometrica is Windows-only**, and it is the required software for IASC/AWB asteroid measurement |
+
+**Why type 5 is the easiest to miss: it appears in no eligibility section anywhere.** Nobody is
+excluded, the programme is free and worldwide, and the work still cannot be done without a
+particular operating system. It lives in a software requirement, not in a rules page — so the
+question "who is allowed to do this?" will never surface it. **Add to the gate checklist: what
+software is required, and will it run on this household's machines?**
+
+Practical note for this family: if they run Macs, iPads or Chromebooks, this is a real obstacle,
+and the AWB campaign's **practice images, available in advance**, are the cheap way to find out
+before April rather than during it.
+
+### IASC — THE GATE IS NOW AN ADDRESS, AND THIS IS THE "NAME → PROCESS" RULE PAYING OFF AGAIN
+
+The file has carried IASC's gate as a **name** for weeks: a teacher's or supervisor's
+one-paragraph statement to **Dr Patrick Miller at Hardin-Simmons University**. As of 2 Dec it is
+an email address: **pmiller@hsutx.edu**.
+
+**This is the fifth instance of the rule discovered on 21–28 Nov: when a search for a NAME has
+stalled, search for the stated PROCESS, and the contact falls out of it.** (The others: RSI's
+Taiwan partner → CEE's own FAQ; FIRST Global's Chinese Taipei contact → the country profile page
+reached from the map; IASC's price → published and free; Zooniverse's age rule → written down
+with a route through.)
+
+**Consequence for section 3's ask-ladder: this is now the CHEAPEST ask in the entire file** — one
+paragraph, from any supervising adult, to a named person at a named address. It should be offered
+to the UT department *before* the Conrad coach ask and well before manuscript mentorship. The
+ladder's new order: asteroid-team paragraph → Conrad coach → Foldit/Eterna puzzle → JEI mentor.
+
+**Programme substance, free:** measurements go to the Minor Planet Center, confirmed objects are
+numbered in the official catalogue, and since 2006 the programme reports **3,800 provisional
+detections and 120 numbered asteroids**. Campaigns run throughout the year for schools.
+**Limit:** iasc.cosmosearch.org and science.nasa.gov are both blocked from this container, so the
+campaign schedule itself has never been read here.
+
+### THE REGIONAL-AFFILIATE TRAP — fourth confusable-source pattern, and the second in two days
+
+Searching "IASC 2027" surfaces the **All-Nepal Asteroid Search Campaign 2026–2027**, run by the
+**Nepal Astronomical Society with IASC**. It presents as the answer to "when is the next IASC
+campaign." It is not this family's route:
+
+- Eligibility limited to students, educators and institutions **in Nepal**
+- Applications closed **31 August 2026**
+- Requires **a minimum of 45 participants from the school**, for a year-long commitment
+
+**THE GENERALISATION: a regional affiliate's campaign carries its own eligibility, and it can be
+dramatically harder than the parent programme's.** 45 participants is impossible for this
+household; the global route needs one paragraph from one adult. Same acronym, same partner
+organisation, **opposite difficulty**.
+
+This completes a family of four confusable-source patterns, and the last two are the subtle kind:
+1. A fake or lookalike domain (eternem.app ≠ eternagame.org; projecteuler.chat ≠ projecteuler.net)
+2. A real page about the wrong country's version (the Chinese-language page giving US AMC 8 fees)
+3. **One legitimate organisation running two things with the same acronym** (九九文教's 全美 vs 澳洲 AMC, 1 Dec — and both cost 700元)
+4. **One legitimate programme whose regional chapter runs a far harder campaign** (IASC global vs All-Nepal, 2 Dec)
+
+**The test for 3 and 4 is the same: ask WHOSE programme this page is describing, not whether the
+name matches.**
+
+### NEW TO THE SECTION 6 POOL: THE ASTRONOMERS WITHOUT BORDERS / IASC CAMPAIGN
+
+https://astronomerswithoutborders.org/programs/global-astronomy-month/asteroid-search-campaign
+
+Run with IASC as part of **Global Astronomy Month**, which is **April**. The **2026** edition
+closed registration **3 April 2026** and ran **10 April – 6 May 2026**. **No 2027 schedule
+published as of 2 Dec**, so expect registration in late March or early April 2027 — carried as a
+**pattern, not an announcement**, and now a watch row in the deadline board.
+
+**The reason it matters, and it is one word: its own description says open to "SCHOOLS AND TEAMS
+around the world."** "Teams" is not "schools," and for a homeschooling household that is the
+difference between a door and a wall — this is the first item in the pool whose own wording may
+not require an institution at all.
+
+**What was NOT claimed, deliberately: that a family counts as a team.** Unconfirmed, and precisely
+the kind of inference this file has been burned by (five weeks of a wrongly-blocked AMC 8). The
+email said the wording leaves it open and that one email in March settles it. **Do not upgrade
+this to "available" until the organisers say so in writing.**
+
+Other terms: participants need only internet access; **no cost** to apply or participate; **it is
+selective — in past years 30 teams are chosen**, so registering is not joining; each participating
+school receives ~20 unique image sets per campaign, weather permitting; practice images available
+in advance.
+
+### INDEX 5 (BOOKER) AFTER 2 DEC
+
+**USED 2 Dec: _The Shadow of the Object_ (Chloe Aridjis)** — the first of the six 2026
+longlist-only titles. **FIVE REMAIN:** _Switzy_ (Emma Cline) · _Helen of Nowhere_ (Makenna
+Goodman) · _The Renovation_ (Kenan Orhan) · _The Palm House_ (Gwendoline Riley) · _All Them Dogs_
+(Djamel White). The thirteenth longlisted title has still never surfaced.
+
+**A reception problem to expect for the rest of this vein, seen clearly today:** longlist-only
+titles attract far less critical coverage than shortlistees or winners. For Aridjis **no national
+newspaper or literary-journal review was reachable at all** — only blogs, bookshops and reader
+reviews. So for the remaining five, plan on labelling the dissent as *consistent amateur opinion
+rather than critical consensus*, and treat a convergence of independent readers on the same
+structural complaint as the strongest available signal. That convergence is what carried today's
+entry: several reviewers independently naming **the same half** of the book as the weak one.
+
+### ADDRESSES CONFIRMED 2 DEC
+
+`thebookerprizes.com/the-booker-library/books/the-shadow-of-the-object` ·
+`astronomerswithoutborders.org/programs/global-astronomy-month/asteroid-search-campaign` ·
+and the IASC contact **pmiller@hsutx.edu**.
+
+Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
