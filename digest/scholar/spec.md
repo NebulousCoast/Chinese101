@@ -65,6 +65,14 @@ confirmed.
 | HigherEdJobs | https://www.higheredjobs.com/ | 30 Nov 2026 |
 | The Chronicle — jobs | https://jobs.chronicle.com/ | 30 Nov 2026 |
 | EURAXESS | https://euraxess.ec.europa.eu/ | 30 Nov 2026 |
+| Harvard-Yenching Institute — Visiting Scholars Program | https://harvard-yenching.org/visiting-scholars-program | 3 Dec 2026 |
+| 教育部 法規 — 大專校院推動雙語化計畫補助暨經費使用原則 | https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002094 | 3 Dec 2026 |
+| 南臺科大 研發處 — NSTC 徵求轉知（可讀的轉知範例） | https://aric.stust.edu.tw/tc/news/225-92529-n | 3 Dec 2026 |
+| 同上，校園新聞版 | https://news.stust.edu.tw/id/92529 | 3 Dec 2026 |
+| 臺大師培中心徵才轉知（2027年2月起聘，已截止） | https://tc.edu.tw/page/6ea0d0a0-c3e7-4485-9925-ac95271ad618/news-content?id=247372 | 3 Dec 2026 |
+| 臺師大英語學系 教學組徵才（依篩選條件排除） | https://www.eng.ntnu.edu.tw/?p=27673 | 3 Dec 2026 |
+| 中央大學英文系 tenure-track（領域不符） | https://english.ncu.edu.tw/?p=14431 | 3 Dec 2026 |
+| HYI 窗口（不受理個人申請） | hyiprog@fas.harvard.edu | 3 Dec 2026 |
 
 **Not yet confirmed, so not yet linked:** AERA job board path, AILA job board path, Academic
 Positions, 臺科大 EMI centre, 中興大學 EMI centre. The 全國大專教師人才網 back end
@@ -382,4 +390,168 @@ listing it.
 | Date | Lead item | Notes |
 |---|---|---|
 | 2026-11-30 | NSTC 116年度 專題研究計畫, closing late Dec, her university's date governs | Issue 1, English. Sent on a Monday rather than making her wait for Thursday. Three sections. Both visiting-scholar routes reported closed with next dates. Section 3 reported honestly as not yet a list, with the collision and the source set documented. |
+| 2026-12-03 | **Harvard-Yenching Institute 訪問學者** — the first genuinely open route in two issues | Issue 2. Led with a correction to an EXPECTATION rather than a fact: issue 1 promised MOE schemes, and MOE has no individual-faculty bilingual research grant. Established that NSTC's bilateral calls are a dozen separate country windows that institutional 轉知 catches and search does not. Section 3 became a real list and the list's honest answer was "nothing open that fits" — plus the Taiwan hiring rhythm (Feb 1 / Aug 1 starts, deadlines six months earlier) and the finding that EMI requirements attach to disciplinary posts, not education-discipline posts. |
 | 2026-11-30 | Same, re-sent as 中文版 with links | She asked for Chinese and for links on every resource. The re-send **led with a correction**: the next 國外短期研究 round closes **end of July**, not early August. Verification for the links also produced the three-level 教評會 requirement, the 表I120/I127 document list, the 30-day return limit, Fulbright's three-years-at-rank condition, the reverse-direction fulbrightscholars.org "Taiwan Award", and Spencer's no-indirect-costs and one-proposal-at-a-time rules. **The link rule paid for itself on the first issue** — verifying addresses is what surfaced all of it. |
+
+
+---
+
+## 2026-12-03 — standing findings
+
+### THE UNIFYING FINDING OF THIS DIGEST SO FAR: HER INSTITUTION IS THE GATEKEEPER, IN FOUR DIFFERENT OFFICES
+
+Two issues in, the single most useful thing this digest has learned is not about any one scheme.
+**Almost nothing here is applied for directly. Her own university stands between her and the
+opportunity — but a DIFFERENT OFFICE each time, and knowing which office is most of the work.**
+
+| Opportunity | The office that gates it | What it does |
+|---|---|---|
+| NSTC 專題研究計畫 | **研發處** | Sets an internal deadline earlier than NSTC's; batch-forwards |
+| NSTC 國外短期研究 | **研發處 + 系所／院／校三層教評會** | Three committee levels before forwarding — the hardest scheduling constraint found |
+| **Harvard-Yenching 訪問學者** | **國際處** | **Nominates. Direct applications are not accepted at all** |
+| 教育部 BEST（雙語化學習計畫） | **院 / the university's BEST project team** | There is no individual application; the money flows through the college's plan |
+| NSTC 雙邊協議 | **研發處's 計畫徵求 bulletin** | The only practical way to learn a country window exists |
+
+**So the highest-value question in this digest is rarely "am I eligible?" It is "which office
+in my own university handles this, and when is its internal round?"** That question is cheap —
+usually one phone call — and it is the one that cannot be answered by any amount of searching
+from here. Lead with it whenever a new scheme appears.
+
+**Corollary for how to write this digest:** when an item is institution-gated, the actionable
+step is never "apply by X." It is "ask office Y before X." State the office by name.
+
+### HARVARD-YENCHING INSTITUTE VISITING SCHOLARS — the first open route in two issues
+
+https://harvard-yenching.org/visiting-scholars-program
+
+- **Partner-nomination only.** Exclusively for full-time faculty at HYI's partner institutions
+  in Asia, and **direct applications are not accepted** — the nomination comes through the
+  university's international office.
+- **Taiwan has partner institutions: NTHU's international office hosts a 2027-28 HYI invitation
+  letter.** So the route is open to Taiwanese scholars; whether it is open to *her* depends on
+  whether her university is a partner. **That is the first question, and only her 國際處 can
+  answer it.**
+- **Ineligible: anyone whose non-Asian PhD was obtained within the past five years.** Reads
+  backwards as favourable to a mid-career or senior scholar.
+- One partner's (Macau) materials mention a **three-years-full-time-faculty** service
+  requirement; **unconfirmed as an HYI-wide rule** and recorded as that partner's document.
+- Visit period, 2027-28 cycle: **August 2027 – June 2028**; programme begins 1 August;
+  notification **late February**.
+- Contact **hyiprog@fas.harvard.edu**, but it does not take individual applications.
+- Field fit: humanities and social sciences in Asia — education research sits inside that.
+
+**DEADLINE CONFLICT, THREE-WAY AND UNRESOLVED FROM HERE.** HYI's own general page says the
+annual deadline is **15 September**; older partner invitation letters say **30 September**; and
+CUHK's page was still advertising "now inviting applications for 2027-28" in December 2026,
+which cannot be reconciled with a 15 September 2026 deadline for that cycle. **Work to
+15 September** — the earlier of two conflicting dates, per the standing rule — and note that
+the conflict points at the same answer as everything else here: **the binding date is her
+國際處's internal nomination round, not HYI's.**
+
+### MOE HAS NO INDIVIDUAL-FACULTY BILINGUAL RESEARCH GRANT — AND THE MONEY IS STILL RELEVANT
+
+Issue 1 promised to work outward to "MOE schemes." The honest result is that the promise was
+built on a wrong assumption, which is why issue 2 **led with a correction to an expectation
+rather than to a fact** — a new kind of lead for this digest and worth keeping as a pattern:
+*a statement about what the next issue will cover is a claim, and it gets corrected like any
+other.*
+
+**大專校院學生雙語化學習計畫 (BEST)** is MOE's main bilingual instrument and it is
+**institutional**:
+- Universities apply as 全校型 or 領域型; tracks are 標竿計畫 and 重點培育計畫; 領域型 picks at
+  most two fields. Stated target included 6 全校型標竿學校.
+- **Phase 2 runs 115–121 學年度 in three stages (2+2+3); 115–116 學年度 is stage 1.**
+- Applications require the phase-1 (110–114) self-evaluation plus the phase-2 plan, with
+  **college-level faculty and course data**.
+- Legal basis: 〈大專校院推動雙語化計畫補助暨經費使用原則〉, amended 114年5月 —
+  https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002094
+- Documents are hosted at `best.twaea.org.tw` (台灣評鑑協會 administers). **Only documents were
+  read, not the site's landing page**, so it was not presented as the official portal.
+
+**Why it still matters to her, and this is the advice that replaced the missing grant:** the
+money buys faculty expansion and EMI teaching capacity, and the plan is written in
+**college-level** faculty and course data. So EMI resource inside her university flows through
+**the college's plan**, not through anyone's application form. The route in is to join the
+BEST project team or to get her courses counted in the college's EMI data. **Internal politics,
+not a form** — harder to act on than a deadline, but better than a non-existent application
+route.
+
+### NSTC BILATERAL CALLS ARE A DOZEN WINDOWS, AND SEARCH CANNOT TRACK THEM
+
+- **臺加 (NSTC–NSERC) 2027年度**: internal cutoff 115年3月23日, **past**. Execution
+  1 Jan 2027 – 31 Dec 2029, three years.
+- **臺菲 2026年度**: two-stage — the Philippine side submits to DOST first, then NSTC receives
+  full proposals roughly late April to mid-June 2026.
+- 臺捷 and 臺以 calls also exist.
+- **No 116年度 call for Japan, Germany or the UK surfaced. Recorded as "not found", NOT as
+  "does not exist"** — the distinction this digest holds itself to.
+
+**THE MECHANISM FINDING, which is worth more than any one date: these are not one annual window
+but a dozen country-specific ones scattered through the year, and the thing that reliably
+catches them is the 研發處's 計畫徵求 bulletin, not searching.** University research-office
+relay pages ARE readable from here — 南臺科大's carried the 臺菲 call in full
+(https://aric.stust.edu.tw/tc/news/225-92529-n · https://news.stust.edu.tw/id/92529).
+**Action given: check whether her own 研發處 bulletin offers email subscription or RSS.** If it
+does, this section converts from "I go looking" to "the system notifies her," which is the
+correct division of labour and should be said plainly rather than quietly preserving a job for
+this digest.
+**Limit:** every timetable above came from university relay pages; NSTC's own 徵求專區 has never
+rendered here.
+
+### TAIWAN'S FACULTY HIRING RHYTHM — AND IT MIRRORS THE AMERICAN ONE
+
+Every vacancy found on 3 Dec started on **2月1日 or 8月1日**, with application deadlines roughly
+**six months earlier**. The 2027年2月1日 starts closed in July–August 2026.
+
+**So postings for 2027年8月1日 starts appear between now and spring 2027** — that is the window
+to watch, not the summer. And it is the **same shape as the American finding in issue 1**
+(October/November deadlines for August starts): **hiring is decided in the autumn and begins the
+following summer**, on both sides. Plan recruitment-watching around autumn, not around the start
+date.
+
+### THE EMI / EDUCATION SPLIT IN TAIWANESE VACANCIES — the most practical search finding yet
+
+The postings found split into two groups that **barely overlap**:
+
+| Group | Examples | EMI? | Field? |
+|---|---|---|---|
+| English-medium teaching required | 臺大生物科技與食品營養學程 (營養生化 taught in English); 陽明交大材料系 (rolling call, 2027年2月1日 or 8月1日 starts) | **Yes** | **Not education** |
+| Education / 課程與教學 | 臺大師資培育中心 (2027年2月1日 start; STEM 跨領域教學 and AI 在教育上的應用; its course list for teaching plans **includes 課程與教學**) | **Not mentioned** | **Yes** |
+
+**THE GENERALISATION: in Taiwan, "英語授課" is currently a staffing condition attached to
+DISCIPLINARY department posts, not a condition on EDUCATION-discipline posts.** Consequences for
+how to search, and they are concrete:
+- Searching 英語授課 returns science and engineering lines.
+- Searching 課程與教學 returns posts that never mention EMI.
+- **The overlap, where it exists at all, lives in 師培中心, 雙語教育中心 and 教學發展中心 — not
+  in academic departments.** Watch those units' 人事 announcements directly.
+
+**師資培育中心 is the natural institutional home for 課程與教學 in Taiwan, and it does open
+tenure-track lines** — NTU's was a 助理教授(含)以上 line. Add 各校師培中心 to the source set as a
+first-class target rather than relying on keyword sweeps of the 人才網.
+
+### THE EXCLUSION FILTER IS WORKING, AND IT WAS SHOWN RATHER THAN CLAIMED
+
+臺師大英語學系's 誠徵**教學組**專任(案)教師 (https://www.eng.ntnu.edu.tw/?p=27673) was found and
+**excluded**, because 教學組 is a teaching-track line and she ruled out lecturer/teaching-track
+posts when she set this digest up. 東海大學英語中心's post (2026年8月1日 start, past) is the same
+category. **Printing the exclusion with its reason is better than silently dropping it** — it
+shows her the filter is real, and it teaches the vocabulary (教學組 = teaching track) she needs
+to filter for herself.
+
+Also recorded as shape-right/field-wrong: 中央大學英文系's **Tenure Track Position in Literary
+and Cultural Studies** (https://english.ncu.edu.tw/?p=14431) — correct rank type, wrong field.
+
+### 全國大專教師人才網 IS NAVIGABLE, AND THE LIMIT IS MINE NOT THE SITE'S
+
+The front end (https://tjn.moe.edu.tw/EduJin/) works and individual vacancies have their own
+pages, in the form `tjn.moe.edu.tw/EduJin/Opening/Detail?num=28481`. So it can be read
+posting-by-posting.
+
+**But filtering on the site cannot be done from this container — only what a search index
+captured is reachable.** Said plainly in the email: **this is my limitation, not a shortage of
+vacancies, and she will get a more complete list by filtering the site herself** with
+課程與教學 / 雙語 / 英語授課 / 師資培育. **What this digest can contribute instead is the rhythm,
+the likely institutional homes, and the keywords** — and those three were delivered. That
+division of labour should be stated whenever a source is better used by her than by me, rather
+than pretending to a completeness this container cannot reach.
