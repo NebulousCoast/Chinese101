@@ -4924,3 +4924,138 @@ entry: several reviewers independently naming **the same half** of the book as t
 and the IASC contact **pmiller@hsutx.edu**.
 
 Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
+
+
+---
+
+## 2026-12-03 — standing findings
+
+### TECHNOVATION 2027 IS FULLY RESOLVED, AND TWO OF THE THREE FINDINGS MATTER MORE THAN THE PILOT
+
+Obstacle 4 went on the audit on 1 December and came off on 3 December. From Technovation's own
+pages — https://technovationchallenge.org/program-overview/ and
+https://technovationchallenge.org/program-timeline
+
+**1. TWO TRACKS, and between them the gender filter stops being able to exclude this family.**
+
+| Track | Who |
+|---|---|
+| **Girls Track** (unchanged) | Girls, plus nonbinary, gender-fluid and transgender participants who want to be part of a female-identified environment |
+| **Mixed Track** / Co-Ed Track (**new for 2027**) | **Co-ed or all-boys teams** |
+
+**State the structure, never evaluate which track fits.** Neither child's gender has ever been
+stated. But the structural fact is safe to state and worth stating: **whatever the combination,
+there is now a track, so for this one competition gender eligibility is no longer a filter that
+could shut them out.** That is new this season.
+
+**2. TEAMS CAN BE 1–5 STUDENTS. ONE STUDENT IS A TEAM.** This is the finding that matters most
+and it was not what the search was looking for.
+
+**Teammates has been obstacle number one in this file since October**, with no official matching
+service and four imperfect workarounds. **Technovation is now the only item in the entire file
+where a single child can enter a judged international competition with no teammate, no school
+and no fee.** It does not solve the obstacle generally — Conrad still needs 2–5, the Ethics
+Olympiad and the World Scholar's Cup still need teams — but obstacle 2 must no longer be written
+as universal. **Qualify it every time: "still binds Conrad, the Ethics Olympiad and the World
+Scholar's Cup."**
+
+**3. DIVISIONS ARE SET BY THE OLDEST MEMBER'S AGE on 1 August 2027** — not by each child's own
+age. Beginner 8–12, Junior 13–15, Senior 16–18. **This supersedes the looser phrasing used on
+1 December**, which implied each child's own age placed them.
+
+The consequence is concrete and counter-intuitive: the 11-year-old alone is a **Beginner**; the
+two children entering **together** compete in **the elder child's division**, i.e. potentially
+against 16–18-year-olds. **Two solo entries may serve both children better than one joint
+entry** — and since **each student may join only one team**, it is a choice rather than a both.
+This is a case where the obvious parental instinct (enter the children together) is the worse
+option, so say it whenever Technovation appears.
+
+**Registration opened 11 October 2026**, season began 12 October, **closes 11 March 2027.** Open
+seven weeks already — so it belongs in the deadline board as OPEN NOW, not as a future date.
+
+**Limits recorded:** the pilot's scale is undecided — finalist-team numbers and regional
+representation for those slots are determined **after submissions close in May 2027**, other
+honours June/July. **Not every chapter is in the pilot**; one university chapter states plainly
+it is not, so joining via a chapter requires confirming that chapter supports the wanted track.
+Third-party pages are approximate (one gives 11 Oct registration, another 12 Oct season start).
+
+### INDEX 0 (GATESNOTES) — WEEKLY WATCH RUN 3 DEC, STILL EXHAUSTED
+
+No 2026 holiday list in the index. The only 2026 item is a secondary roundup (YourStory,
+November 2026) drawing on the **July 2026 summer list** and a **September 2026 Ezra Klein Show
+appearance** — neither is a new list, and the summer list's picks are already in the ledger.
+
+**Keep the weekly watch rather than dropping it, for a dated reason:** Gates has historically
+posted the holiday list in **late November or early December** (2023 on 20 Nov; 2024 and 2025
+both reported in early December). So December is precisely the month it would appear, and a
+check in the next two weeks is the one most likely to pay. **The watch is justified by the
+calendar, not by habit** — and if nothing appears by January, narrow it to monthly.
+
+**The substitution continues to work:** the index-4 queue has now covered **six consecutive**
+index-0 or index-4 gaps. Queue after today: **FOUR NAMED UNUSED TITLES** — _The Book of Clouds_
+(Levizzani), _When the Forest Breathes_ (Simard), _The Unconscious_ (Melechi), _The Dark
+Frontier_ (Marlow). Used 3 Dec: _Darwin_ (Browne).
+
+**No new installment was extracted today** — the index-0 watch consumed the search budget that
+would normally go to replenishment, and the 26 Oct language review remains unread with its book
+unconfirmed (candidates: Lewis & Knight's _The Revolutionary Origins of Language_; Beekman's
+_The Origin of Language_). **At four titles the queue is still healthy, but the next index-4 turn
+should extract rather than only draw.**
+
+### A "MILD DISSENT" IS A FINDING, NOT A FAILURE — and must not be inflated
+
+Browne's book produced the weakest dissent this slot has seen: the only real reservation in the
+one reachable substantive review is a **balance** point (the published work dominates while the
+letters are where the book comes alive). There was a temptation to dress that up into a
+criticism, and it was refused.
+
+**The rule: report the dissent at the strength it actually has, and say when that strength is
+low.** A manufactured objection is the mirror image of a publisher blurb — both make the entry
+look better researched than it is. Equally, **"no Nature review found" was printed as not-found
+rather than as not-existing**, because nature.com does not load here. The two halves of honesty
+in this slot are refusing to inflate criticism and refusing to convert an unreachable source
+into an absent one.
+
+### SECTION 8: A DELIBERATE BREAK FROM A FOUR-DAY FAMILY
+
+30 Nov (place vs people), 1 Dec (building vs ground), 2 Dec (observation vs observer) were all
+one question wearing different clothes: **can a thing be separated from its context?** The rule
+says to SAY SO when a question is a relative — which was done each day.
+
+**On 3 Dec the family was broken on purpose and the break was announced**, because the second
+half of that rule matters too: *recognising a pattern matters, and so does noticing when one has
+been going on long enough.* The new question — if private notes and published work disagree,
+which is what the person really thought — is close to an inverse: not whether two things can be
+separated, but **which of two to believe when they cannot both be right.**
+
+**Carry this as a pacing rule for section 8: three consecutive relatives is the limit, then break
+it and say that you are breaking it.** An unbroken run stops teaching pattern-recognition and
+starts teaching that every question has the same answer. (The earlier precedent: 28 Nov broke an
+eleven-day epistemic run for the same reason.)
+
+### THE AUDIT HAS A NEW CLOSING LINE, AND IT IS WORTH NOTICING
+
+For the first time in this file's history, the "what is unblocked and needs nobody's permission"
+list closes with **a judged international competition** (Technovation registration: open, free,
+no school, no teammate, no adult's signature, closes 11 March) rather than with a problem set.
+
+That list has read the same way for weeks — Advent of Code, past papers, Project Euler, a Calling
+Bullshit case study — all solitary practice. **An entry that a stranger will judge is a different
+kind of item, and it is the thing the family actually asked for in sections 5 and 7.** Worth
+flagging in future issues whenever the closing line changes character.
+
+### ADDRESSES CONFIRMED 3 DEC
+
+`technovationchallenge.org/program-timeline` · `press.princeton.edu/node/70639` ·
+`sciencenews.org/article/charles-darwin-new-biography-evolution` ·
+`victorianweb.org/science/darwin/browne.html`
+
+Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
+
+### STANDING RULE 11 RAN AND PASSED
+
+First full application after the 2 Dec failure. Expected set for an odd date —
+**1, 2, 3, 4, 5, 7, 8** — was written out before composing, all seven were present in both
+bodies, and **no heading was printed for section 6** (the 2 Dec deviation). The archive's
+`grep "^## "` confirmed the same set. **Writing the expected set down first is what made the
+check work; counting afterwards is too late to be a check.**
