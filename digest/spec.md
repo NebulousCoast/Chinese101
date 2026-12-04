@@ -5059,3 +5059,137 @@ First full application after the 2 Dec failure. Expected set for an odd date —
 bodies, and **no heading was printed for section 6** (the 2 Dec deviation). The archive's
 `grep "^## "` confirmed the same set. **Writing the expected set down first is what made the
 check work; counting afterwards is too late to be a check.**
+
+
+---
+
+## 2026-12-04 — standing findings
+
+### A RECURRING EVENT'S LOCATION IS NOT A PROPERTY OF THE EVENT — new rule, and it cost a downgrade
+
+**This file has described the World Scholar's Cup as having "its Hsinchu round" for weeks, and
+listed it among the four real routes around the teammate obstacle on the strength of being
+reachable without leaving Taiwan.** On 4 Dec the organisers' own calendar
+(https://www.scholarscup.org/calendar/) showed the only Hsinchu listing as the **2026** season —
+Hsinchu County American School, **21–22 March 2026**, passed — and the readable 2027 rounds ran
+**Rabat 22–23 Jan 2027** through **Hanoi 30 Apr–2 May 2027** with **no Taiwan entry**.
+
+**Status recorded honestly: NOT FOUND, not CANCELLED.** The calendar excerpt was truncated and
+rounds are added through a season. But the claim can no longer be made at its former strength,
+so it was downgraded in the email rather than repeated or quietly dropped.
+
+**THE RULE: a deadline gets re-verified here every time it appears; a VENUE was treated as
+furniture. Both are annual facts.** For any recurring event in the pool, the location is as
+perishable as the date — re-check both. This applies directly to the World Scholar's Cup's
+Hsinchu round, the Conrad Summit's Houston venue, the FIRST Global Challenge's host country, and
+any Taiwanese 簡章 naming a test centre.
+
+**What survives, and it is why the item stays in the pool: independent teams can enter with no
+school**, which is rare. **The problem is geography, not eligibility** — a distinction worth
+drawing every time, because geography can be solved with money and eligibility cannot. **The one
+narrow question to put to the organisers: is a Taiwan round planned for 2027?** If no, this
+becomes a competition that costs flights and should be weighed against Technovation (free,
+online, accepts a team of one).
+
+2027 rounds readable across East and Southeast Asia: Tokyo, Beijing, Shanghai, Jeju, Penang,
+Manila, Bali. Each round has its own page carrying a registration form.
+
+### FIRST GLOBAL IS NATIONAL SELECTION, NOT AN OPEN ENTRY — and this reclassifies the item
+
+From FIRST Global's own material, 4 Dec: **there is no public open call for teams.** Once a team
+is confirmed to attend, FIRST Global emails registration instructions to that team's **official
+mentor**; **individual students do not register directly** for the international event. The route
+runs through the country's **national partner**, and the published advice is to begin at the
+national team profile and contact that partner about selection.
+
+**THE RECLASSIFICATION, and it corrects this file's own framing:** FIRST Global has been sitting
+in the "find the contact and apply" category, on the strength of the 25 Nov finding that the
+Chinese Taipei contact is on the country profile page reached from the map. That finding is
+correct and still useful — **but the contact is the START OF A SELECTION PROCESS, NOT AN ENTRY
+FORM.** The item belongs with **Taiwan's MOE olympiad pipeline**: national selection, where a
+partner organisation picks one team to represent the country. **Not a gate negotiated by being
+eligible — a gate where somebody chooses.**
+
+So the honest framing to use from now on: **worth one email asking how selection works and when,
+but not a competition the family can enter by deciding to.** Set expectations in the email
+itself; this is the second item (after the MOE pipeline) where the obstacle is a decision rather
+than a rule.
+
+**2027 host: a third-party programme page says MADRID, SPAIN — NOT confirmable on any FIRST
+Global page**, with dates and theme listed as TBA. The 2026 event in **South Korea** (City of
+Incheon, Incheon Tourism Organization) WAS confirmable from FIRST Global's own press release.
+**Carry Madrid as unconfirmed** and re-check before it appears again.
+
+### THE SECTION 6 QUESTION, SHARPENED INTO A FOUR-WAY TEST
+
+October's framing asked "who decides who sits this — a government office, a school, or a
+cashier?" Two items on 4 Dec produced answers that framing could not hold, so it now has four
+terms:
+
+**WHO DECIDES WHETHER THIS CHILD TAKES PART — a government office, a NATIONAL PARTNER, a school,
+a cashier, or NOBODY?**
+
+| Answer | Example | Can effort or money fix it? |
+|---|---|---|
+| A government office | MOE olympiad pipeline (縣市主管機關 must register a 自學 student) | No |
+| **A national partner** | **FIRST Global's Chinese Taipei partner selects the team** | **No** |
+| A school | American programmes using enrolment as a residency proxy | No |
+| A cashier | 九九文教's AMC 8 個別報名; TRPEC | Yes — money |
+| **Nobody, but you must reach the venue** | **World Scholar's Cup rounds** | **Yes — money** |
+| Nobody at all | Technovation (team of one, free, online) | Not needed |
+
+**The point of the table: the last two columns are the actionable ones.** An obstacle that money
+or effort can solve is a different kind of thing from one where a person chooses, and the email
+should always say which kind it is. This also explains why Technovation leapt to the top of the
+pool on 3 Dec — it is the only row where nobody decides at all.
+
+### INDEX 1 (NYT) AFTER 4 DEC
+
+**USED 4 Dec: _Say Nothing_ (Keefe), #19.** Remaining with a STATED rank: **#18 _Lincoln in the
+Bardo_ — George Saunders. UNUSED.** The Penn library guide remains the only numbered source that
+has ever loaded here, and **that provenance was restated in the email rather than assumed known**
+— worth continuing, because every rank in this slot rests on one third-party guide.
+
+**A reception pattern for this vein, now seen twice:** the major newspaper reviews of a
+2019-or-earlier title are routinely unreachable from this container, so the dissent available is
+whatever smaller outlets and independent critics the index kept. On 2 Dec (Aridjis) that produced
+amateur convergence; on 4 Dec (Keefe) it produced **named political criticism**, which is far
+stronger. **Where a book is politically contested, the smaller sources are an advantage, not a
+handicap** — IrishCentral and Reardon gave a sharper objection than a prize citation would have.
+
+### A CONTESTED READING IS NOT A SETTLED FLAW — report the pushback too
+
+Reardon's claim that Keefe arranges the evidence to point at Gerry Adams is a serious objection,
+and **a reader in his own comments disputes it.** The email printed both.
+
+**The rule: when the dissent itself is disputed, say so in the same breath.** Reporting an
+objection without its rebuttal converts one critic's reading into a fact about the book — the
+same failure mode as treating a publisher blurb as reception, pointed the other way. This sits
+beside the 3 Dec rule against inflating a mild dissent: **report criticism at its real strength
+and with its real status.**
+
+### ADDRESSES CONFIRMED 4 DEC
+
+`scholarscup.org/calendar/` ·
+`irishcentral.com/news/irishvoice/bestseller-say-nothing-get-gerry-adams-exercise` ·
+`patricktreardon.com/book-review-say-nothing-a-true-story-of-murder-and-memory-in-northern-ireland-by-patrick-radden-keefe/` ·
+`lithub.com/on-the-politics-and-pressures-of-chronicling-a-50-year-old-murder/`
+
+Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
+
+### RSI AT SEVEN DAYS — THE ADVICE CHANGED FROM EXHORTATION TO ARITHMETIC
+
+Repeating "send the email" for a fourth consecutive issue would have been nagging rather than
+useful, so the 4 Dec email gave the sum instead: **recommendations take about a week to arrive
+even from people who say yes immediately, so if nobody has been asked yet, the realistic outcome
+of this cycle is an answer about Taiwan's CEE partner that makes the 2028 cycle
+straightforward** — which is worth having and is **not a failure**.
+
+**Carry this as a pacing rule: when a deadline is close enough that the likely outcome has
+changed, say what the new likely outcome is instead of repeating the original advice.** Naming
+the fallback as a real success is more honest than counting down to a miss.
+
+### STANDING RULE 11 RAN AND PASSED, SECOND CONSECUTIVE DAY
+
+Expected set for an even date — **1, 2, 3, 4, 5, 6, 8** — written out before composing; all seven
+present in both bodies; **no heading printed for section 7**. Archive `grep "^## "` confirmed.
