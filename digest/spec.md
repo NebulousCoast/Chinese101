@@ -5193,3 +5193,145 @@ the fallback as a real success is more honest than counting down to a miss.
 
 Expected set for an even date — **1, 2, 3, 4, 5, 6, 8** — written out before composing; all seven
 present in both bodies; **no heading printed for section 7**. Archive `grep "^## "` confirmed.
+
+
+---
+
+## 2026-12-05 — standing findings
+
+### CHECK ON THE ANNIVERSARY, NOT AT THE END OF THE WINDOW — new habit, and it is cheap
+
+Last year's Taiwan AMC 8 registration opened **5 December**. So 5 Dec 2026 was checked rather
+than waiting for "sometime in December". **Nothing published** — registration remains
+預計十二月開放, and fee, exact window and grade rule are all still unpublished.
+
+**The habit is worth keeping even though it produced nothing today:** for any item whose opening
+date is known only as a month, the anniversary of last year's opening is the single highest-value
+day to look, and it costs one search. Applies to the AMC 8 window, the John Locke cycle (opened
+2 February 2026), and UTeach/Theatre camps (February–March). **Record the anniversary, not the
+month.**
+
+### THE MIRROR-IMAGE TRAP FIRED AND HELD — and the same pages paid for the search anyway
+
+Searching in Chinese for 九九文教's 2027 announcement returned **the United States AMC 8** (early
+US$55 closed 28 Oct 2026, regular US$75 by 5 Jan 2027, late US$115 by 14 Jan, ten-student bundles
+US$25). **US dollar figures mean the wrong page; the 19 Oct rule worked.**
+
+**But three facts from those pages are genuinely useful, and that is itself a finding — a trapped
+search is not always a wasted one:**
+
+1. **MAA's 2027 AMC 8 competition window is 21–27 January 2027, and Taiwan's 22 January sits
+   inside it.** **The first time an American source has CORROBORATED rather than contaminated a
+   Taiwanese date in this file.** Worth saying out loud, because the standing rule trains
+   suspicion of US pages and suspicion is not the same as uselessness.
+2. **MAA's own eligibility: grade 8 or below AND under 15.5 years old on competition day.** The
+   11-year-old in grade 5–6 clears both comfortably. **This does not establish 九九文教's published
+   rule** — but it means **the unpublished grade rule is very unlikely to be the thing that
+   excludes this child**, which lowers the anxiety of waiting without inventing a fact.
+3. **MAA's own process is that STUDENTS DO NOT REGISTER WITH MAA** — registration runs through a
+   qualified school, university, math circle or learning centre and its Competition Manager.
+   **This explains the whole architecture: 九九文教 is Taiwan's 承辦單位, and 個別報名 through them
+   is THE ROUTE, not a workaround.** One American centre published its own 31 Dec deadline
+   differing from MAA's schedule — so **the organiser's deadline is not the deadline you face;
+   your centre's is.** Identical in shape to the scholar digest's rule that a university's 研發處
+   closes before the funder does. **Two digests, one lesson: the intermediary sets the real date.**
+
+### "ETHICS OLYMPIAD" IS A CROWDED NAMESPACE — the cause of seven weeks of failure
+
+The Australasian Ethics Olympiad has been BLOCKED since late October: no 2027 date or fee ever
+read, Taiwan never among the organiser-listed regions (Australia, New Zealand, Hong Kong,
+Singapore, India), ethicsolympiad.org unreachable from this container. **On 5 Dec the reason the
+searching keeps failing was identified: at least four distinct competitions run by four different
+organisations answer to that name or one adjacent to it.**
+
+| Item | Operator | Why it is not the one |
+|---|---|---|
+| **The Ethics Cup** — https://ethicscup.wp.st-andrews.ac.uk/registration/ | St Andrews | 2027 registration IS open, but **schools** register, pick a region from a map, pay a local organiser, and registration is not secured until that organiser confirms payment. **Regions are British** |
+| **"TKEthics Global Olympiad"** | Modus Ponens Institute | A Google Doc describing an Ethics Olympiad with a middle-school track whose top **North American** teams reach a Middle School International final. **Undated**; relation to the Australasian body unknown |
+| **Practical Ethics and Responsibility Competition 2027** — https://uehiro.ox.ac.uk/node/5015831 | Oxford Uehiro | Described as open; no dates, fees or divisions visible |
+| **NHSEB** | UNC-based | Already in the dead list: US accredited high school + administration endorsement; US$175 before 1 Nov / US$250 after; deadline 15 Jan 2027 |
+
+**THE PATTERN, now seen three times across both digests:** 九九文教 running two things called AMC
+(1 Dec), EMI colliding with EMIS and Engineering Ministries International (scholar digest,
+30 Nov), and now this. **A name shared by several organisations defeats search, and no amount of
+searching fixes it.**
+
+**THE CONSEQUENCE, which should have been reached sooner: one email to admin@ethicsolympiad.org
+is not the EASIEST way to settle this — it is the ONLY way.** Stop treating the email as a
+fallback after another search attempt; it is the method. Standing Rule 4 still requires an
+attempt at the primary page each time the item appears, but the attempt should now be *one*
+targeted try, not a sweep, and the email should be restated as the only route every time.
+
+### NEW CANDIDATE: INTERNATIONAL LOGIC OLYMPIAD — recorded as a LEAD, not an item
+
+https://www.logicolympiad.org/junior/overview/registration — a third-party summary states a
+**Junior division**, **US$50** fee, **October-to-March** season. **A junior division in a
+reasoning competition is precisely what this file has been short of for the 11-year-old**, and it
+is the first new candidate for the section 7A slot in weeks.
+
+**NOT DONE, and printed as not done:** the page was not opened; fee, age bands, Taiwan
+eligibility and the operator are all unconfirmed. **Under Standing Rule 6 and the pool rules it
+does not enter on a third-party summary.** It went into the email as a lead the family may want to
+look at before this digest can, and as **obstacle 8 — blocked by nothing except my own
+verification.** **Verification owed on the next odd-dated issue; do not let it drift.**
+
+### A TRAPPED SEARCH IS NOT ALWAYS A WASTED SEARCH — new reading discipline
+
+Twice today a search returned the wrong thing and the wrong thing was still worth reading: the US
+AMC pages gave MAA's competition window, eligibility floor and registration architecture; the
+Ethics Olympiad sweep gave the namespace diagnosis and a new candidate. **So when Standing Rule 7
+fires and a page is identified as the wrong country's or the wrong organisation's, DISMISS THE
+NUMBERS BUT READ THE STRUCTURE.** Fees, dates and deadlines on a wrong-country page are poison;
+eligibility floors, registration architecture and the identity of the intermediary are often the
+same worldwide and are exactly what the right page is too obscure to tell us.
+
+### INDEX 2 (LE MONDE) AFTER 5 DEC
+
+**USED 5 Dec: #13 _L'Être et le Néant_ (Sartre).** Remaining from the mirror-numbered band:
+**#14 _Le Nom de la rose_ (Eco, 1980) · #16 _Paroles_ (Prévert, 1946) · #17 _Alcools_
+(Apollinaire, 1913) · #18 _LE LOTUS BLEU_ (Hergé, 1936)** — four named unused titles with stated
+ranks. **#18 remains the find: a Tintin volume on the list, and the only title this slot has ever
+produced that the 11-year-old could read unaided.** Consider breaking strict descending order to
+use it when the section needs a "yes" for the younger child.
+
+**Sixth application of "an adjacency is not a rank":** Sartre was refused twice in November on
+order-only evidence and admitted today only because the mirror states the number.
+
+### FOR FRENCH PHILOSOPHY ON THIS LIST, THE EDITION IS PART OF THE BOOK
+
+Second instance in two weeks, so it is now a rule rather than a coincidence:
+
+| Book | The edition problem |
+|---|---|
+| Beauvoir, _Le Deuxième Sexe_ (23 Nov) | Parshley 1953 **cut over 10%** at the publisher's request; Borde/Malovany-Chevallier 2009 is unabridged but Moi's LRB essay says it over-literalises. **No uncontested English edition.** |
+| Sartre, _L'Être et le Néant_ (5 Dec) | **Barnes 1956 contains various errors** per a Sartre Studies International review; **Richmond, Routledge 2018, 848pp** is the second translation. **Barnes renders _motif_ as "cause"; Richmond gives "reason"** — fatal in a book arguing action is not caused the way events are. **Richmond for a first reading.** |
+
+**Whenever this slot produces a French title, check which translation is being recommended before
+recommending the book.** A concrete lexical example beats a general warning: *motif* → cause vs
+reason is what makes the point land.
+
+### ADDRESSES CONFIRMED 5 DEC
+
+`plato.stanford.edu/archives/fall2023/entries/sartre/` ·
+`berghahnjournals.com/view/journals/sartre-studies/26/1/ssi260103.xml` ·
+`ethicscup.wp.st-andrews.ac.uk/registration/` · `uehiro.ox.ac.uk/node/5015831` ·
+`logicolympiad.org/junior/overview/registration` (**unverified — a third-party summary cited this
+path; not opened**)
+
+Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
+
+### SECTION 8 PACING — THIRD DISTINCT FAMILY THIS WEEK, ANNOUNCED
+
+30 Nov–2 Dec: can a thing be separated from its context (place, ground, observer). 3–4 Dec: a
+pair about **records** — which to believe, and whether a private one may be opened. 5 Dec:
+**self-deception**, needing no documents at all.
+
+**The 3 Dec pacing rule (three consecutive relatives is the limit, then break and say so) is
+holding, and the announcements are doing real work** — the email now names the family, says
+whether today continues or breaks it, and why. Keep that; it is the part that teaches
+pattern-recognition rather than just supplying a question.
+
+### STANDING RULE 11 RAN AND PASSED, THIRD CONSECUTIVE DAY
+
+Expected set for an odd date — **1, 2, 3, 4, 5, 7, 8** — written out before composing; all seven
+present in both bodies; **no heading printed for section 6**. Archive `grep "^## "` confirmed.
