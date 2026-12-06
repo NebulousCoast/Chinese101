@@ -5335,3 +5335,145 @@ pattern-recognition rather than just supplying a question.
 
 Expected set for an odd date — **1, 2, 3, 4, 5, 7, 8** — written out before composing; all seven
 present in both bodies; **no heading printed for section 6**. Archive `grep "^## "` confirmed.
+
+
+---
+
+## 2026-12-06 — standing findings
+
+### STANDING RULE 11 PARTIALLY FAILED — THE TWO COUNTS MUST COMPARE THE BODIES, NOT JUST THE SET
+
+**The 6 Dec plain-text body carried a "7 — Challenges" stub** saying section 7 was not today's
+section. **The HTML body correctly omitted it.** The plain text therefore showed eight numbered
+headings and the HTML seven.
+
+**Two separate faults, and the second is the one that matters:**
+
+1. **The section-7 stub is the same deviation recorded on 2 December** — "never print a heading
+   for the section that is not running" — **repeated four days later.** A recorded deviation
+   recurring is worse than a new one.
+2. **The check was run against the expected SET, not against each body independently.** Standing
+   Rule 11 says "count the headings in each body SEPARATELY, because they are two documents." On
+   6 Dec the expected set (1,2,3,4,5,6,8) was written out and verified as *present* — which it
+   was, in both — **but nothing compared the two bodies to each other**, so a heading present in
+   one and absent in the other passed.
+
+**THE RULE, RESTATED SO IT CANNOT BE SATISFIED BY HALF THE WORK: list the headings of the
+plain-text body; list the headings of the HTML body; confirm the two lists are IDENTICAL; then
+confirm that list equals the expected set.** Three steps, not one. Presence in "the email" is not
+a check when the email is two documents.
+
+**Severity, stated honestly:** no content was missing and no advice changed, so no correction
+email was sent — but it is logged here and was disclosed to the user, because the whole value of
+Rule 11 is that it catches structural divergence and this is precisely the divergence it exists
+for.
+
+### CITY NATURE CHALLENGE 2027 — NEW TO THE SECTION 6 POOL, AND IT SCORES WELL ON EVERY TEST
+
+**30 APRIL – 3 MAY 2027**, confirmed from two independent pages including the official site.
+https://citynaturechallenge.org/ · https://www.citynaturechallenge.org/participate
+
+A four-day global bioblitz: photograph **wild** plants, animals and fungi, upload to iNaturalist,
+and the observations enter a real biodiversity dataset. **Free.** The 2026 edition (24–27 April)
+drew **more than 650 cities** per a UK national-biodiversity source. **Identification phase dates
+for 2027 are listed as to-be-decided.**
+
+**Why it is the strongest new section 6 item in weeks, measured against this file's own tests:**
+
+| Test | Answer |
+|---|---|
+| Who decides whether this child takes part? | **Nobody.** No school, no teammate, no adult's signature |
+| Is the collaboration real (shared artefact, not an audience)? | **Yes** — a shared dataset |
+| **Whose name ends up on the record?** | **The child's.** Observations sit under the observer's own iNaturalist account, and a **guardian-created child account on iNaturalist is the child's** (established 30 Nov) — *the distinction that failed for Zooniverse* |
+| Cost | **Free** |
+
+**THE CAUTION, APPLYING THE 4 DEC VENUE LESSON IMMEDIATELY: the challenge is organised CITY BY
+CITY.** Cities wanting in must register by **January 2027**, and the participating-cities list is
+published only in **early 2027**. **No 2027 city list was found, so whether a Taiwanese city is in
+CANNOT BE STATED.** Recorded as not-found, and explicitly framed as not repeating the World
+Scholar's Cup error of treating a location as a permanent property of an event. **Watch the city
+list in early 2027.** Observations can be made anywhere, but the city project, the comparison and
+the local organisers are what make it an event rather than a walk.
+
+**THE PRACTICAL GATE, and it is a sixth kind worth noting: A GATE ON THE SUBJECT MATTER.**
+"Wild" is defined as **not placed or tended by people**, so **pets, zoo animals, potted plants and
+PLANTED CITY TREES all fail.** For an urban Taiwanese family that excludes most of what is
+nearby and points at **parks, riverbanks, walls, drains and weeds.** Nobody is excluded and
+nothing is unaffordable — **the restriction is on what counts as a valid contribution**, which no
+eligibility section would ever mention. Add to the gate taxonomy alongside type 5 (a gate on the
+TOOL, Astrometrica/Windows, 2 Dec).
+
+### iNATURALIST / SEEK — the year-round frame, and the honest ceiling
+
+https://www.inaturalist.org — the April window is a focusing device; the platform works daily, and
+**the identification work is where the collaboration actually happens**: others confirm or correct
+an identification, which is how an observation becomes **research-grade**. **Seek requires no
+account at all**, making it the lowest-barrier item in the whole section.
+
+**The ceiling, stated every time: research-grade is a real contribution to a dataset and it is NOT
+authorship.** Nobody will cite the 11-year-old. What the child gets is **a verifiable public
+record of work done** — smaller than a credential, and this file has been consistent that the
+smaller thing is still worth having. **Say both halves; the pattern of claiming only the first is
+how the Zooniverse credit question went wrong in October.**
+
+### A SECOND CONSECUTIVE BOOK THAT DIAGNOSES WITHOUT PRESCRIBING — worth tracking, not inflating
+
+5 Dec: Sartre's *Being and Nothingness* has **no account of good faith** in 700 pages, only a
+closing footnote promising an ethics (SEP). 6 Dec: Whittington's *Speak Freely* is **light on
+suggestions** for responding to campus speech restrictions (ALA Intellectual Freedom).
+
+**Printed as one sentence, framed as a feature of the genre rather than a flaw in either book**,
+with the line offered to the children: *naming a problem precisely is a complete piece of work,
+and it is not the same piece of work as solving it.* **Keep noticing this when it recurs, but do
+not build it into a thesis on two instances** — the 3 Dec rule against inflating a mild dissent
+applies to patterns as well as to criticisms.
+
+### RECEPTION QUALITY IS ITSELF A REPORTABLE FACT — three grades seen in five days
+
+| Date | Book | What dissent was available |
+|---|---|---|
+| 2 Dec | Aridjis, *The Shadow of the Object* | **Amateur convergence only** — blogs, bookshops, readers; no newspaper or journal review reachable. Several independent readers naming the same weak half was the strongest signal obtainable |
+| 5 Dec | Sartre, *L'Être et le Néant* | **Secondary commentary only** — Merleau-Ponty's objection reported through the literature about it, not his own texts |
+| 6 Dec | Whittington, *Speak Freely* | **Four independent named professional reviews** (AAUP *Academe*, Law and Politics Book Review, ALA Intellectual Freedom, SAFS) plus an academic review |
+
+**The grade of the available reception should be stated in the email every time, because it tells
+the family how much weight the dissent can carry.** A convergence of amateur readers, a secondary
+account of a famous objection, and four signed professional reviews are three different kinds of
+evidence, and collapsing them into "critics say" would be the dishonest move.
+
+### SECTION 3 GAINS A TIMING ARGUMENT
+
+New line added to the ask-ladder, and it should stay: **all three asks are better made in December
+or January than in June.** *An academic asked in term time has a diary; an academic asked on
+arrival has a visitor.* The Austin trip is a summer fixture, so the ladder's value depends on
+asking out of season — which also means the asteroid-team paragraph (**pmiller@hsutx.edu**) is
+best sent now, not in July.
+
+### INDEX 3 (PRINCETON/HARVARD) AFTER 6 DEC
+
+**USED 6 Dec: _Speak Freely_ (Whittington), the 2018 Pre-read.** Remaining named unused:
+**_Stand Out of Our Light_ (James Williams, 2019 Pre-read)** · **_The Worlds I See_ (Fei-Fei Li,
+2024)** · **_On the Fringe: Where Science Meets Pseudoscience_ (Michael D. Gordin, 2025)**. Lepore's
+*This America* remains year-unplaced (must be 2020 or 2023). Müller (2017) and the 2013–2016 band
+are used; Morton 2021 used 24 Nov, Salama 2022 used 30 Nov.
+**Three named unused titles — the thinnest this vein has been since it was extended to 2026**, and
+the **Harvard half has still never been explored.** Next index-3 turn should either take Williams
+or open the Harvard side.
+
+### ADDRESSES CONFIRMED 6 DEC
+
+`citynaturechallenge.org/` · `citynaturechallenge.org/participate` ·
+`kewhitt.scholar.princeton.edu/speak-freely` ·
+`aaup.org/academe/issues/spring-2019/campus-free-speech-principles-conflict` ·
+`lpbr.net/2019/03/speak-freely-why-universities-must.html` ·
+`oif.ala.org/book-review-speak-freely-why-universities-must-defend-free-speech/` ·
+`safs.ca/newsletter/review-of-keith-e-whittington-speak-freely-why-universities-must-defend-free-speech/`
+
+Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
+
+### OWED AND NOT YET DELIVERED
+
+**The International Logic Olympiad junior division** was promised verification "next odd-dated
+issue" on 5 Dec. **7 December is that issue. It is still owed and was disclosed as owed in the
+6 Dec email** rather than allowed to drift silently — which is the right handling for a promise
+this file made to itself.
