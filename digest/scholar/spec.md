@@ -65,6 +65,16 @@ confirmed.
 | HigherEdJobs | https://www.higheredjobs.com/ | 30 Nov 2026 |
 | The Chronicle — jobs | https://jobs.chronicle.com/ | 30 Nov 2026 |
 | EURAXESS | https://euraxess.ec.europa.eu/ | 30 Nov 2026 |
+| AERA — Research Grants（**她不符資格**） | https://www.aera.net/Professional-Opportunities-Funding/AERA-Funding-Opportunities/Grants-Program/Research-Grants | 7 Dec 2026 |
+| Harvard-Yenching Institute — About（夥伴機構規模） | https://harvard-yenching.org/about | 7 Dec 2026 |
+| 國家教育研究院 NAER | https://www.naer.edu.tw | 7 Dec 2026 |
+| 教育部法規 — 國家教育研究院委託研究計畫作業要點（101年舊版） | https://edu.law.moe.gov.tw/LawContentHistory.aspx?hid=2038&media=print | 7 Dec 2026 |
+| 屏東科技大學 人事室 | https://personnel.npust.edu.tw | 7 Dec 2026 |
+| 臺北大學 師資培育中心 | https://tec.ntpu.edu.tw | 7 Dec 2026 |
+| 臺南大學 人事室 | https://www.nutn.edu.tw/personnel | 7 Dec 2026 |
+| 臺師大 教育學院 | https://www.ed.ntnu.edu.tw | 7 Dec 2026 |
+| 臺師大 師資培育處 | https://tecs.otecs.ntnu.edu.tw | 7 Dec 2026 |
+| 政大 師培相關 | https://cd.nccu.edu.tw | 7 Dec 2026 |
 | Harvard-Yenching Institute — Visiting Scholars Program | https://harvard-yenching.org/visiting-scholars-program | 3 Dec 2026 |
 | 教育部 法規 — 大專校院推動雙語化計畫補助暨經費使用原則 | https://edu.law.moe.gov.tw/LawContent.aspx?id=GL002094 | 3 Dec 2026 |
 | 南臺科大 研發處 — NSTC 徵求轉知（可讀的轉知範例） | https://aric.stust.edu.tw/tc/news/225-92529-n | 3 Dec 2026 |
@@ -390,6 +400,7 @@ listing it.
 | Date | Lead item | Notes |
 |---|---|---|
 | 2026-11-30 | NSTC 116年度 專題研究計畫, closing late Dec, her university's date governs | Issue 1, English. Sent on a Monday rather than making her wait for Thursday. Three sections. Both visiting-scholar routes reported closed with next dates. Section 3 reported honestly as not yet a list, with the collision and the source set documented. |
+| 2026-12-07 | **師培中心 116年8月1日 起聘職缺的公告窗口是NOW** — and AERA is closed to her on all three filters | Issue 3. Led with a NEGATIVE result: AERA Research Grants require US citizenship, US permanent residence, or **US institutional affiliation** — the three-filter rule's first complete triggering on a funder. Established that the international education-funder route is structurally narrow (AERA closed by eligibility, Spencer paused), so the strategy shifts to NOMINATION-BASED schemes. Added NAER 委託研究 as a new item with its nature stated plainly (procurement, not a grant). Section 3 pinned the Taiwan hiring lead time at **6–9 months** from six real closed postings, which places the 2027-08-01 window at **now through Feb 2027** — and nothing for that start date has appeared yet, meaning not-yet rather than missed. |
 | 2026-12-03 | **Harvard-Yenching Institute 訪問學者** — the first genuinely open route in two issues | Issue 2. Led with a correction to an EXPECTATION rather than a fact: issue 1 promised MOE schemes, and MOE has no individual-faculty bilingual research grant. Established that NSTC's bilateral calls are a dozen separate country windows that institutional 轉知 catches and search does not. Section 3 became a real list and the list's honest answer was "nothing open that fits" — plus the Taiwan hiring rhythm (Feb 1 / Aug 1 starts, deadlines six months earlier) and the finding that EMI requirements attach to disciplinary posts, not education-discipline posts. |
 | 2026-11-30 | Same, re-sent as 中文版 with links | She asked for Chinese and for links on every resource. The re-send **led with a correction**: the next 國外短期研究 round closes **end of July**, not early August. Verification for the links also produced the three-level 教評會 requirement, the 表I120/I127 document list, the 30-day return limit, Fulbright's three-years-at-rank condition, the reverse-direction fulbrightscholars.org "Taiwan Award", and Spencer's no-indirect-costs and one-proposal-at-a-time rules. **The link rule paid for itself on the first issue** — verifying addresses is what surfaced all of it. |
 
@@ -555,3 +566,169 @@ vacancies, and she will get a more complete list by filtering the site herself**
 the likely institutional homes, and the keywords** — and those three were delivered. That
 division of labour should be stated whenever a source is better used by her than by me, rather
 than pretending to a completeness this container cannot reach.
+
+
+---
+
+## 2026-12-07 — standing findings
+
+### AERA RESEARCH GRANTS ARE CLOSED TO HER — the three-filter rule's first complete triggering
+
+https://www.aera.net/Professional-Opportunities-Funding/AERA-Funding-Opportunities/Grants-Program/Research-Grants
+
+**Eligibility: US citizens, US permanent residents, or non-US citizens AFFILIATED WITH A US
+UNIVERSITY OR INSTITUTION.** For a Taiwanese national at a Taiwanese university: **citizenship
+fails, residence fails, and affiliation fails.** This is the first time since the digest began
+that the three-filter rule (issue 1) has knocked out all three conditions on a single funder, and
+it is worth keeping as the worked example for American funders generally.
+
+**A second gate behind the first:** the programme supports international datasets (PISA, PIAAC,
+TIMSS) **but requires that a study using them INCLUDE US EDUCATION.** So the data route is closed
+too — useful because that is the obvious workaround and it does not exist.
+
+Other terms, recorded for judging other US funders: up to **US$35,000**, one to two years; PI
+needs a doctorate by the award start; prior AERA Research Grant recipients (PI or Co-PI) may not
+reapply; most recent cycle closed **20 May 2026** and the page marks it passed; **no 2027 date
+announced**. The **AERA-NSF** joint programme follows NSF money and therefore serves US research —
+same conclusion.
+
+**DO NOT RE-REPORT AERA AS A POSSIBILITY.** Add to a dead-leads list for this digest.
+
+### THE STRATEGIC CONCLUSION OF ISSUE 3, and it should steer the next several issues
+
+Issue 2 promised to work outward to "education-specific funders beyond Spencer." Walking that
+line to its end produced a **narrower answer than expected, and the narrowness is the finding:**
+
+| Funder | Status for her |
+|---|---|
+| **AERA** | **Closed by eligibility** — all three filters fail |
+| **Spencer** | **Paused** — no new competitions Jan–Jun 2027; refreshed approach announced Jun 2027 |
+
+**This is not a search failure. The education-research funding structure is built around
+researchers employed at American institutions.** So:
+
+**HER RESEARCH MONEY IS NSTC AND MOE. HER INTERNATIONAL MONEY MUST COME FROM SCHEMES THAT REQUIRE
+A HOME INSTITUTION TO NOMINATE OR A HOST INSTITUTION TO INVITE — not from open calls.** That is
+exactly the category Harvard-Yenching occupies, which is why it is worth the effort.
+
+**Next issue's section 1 follows directly from this** and should NOT start a fresh list: look for
+nomination- and invitation-based international schemes — NSTC bilateral calls aside, the national
+academic-exchange bodies that operate nomination programmes in Taiwan. **A stated plan derived
+from a conclusion is better than a stated plan derived from a category.**
+
+### NAER (國家教育研究院) 委託研究 — new item, and its NATURE matters more than its existence
+
+https://www.naer.edu.tw
+
+**Why it belongs:** NAER is Taiwan's official curriculum-research body, running national
+curriculum development and international assessments — a **PIRLS 2026** application-form template
+surfaced in the same search. **Almost exactly aligned with 課程與教學.**
+
+**But it is procurement, not a grant, and saying so is the whole value of the entry.** Per the
+〈國家教育研究院委託研究計畫作業要點〉 on the MOE's law system: 委託研究 is NAER units **spending
+public budget** to commission research from schools, academic institutions, groups, legal persons
+**or individuals**, with results serving **政府機關業務改進或政策研擬**; above a threshold it runs
+under the **政府採購法**.
+https://edu.law.moe.gov.tw/LawContentHistory.aspx?hid=2038&media=print
+
+**In plain terms: a commissioned project with a client and a deliverable, not a
+self-defined research grant.** The money is real and the field fit is real, but the logic is
+**policy need rather than academic curiosity**, and the writing and reporting differ accordingly.
+**Knowing that difference matters more than knowing the body exists** — and it is the kind of
+thing an aggregator would never tell her.
+
+**Three limits, all recorded as incomplete:**
+- The 作業要點 read was the **101年 version**; the current one may be amended.
+- The current 〈研究計畫管理作業要點〉 (113年修正) governs **in-house** budget projects but mentions
+  staff applying for and executing 院外公開徵求之研究計畫 — so both routes coexist.
+- **No open 公開徵求 announcement was found.** Real tenders live in the site's 標案／公告 area.
+
+**Excluded in the same breath, because it appears in the same search results:** NAER also recruits
+**in-house 研究人員** (e.g. 教育制度及政策研究中心 徵助理研究員〈含〉以上, posted to 115/6/30,
+requiring an MOE-recognised doctorate). **That is a POST, not funding**, and it falls inside the
+research-fellow category she excluded when setting this digest up — so it does not enter section 3.
+**Printing the exclusion with its reason is better than silently dropping it.**
+
+### THE TAIWAN HIRING LEAD TIME IS 6–9 MONTHS, EVIDENCED FROM SIX CLOSED POSTINGS
+
+Issue 2 inferred the rhythm (starts on 2月1日 or 8月1日, deadlines about six months earlier).
+Issue 3 pinned it with actual 師培中心 postings — **and every one of them is closed, which is
+precisely why the evidence is trustworthy:**
+
+| School | Deadline → start | Lead time |
+|---|---|---|
+| 臺大師資培育中心 (STEM 教育/AI 教學應用, 助理教授含以上 1名) | 2026/8/18 → **2027/2/1** | **~6 months** |
+| 屏東科技大學師培中心 (幼兒園教育學程, 助理教授以上) | 115/1/23 → **115/8/1** | **~6 months** |
+| 臺北大學師培中心 (教授／副教授／助理教授 2名) | 114/4/30 → **115/2/1** | **~9 months** |
+| 臺南大學師培中心 | — (starts 114/8/1 and 115/8/1) | — |
+| 臺師大 師資培育學院 / 教育系所 | — (starts 115/2/1 and 115/8/1) | — |
+
+**THE OPERATIVE CONCLUSION: a 116年8月1日 (2027-08-01) start means announcements and deadlines
+falling between November 2026 and February 2027 — i.e. NOW.** And **no 116/8/1 師培中心 posting
+has surfaced yet**, which under a 6–9 month lead time means **not yet published rather than
+already missed.** That distinction is the most actionable sentence in issue 3 and should be
+restated while the window is open.
+
+### 師培中心 IS CONFIRMED AS THE INSTITUTIONAL HOME — six for six
+
+Issue 2's structural finding gained strong support: **all six postings found on 7 Dec sit in
+師資培育中心 or 教育系所. Not one was in a disciplinary department.** Combined with issue 2's
+finding that 英語授課 attaches to disciplinary posts rather than education-discipline posts:
+
+**The overlap of 課程與教學 + EMI lives in 師培中心, 雙語教育中心 and 教學發展中心 — and 師培中心
+demonstrably opens tenure-track lines, up to 教授 level** (臺北大's posting ran 教授／副教授／
+助理教授).
+
+**So section 3's deliverable changed shape, deliberately: a WATCH LIST rather than a job list**,
+because a job list expires and a watch list does not. The six schools' 師培中心 and 人事室 pages
+plus 全國大專教師人才網, checked every two or three weeks from now to February 2027.
+
+**And the division of labour was restated: she can filter the 人才網 on site and this digest
+cannot** (only search-index fragments are reachable here). **What this digest contributes is the
+rhythm, the institutional homes and the keywords.** Say that rather than implying a completeness
+this container cannot deliver.
+
+### HARVARD-YENCHING — PROGRESS IS "KNOWING WHICH PAGE", AND A PRECISION UPGRADE ON ISSUE 2
+
+**New today:**
+- **Scale, from HYI's own About page** (https://harvard-yenching.org/about): **more than sixty**
+  universities and research centres across mainland China, Hong Kong, Japan, South Korea,
+  **Taiwan**, Singapore, Thailand, Vietnam, Cambodia and India.
+  **NUMBER CONFLICT REPORTED:** a Harvard-side page says "more than 50". Neither is the partner
+  list; **prefer HYI's own page**, per the standing rule.
+- **There is a page that IS the answer, and it was not retrievable: "Partner Institutions in
+  Asia"**, linked from HYI's own navigation. **Named to her rather than guessed at** — this is
+  Standing Rule 8 working in the useful direction: naming the page beats inventing its URL.
+- **NTU has the clearest documented tie:** HYI supports the **"NTU & HYI Academic Book Series"**
+  published by 臺大出版中心 with 臺大文學院; NTU faculty have held HYI fellowships (a 2004 NTU
+  History assistant professor as visiting scholar).
+
+**PRECISION UPGRADE, not a correction, on issue 2's NTHU claim.** Issue 2 said NTHU's 國際處 hosts
+a 2027-28 HYI invitation letter. **That document's existence remains the strongest evidence
+available**, because invitation letters go to partner institutions. **But the claim is now stated
+exactly: what was read is THAT THE DOCUMENT IS HOSTED on NTHU's 國際處 site — it was never opened,
+its contents were never read, and no internal nomination deadline was read.** Today's search
+independently found only a 2004 visiting scholar who taught at Tsing Hua, which evidences a
+scholar's affiliation, not the institution's partner status.
+
+**The distinction to keep: a document's PRESENCE at an institution is weaker evidence than its
+CONTENTS, and both are weaker than the organisation's own list.** Issue 2 did not overclaim, but
+it did not mark the gradation — and marking it is what lets her judge how hard to lean on it.
+
+### ADDRESSES CONFIRMED 7 DEC
+
+AERA Research Grants · HYI About · NAER · the MOE law page for NAER's 委託研究要點 ·
+屏科大人事室 · 臺北大師培中心 · 臺南大人事室 · 臺師大教育學院 · 臺師大師培處 · 政大 cd.nccu.edu.tw
+— all added to the verified URL table above.
+
+**Named but deliberately NOT linked:** HYI's "Partner Institutions in Asia" page (exists in HYI's
+navigation, content not retrieved); AERA and AILA job-board paths (still unconfirmed — and the
+email explicitly separated this from AERA's *funding* ineligibility, so the two are not confused).
+
+### THE HEADING CHECK RAN IN THREE STEPS, per the children's-digest fix of 6 Dec
+
+The children's digest failed this on 6 Dec by confirming the expected set was *present* in both
+bodies without comparing the two bodies to each other. Applied here properly: **plain-text
+headings listed (一…五); HTML h2 headings listed (一…五); the two lists confirmed IDENTICAL; then
+confirmed they contain the three required content sections.** Passed. **The fix transfers between
+the two digests and should be applied in both.**
