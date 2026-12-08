@@ -2502,6 +2502,12 @@ are curious about and helps them measure it. A notebook does.
 TECRO (for the then National Science Council) signed the GLOBE agreement in
 Washington on 6 September 2013. National office: **國立中央大學 大氣科學系** (NCU
 Atmospheric Sciences), coordinator 林沛練, https://globe.ncu.edu.tw/ — school
+*(8 Dec 2026: a fresh search for this address returned only a 2014 conference
+document, and on that basis I wrongly withdrew the link in the 8 Dec email. THE
+PROVENANCE RECORDED HERE ON 14 OCT IS STRONGER THAN WHAT THE SEARCH RETURNED
+THAT DAY — named department, named coordinator, an application mailbox and a
+2021 announcement. Keep the address; what is stale is the 2021 application
+terms, which this entry already says. See the 8 Dec findings block.)*
 applications to **globe@pblap.tw** with a scanned chopped letter of intent,
 subject 「申請GLOBE Taiwan學校」. Those application details come from a 2021
 announcement with a February 2022 deadline, so current terms must come from the
@@ -5477,3 +5483,298 @@ Still unconfirmed and therefore still unlinked: **Exercism, freeCodeCamp**.
 issue" on 5 Dec. **7 December is that issue. It is still owed and was disclosed as owed in the
 6 Dec email** rather than allowed to drift silently — which is the right handling for a promise
 this file made to itself.
+
+
+---
+
+## FINDINGS — 8 December 2026 (day 93, even date → section 6, index 5 → Booker)
+
+Sent 08:1x Taipei. Gmail id `1a2530127e8a7858`. Heading set verified identical in
+both bodies: **1, 2, 3, 4, 5, 6, 8** — seven. Rule 11 ran in full, three steps.
+
+### THE SERVICE FAILURE: NO DIGEST WENT OUT ON 7 DECEMBER
+
+The worker restarted mid-send on the 7th and nothing was delivered. Confirmed on
+resume by three checks: no `digest/archive/2026-12-07.md`, ledger tail at
+2026-12-06, working tree clean. **A whole day was missed.**
+
+Handled by disclosing it in its own block at the top of the 8 Dec email, before
+anything else, with the two concrete consequences named: the book researched for
+the 7th was **banked for 13 Dec** (the next index-4 turn), and **the owed
+International Logic Olympiad verification was delivered a day late in section 5**.
+Closing line: *if a day is missed, it gets said.*
+
+**STANDING RULE 12 — A MISSED SEND IS DISCLOSED IN THE NEXT EMAIL, AT THE TOP,
+AS A SERVICE FAILURE AND NOT AS A QUIET NEWS DAY.** The family cannot tell the
+difference between "nothing happened" and "the machine broke" from the outside,
+and only one of those is true. The disclosure also has to say what was carried
+over, because an undelivered email is not the same as unperformed research, and
+the family should know which they lost. **Never let a gap pass in silence and
+never let the following issue imply continuity.**
+
+### MY OWN ERROR TODAY, AND IT IS A RULE 10 ERROR: THE GLOBE URL I WITHDREW
+
+In section 6 I announced that I was withdrawing `globe.ncu.edu.tw` from this
+file's verified-address table, because a fresh search for it returned only a
+**2014 conference document** and I could not confirm the site was live. I framed
+it as a self-correction and drew a generalisation from it (*an address is as
+perishable as a date*).
+
+**The generalisation stands. The withdrawal was wrong, and the reason I gave was
+wrong about this file's own record.** The 14 October entry above carries far more
+than a 2014 document: the national office as **國立中央大學 大氣科學系**, a named
+coordinator (**林沛練**), a school application mailbox (**globe@pblap.tw**) with
+the exact subject line, and a 2021 announcement. What is stale there is the
+**2021 application terms**, which that entry already says in its own words — not
+the address.
+
+**ROOT CAUSE: RULE 10, AGAIN, IN A NEW PLACE.** Rule 10 says this file beats my
+memory and beats the trigger prompt, and that I must grep spec.md before writing
+any status word. I applied it to availability words and not to a URL. **A URL is
+a status claim.** "I cannot confirm this address is live" is exactly the kind of
+sentence Rule 10 exists to stop me writing without checking the file first.
+
+**RULE 10 EXTENSION, recorded as part of Rule 10 rather than as a new rule:
+before withdrawing, downgrading or doubting ANY resource — a link as much as a
+date, a price or an eligibility — grep spec.md for it and read what provenance is
+already recorded. A weak search today is evidence about the search, not about the
+resource.** Searches are not monotonic: the same query returns less on some days
+than on others, and the index not surfacing something it surfaced in October is
+not news about the world.
+
+**To tell the family:** mention briefly in the 9 Dec email that the GLOBE Taiwan
+address stands and that I withdrew it on thin evidence. **No separate correction
+email** — no advice changed and nobody can be harmed by having been given one
+fewer link, so the cost of a second email exceeds the cost of the error. But it
+gets said, in one or two sentences, in the next issue.
+
+### SECTION 5 — INTERNATIONAL LOGIC OLYMPIAD, JUNIOR DIVISION: THE OWED VERIFICATION
+
+From the organisers' own page,
+<https://www.logicolympiad.org/junior/overview/registration>:
+
+- **Eligibility is TWO conditions joined by AND**: enrolled as a **Middle-School
+  student (US grades 6–8)** AND aged **11 to 14 by 1 January 2027**.
+- **Fee: US$50** registration.
+- **Financial aid**: family income under **US$20,000**/year; **applies to the
+  registration fee only** — so it is a fee waiver, not a support package.
+
+**VERDICT DELIVERED AS A SPLIT VERDICT, which is the point.** The AGE condition
+passes cleanly. The GRADE condition fails twice over:
+
+1. Grades 6–8 against a grade 5–6 equivalent means **grade 6 is inside and
+   grade 5 is outside** — so it turns on which the child is this year.
+2. Worse: **"enrolled as a Middle-School student" is an ENROLMENT condition, and
+   this household is 非學校型態實驗教育.**
+
+**NAMED IN THE EMAIL AS THE JEI TRAP OF 24 NOVEMBER IN A NEW COSTUME** — the case
+where "aged 13 or older" and "grades 6–12" came apart for a grade-6 eleven-year-old.
+Not guessed, not reported as available. The single question given to the family:
+*does 非學校型態實驗教育 satisfy "enrolled as a Middle-School student", and is the
+grade band or the age band controlling where they disagree?*
+
+**GATE TAXONOMY, SEVENTH TYPE: A GATE ON ENROLMENT STATUS.** Distinct from every
+type already recorded. Types 1–6 gate on the work, the account, the unstated,
+one part of the activity, the tool and the subject matter. **This one gates on
+WHAT KIND OF STUDENT YOU ARE — not your age, not your ability, not your
+registration, but the institutional category you occupy.** It is the single most
+dangerous type for this family, because it is invisible to every filter they
+could apply themselves: a homeschooled child of the right age, in the right year,
+able to do the work, who simply is not the kind of student the sentence names.
+**Flag an enrolment verb — "enrolled", "attending", "a student at", "in grade X
+at a school" — as a hard stop requiring an email, never an inference.**
+
+**THE CONTRAST THAT MAKES THE TYPE LEGIBLE, and it was drawn explicitly in the
+email against the AMC in the same section.** MAA's eligibility is **grade 8 or
+below AND under 15.5 on competition day** — conditions about **age and grade
+LEVEL, not about being enrolled anywhere.** *That is precisely why the AMC is
+usable by a homeschooler and why 個別報名 exists.* Two competitions, one section,
+near-identical-looking eligibility clauses, opposite consequences for this child
+— **the cleanest illustration this file has of how one word in an eligibility
+clause decides everything.** Keep the pairing; it teaches the reading skill
+better than either item alone.
+
+**OPERATOR UNNAMEABLE, AND THAT WAS REPORTED AS THE FINDING.** The managing
+organisation is given as "International Logic Olympiad" — **the competition
+naming itself**, which is not an answer. A Stanford-hosted page
+(logic.stanford.edu/intrologic/olympiad/host.php) describes partner programmes,
+suggesting a connection to Stanford's intro-logic teaching but **establishing no
+governance whatever**. One third-party listing carries a "luminas-inc" URL slug,
+implying a company called Luminas; **unconfirmed from any other source and
+treated as unverified.** Stated to the family as: a real competition with a real
+registration page and **no accountable operator I can name — which matters at
+US$50.**
+
+**GENERALISATION: "WHO RUNS THIS" IS A SEPARATE QUESTION FROM "IS THIS REAL",
+AND A PRICE TURNS THE FIRST QUESTION FROM CURIOSITY INTO DUE DILIGENCE.** A free
+public competition with an opaque operator costs an afternoon. A US$50 one costs
+money sent to an organisation that cannot be identified. **Report the opacity in
+proportion to the fee.**
+
+**TWO FURTHER CAUTIONS RECORDED:**
+- **A conflict**: the aggregator Competition Sciences says Junior is **grades
+  4–7**, contradicting the official **6–8**. Official page wins; the conflict was
+  printed rather than silently resolved, because an aggregator's wrong band is
+  exactly what a family would otherwise rely on.
+- **Regional partners set their own fees** — Thailand quotes the same US$50, the
+  **Pakistan chapter charges PKR 5,000**, and 阿思丹 (seedasdan.asia) runs a
+  channel too. **THE INTERMEDIARY SETS THE REAL PRICE — the AMC lesson and the
+  NSTC/研發處 lesson from the scholar digest, now recorded for a third family of
+  cases.** This has graduated from an observation to a standing expectation:
+  whenever a competition has country partners, assume the fee, the deadline and
+  possibly the eligibility are the PARTNER'S, not the published international ones.
+- **No deadline surfaced.** The 2027 cycle exists; its closing date is unknown.
+
+### SECTION 6 — GLOBE TAIWAN IS DEMONSTRABLY ACTIVE
+
+**The strongest positive evidence this file has on GLOBE Taiwan.** GLOBE Partner
+Taiwan publicly hosted the **2026 GLOBE Asia Pacific Science Festival, 18–21 May
+2026, Taoyuan City**, announced on globe.gov's own events pages, and the
+programme included a **Student Research Presentation Conference on 19 May** at
+which students present research built on GLOBE observation data alongside
+Asia-Pacific peers.
+<https://www.globe.gov/news-events/globe-events/-/eventsdetail/10157/2026-ap-science-festival-taiwan>
+
+**Note the date: May 2026 is PAST.** It was reported as evidence of an active
+national node and of a student-presentation route, **not as an opportunity** —
+the distinction was made in the email.
+
+**Precedent worth keeping**: public broadcaster PTS reported a **新店高中** teacher
+leading students as **the first from Taiwan selected for NASA GLOBE** —
+<https://news.pts.org.tw/article/744252>. A Taiwanese school has already done
+this, which is the most persuasive thing that can be said to a family weighing
+whether a programme is really open to them.
+
+**UNKNOWNS STATED RATHER THAN FILLED**, all three one email to the national office:
+the **2027 festival's host country and dates** (hosts rotate — the 4 Dec venue
+rule applies, so Taiwan is not guaranteed a home fixture twice); **any
+registration route**; and **whether an individual homeschooled student can
+present** or whether the conference runs through schools. `globe.gov` does not
+load from this container; everything above was read through the search index and
+the email said so.
+
+### SECTION 6 — 中文維基百科 AS THE EXTREME CASE OF THE ACCESS/ATTRIBUTION TRADE
+
+Recorded because it is the limit point of the trade this section keeps describing,
+and therefore the best teaching case in the pool.
+
+**Access: maximal.** No account at all is needed to edit. No age gate, no
+guardian sign-off, no school, no fee, no application. **The only item in the pool
+where the answer to section 6's four-way question — who decides whether this
+child takes part: a government office, a national partner, a school, a cashier,
+or nobody? — is NOBODY, at any stage.**
+
+**Attribution: minimal, and it is THE SAME FACT.** An anonymous edit is recorded
+against an **IP address**, so the child's name is on nothing. Create an account
+and the **username carries the contribution history permanently** — a genuine,
+public, checkable record of work, and simultaneously a decision to attach a
+child's chosen name to a public edit log for good.
+
+**GENERALISATION: AT THE OPEN END OF THE SCALE, THE GATE DOES NOT DISAPPEAR — IT
+CONVERTS INTO AN ATTRIBUTION DECISION THE FAMILY MAKES ITSELF.** Everywhere else
+in this section an institution decides whether the child may take part. Here
+nobody does, and the consequence is that the only remaining decision — whether
+the work is credited, and under what name, permanently — **lands on the parents
+with no deadline and no form, which is exactly how such decisions get made by
+default.** Hence the line used: better decided deliberately than by default, and
+a better conversation at eleven than at sixteen.
+
+### SECTION 4 — *SWITZY*, EMMA CLINE, AND THE WEEK'S REAL FINDING
+
+Booker 2026 **longlist** (confirmed longlist, not shortlist). New Yorker excerpt.
+**Second of the six longlist-only titles**, after Aridjis on 2 Dec.
+
+Content, ideas and the full dissent are in the ledger entry and the archive. What
+belongs here is the structural finding:
+
+**THE CHIEF CRITICISM WAS INDISTINGUISHABLE FROM THE CHIEF TECHNIQUE — FOR THE
+SECOND TIME IN SIX DAYS IN THIS SLOT.** Bookish Elf objects that the novel
+"spends a good deal of its middle circling material it has already covered"; but
+the novel is narrated by a failing memory, and **a failing memory circles covered
+material.** So the sentence describes either the method or the flaw and contains
+nothing that tells you which. **On 2 December, Aridjis's *The Shadow of the
+Object* produced the identical shape: "it drifts" was both the subject and the
+complaint.**
+
+**GENERALISATION, AND IT IS A READING RULE FOR THE WHOLE SLOT: WHEN A BOOK'S
+FORM IMITATES ITS SUBJECT, THE STANDARD COMPLAINT AND THE STANDARD PRAISE ARE
+THE SAME SENTENCE, AND A REVIEW THAT DOES NOT NOTICE THIS IS NOT YET AN
+ARGUMENT.** Expect this of any formally ambitious novel — stream of
+consciousness, unreliable narration, fragmentation, deliberate tedium. **The
+useful question is never "did this annoy the reviewer" but "is the device doing
+work": does the repetition build, reveal or accumulate, or does it merely
+recur?** Something changing the second time is the test. **This is now the
+default lens for the Booker and Le Monde slots**, and it should be applied before
+quoting a dissent, so that a dissent which is really a description gets labelled
+as one.
+
+**The trap, recorded with the rule because the rule is dangerous without it:**
+this move can be used to make any flaw unfalsifiable, since every defect can be
+re-described as intentional. **That is lazy in the opposite direction.** The rule
+is to ask the question, not to decide the answer in the book's favour.
+
+**Reception grade, as standing practice**: ONE named professional outlet (The
+Spectator) plus a review site and several blogs and readers — **better than 2
+Dec's amateur convergence, weaker than 6 Dec's four independent professional
+reviews.** Reported to the family in exactly those terms, because the grade
+decides how much weight the Spectator's objection carries.
+
+**Conflict reported, not resolved**: third novel vs fourth book. Both may be true
+of the same object if a story collection counts; which could not be confirmed.
+
+### SECTION 8 — A MISTAKE OR A METHOD? (fifth distinct family this week)
+
+Families this week: 3rd/4th a pair about records; 5th self-deception; 6th the
+grounds of a principle; 8th **distinguishing an error from an intention**. **The
+three-consecutive-relatives limit was respected and is not under strain** — the
+8th is unrelated to the 6th.
+
+The question, the move (ask what the thing would look like *if done well*, before
+deciding it was done badly), the trap (unfalsifiability), and the household
+exercise (strongest case that the annoying feature is deliberate and necessary,
+then say honestly whether you believe your own case) are in the archive.
+
+**Why it is the right section 8 for the day**: it is the book's problem stated
+without the book, it needs no reading, it uses material the household already
+argues about, and — not said in the email — **it is the same reasoning skill this
+file applies to itself.** Today's own error, withdrawing the GLOBE URL, was
+precisely a failure to ask what the evidence would look like if the address were
+fine.
+
+### BANKED, NOT USED — FOR 13 DECEMBER (next index-4 turn)
+
+**The Book of Clouds: How to Read the Sky** — Vincenzo Levizzani, tr. Stephen N.
+Lyle, Polity, 224pp, published 24 April 2026. Surfaced in Nature's "Books in
+brief" column, **DOI d41586-026-03217-6** ("The life of Darwin and the science of
+clouds") — **the same column that supplied Browne's *Darwin* on 3 December.**
+Nature's line: many aspects of clouds remain poorly understood. Blurbs from
+Hamblyn, Kummerow and Pretor-Pinney are **promotional only and were not counted**;
+**no full-length critical review found**, which must be stated when it runs.
+**A rare "yes" for the 11-year-old** — the slot has produced almost nothing
+age-appropriate in a fortnight, so this one matters.
+
+**Four unmined 2026 Nature "Books in brief" columns located by DOI**, a standing
+seam for index 4: **d41586-026-02264-3** (17 Jul), **d41586-026-02371-1**
+(31 Jul), **d41586-026-02504-6** (14 Aug), **d41586-026-02725-9** (28 Aug, already
+known). nature.com does not load from this container, so these are read through
+the search index.
+
+### DEADLINE BOARD AS PRINTED
+
+RSI **11 Dec, 11:59pm ET — three days**; Advent of Code day 8; AMC 8 Taiwan
+registration **not open**, exam 22 Jan; Technovation open → 11 Mar; **ILO Junior
+new, no deadline found**; World Scholar's Cup Rabat 22–23 Jan → Hanoi 30 Apr–2
+May, no Taiwan round; City Nature Challenge 30 Apr–3 May with city registration
+by Jan; AWB/IASC ~early Apr; Conrad 7 Jan not enterable, US$499/team at that
+stage; John Locke early Feb expected.
+
+**RSI at three days — the argument was deliberately NOT escalated.** The same
+case was made as at five and six days, and the email said so explicitly: the
+email to CEE is worth sending whether or not anyone applies this week; **after
+Thursday it stops being an emergency question and becomes a planning one, which
+is a better question to be asking anyway; and the item stays in the file after
+the deadline passes, because the unknown does not expire on the 11th.**
+**STANDING PRACTICE: A COUNTDOWN IS NOT AN ARGUMENT. If the reasoning has not
+changed, say that it has not changed rather than raising the volume** — manufactured
+urgency on an item whose blocker is unresolved teaches the family to discount the
+deadline board.
