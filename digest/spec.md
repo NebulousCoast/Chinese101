@@ -1505,6 +1505,11 @@ Science's editors' picks, the Royal Society longlist years prior, or the 2027
 prize cycle once announced. Advance the index and say so if nothing is sourced.
 
 ### Index 0 (GatesNotes) — RE-CHECKED 2026-11-27: GENUINELY EXHAUSTED, AND THE WATCH IS NARROWED
+*(**OVERTURNED 9 DEC 2026 — THIS WHOLE ENTRY'S CONCLUSION IS WRONG.** The test below
+checked the 2026 summer list and the holiday fiction pick, and never checked the rest of
+the NOVEMBER 2025 holiday list, which had five picks. Two were never used: Ritchie's
+_Clearing the Air_ (used 9 Dec) and Diller's _Who Knew_ (unused, in the queue).
+**Index 0 is NOT exhausted.** See the 9 Dec findings block.)*
 
 **Checked rather than assumed**, because the 24 Nov Harvard lesson was that an unexamined "empty" or
 "untapped" label is an untested assumption. **The label survives the test:** the summer 2026 list's
@@ -5778,3 +5783,230 @@ the deadline passes, because the unknown does not expire on the 11th.**
 changed, say that it has not changed rather than raising the volume** — manufactured
 urgency on an item whose blocker is unresolved teaches the family to discount the
 deadline board.
+
+
+---
+
+## FINDINGS — 9 December 2026 (day 94, odd date → section 7, index 0 → GatesNotes)
+
+Sent 08:1x Taipei. Gmail id `1a25829a833fe784`. Heading set verified identical in both
+bodies: **1, 2, 3, 4, 5, 7, 8** — seven, no section 6. Rule 11 ran in full.
+
+### THE LEAD: AMC 8 REGISTRATION OPENED 4 DEC AND CLOSES 11 DEC. THE DIGEST SAID "NOT OPEN".
+
+**This supersedes the RESOLVED-list entry and the trigger prompt, both of which say
+registration is 預計十二月開放 and that the 2027 fee and window are unpublished. They are
+published. The prompt has been updated.**
+
+| Item | Value (2027 round) |
+|---|---|
+| 個別報名 window | **2026年12月4日(五) – 2026年12月11日(五)** |
+| 報名費 | **750元** — NOT 700. The 2026 round was 700元. |
+| 繳費期限 | **2026年12月14日(一)** — a SEPARATE deadline, 3 days after registration closes |
+| 測驗 | **2027年1月22日(五) 10:30–11:30** — weekday verified against 2027 |
+| 報考資格 | **國中二年級(8年級)以下(含)在學學生** |
+| Method | 一律網路報名; 個別報名 users must click 「開始報名」, NOT enter an account first |
+| 考場 | 名額有限 — a full centre forces another choice |
+| 低收入戶 | register online, then fax/email documents; **fee waived**, places limited |
+
+Verified addresses (new, recorded per Rule 8): `https://www.99cef.org.tw/16431/`
+(2027 AMC8 個別報名、資料查詢與修改), `https://www.99cef.org.tw/16327/` (2027 簡章),
+`https://www.99cef.org.tw/events/` (活動報名 index). **The 750元 and the window were also
+corroborated by a Taipei school announcement of the same test** (芳和實驗中學), which gives
+測驗日期 **116年1月22日** — the ROC-year conversion checks out (116 = 2027).
+
+**HOW THE DIGEST MISSED IT: I checked on 5 December against the anniversary of the 2026
+round's opening, found nothing, and then restated that result on 6 and 8 December without
+re-checking.** The window had opened on the 4th. The email led with this, named what was
+said, what is true, and why.
+
+**STANDING RULE 13 — A "NOT OPEN YET" HAS A SHELF LIFE OF ABOUT ONE DAY ONCE THE
+ORGANISER HAS NAMED THE MONTH.** Inside an announced window-month, "not open" is not a
+finding that can be carried forward; it is a reading that expires overnight. **Any item
+whose status is "expected to open this month" must be re-checked on EVERY turn it appears,
+and the email must never restate a previous day's negative as current.** The failure mode
+is the exact inverse of Rule 10's: Rule 10 stops me shipping a stale "unresolved" as
+novelty; Rule 13 stops me shipping a stale "not yet" as currency. **Both are the same
+underlying error — treating a dated observation as a standing fact.**
+
+**A COROLLARY THAT COST FOUR OF SEVEN DAYS: THE ANNIVERSARY OF LAST YEAR'S OPENING IS A
+PROMPT TO CHECK, NOT A PREDICTION OF THE DATE.** Rule 2 already says not to work from last
+year's pattern. On 5 December I used last year's date correctly as a trigger to look, and
+then wrongly as a model of when it would happen. **The 2027 round opened earlier in the
+month than the 2026 round did.**
+
+**THE 在學學生 CONDITION — GATE TYPE 7, SECOND INSTANCE IN TWO DAYS.** 報考資格 is
+**國中二年級(8年級)以下(含)在學學生**; the school announcement spells it 公私立國民中學...在學學生.
+**This is an enrolment condition, the type recorded yesterday from the International Logic
+Olympiad.** Nothing in the 簡章 or any school announcement addresses 自學 or
+非學校型態實驗教育. Not guessed.
+
+**The question given to the family, with the clause that actually matters:**
+*非學校型態實驗教育學生是否符合「在學學生」資格，如符合，報名時「就讀學校」欄位應如何填寫?*
+**The second clause is the operative one, because the form will have a school field** — and
+a form field is where an abstract eligibility question becomes a concrete blocker. **Add
+this to the type-7 playbook: when a gate is worded as enrolment, ask not only whether the
+child qualifies but what they are supposed to WRITE.**
+
+**NO PHONE NUMBER WAS PRINTED.** None is recorded in this file for 九九文教, and Rule 8's
+hard exception applies to a telephone number exactly as it does to a URL. The email said
+the contact details are on the foundation's own site and that no number would be invented.
+
+**THE JUDGEMENT OFFERED, AND IT IS A NEW SHAPE FOR THIS FILE: WHEN A DEADLINE AND AN
+UNRESOLVED ELIGIBILITY QUESTION COLLIDE, NAME THE RECOVERABLE ORDER OF OPERATIONS.**
+Registering before Friday and asking afterwards is recoverable; asking first and missing
+Friday is not. **A possibly-refundable fee is a smaller loss than a closed window.** Stated
+with the limit attached: *I am not telling you the child is eligible. I am telling you the
+window shuts on Friday and the eligibility question is live.* **This is not a licence to
+recommend spending money on an unresolved gate — it applies only where the money is small,
+the window is closing, and the gate can still be asked about afterwards.**
+
+**NEW CONFLICT, REPORTED NOT RESOLVED — THE AGE CEILING.** Several sources say **not over
+15.5** on exam day (this file's standing figure, from MAA). One Chinese-language education
+site says **MAA's latest student guide reads 8th grade or below AND UNDER 14.5** on
+competition day. **Unsettled from here.** Trust the 簡章 or MAA's own guide over any
+tutoring site. **Noted in the email that an 11-year-old clears both figures**, so it
+changes nothing for this household and everything for a 14-year-old — and it is on the
+obstacles list so it is not forgotten when the elder child's cohort matters.
+
+### INDEX 0 (GATESNOTES) IS NOT EXHAUSTED — THE SECOND CORRECTION OF THE DAY
+
+**The 27 November entry's conclusion is overturned and that entry is annotated in place.**
+
+The test checked the **2026 summer list** (Sorkin, Holsinger, Schwartz) and the **holiday
+fiction pick** (Van Pelt) and found all four in the ledger. **It never checked the other
+four picks on Gates's NOVEMBER 2025 holiday list**, reported by Forbes on 25 Nov 2025:
+Van Pelt (used), **Pinker's _When Everyone Knows That Everyone Knows_ (used)**,
+**Klein & Thompson's _Abundance_ (used)**, **Ritchie's _Clearing the Air_ (UNUSED → used
+today)** and **Diller's _Who Knew_ (UNUSED, now the index-0 queue)**.
+
+**STANDING RULE 14 — AN "EXHAUSTED" OR "EMPTY" LABEL IS ONLY AS GOOD AS THE ENUMERATION
+BEHIND IT, SO THE ENUMERATION MUST BE WRITTEN DOWN.** The 24 Nov Harvard lesson said an
+unexamined "empty" label is an untested assumption, and the 27 Nov entry answered it by
+testing — **but tested a subset and recorded the conclusion rather than the subset.**
+**From now on, any vein declared exhausted must list, in this file, the LISTS that were
+checked, not just the titles that were used.** A conclusion without its scope is
+unfalsifiable by a future reader, which is how this one survived twelve days.
+
+**THE PRACTICAL WIN, WORTH NOTING: because index 0 turned out to be live, the index-4 queue
+was NOT drawn down today.** It stays at **four named unused titles** — _The Book of Clouds_
+(Levizzani, **still banked for 13 Dec**), _When the Forest Breathes_ (Simard), _The
+Unconscious_ (Melechi), _The Dark Frontier_ (Marlow) — **plus Diller's _Who Knew_ now
+sitting in index 0 itself.** Replenishment was therefore not owed today (nothing was drawn
+from the queue); **the 13 Dec index-4 turn must still extract as well as draw**, and the
+four unmined Nature "Books in brief" DOIs remain the seam: d41586-026-02264-3 (17 Jul),
+d41586-026-02371-1 (31 Jul), d41586-026-02504-6 (14 Aug), d41586-026-02725-9 (28 Aug).
+
+**STILL NO 2026 GATES HOLIDAY LIST as of 9 Dec, and it is now genuinely late** — the 2025
+list landed 25 Nov and the 2024 one was reported 4 Dec. **The weekly watch is justified by
+the calendar and continues.** The sourcing rule holds: gatesnotes.com does not surface
+here, so accept only named outlets, never aggregators.
+
+**A CIRCULARITY NAMED IN THE EMAIL AND WORTH KEEPING AS A GENERAL TEST: the publisher's
+page for this book quotes Bill Gates, and Gates's list is how the book reached this
+digest.** The endorsement and the recommendation are the same voice, **so a Gates list is
+not independent corroboration of a Gates blurb.** Generalise: **when a book arrives via a
+recommender, that recommender's own blurb cannot count toward its reception.**
+
+### SECTION 4 — *CLEARING THE AIR*, AND A DISSENT FROM BOTH DIRECTIONS
+
+Full content in the ledger and archive. What belongs here:
+
+**NEW CONFUSABLE-TITLE TRAP, the first in this file about a TITLE rather than a domain or
+an organisation.** "Clearing the Air" is shared by several books, including an unrelated
+older MIT Press title and **Tim Smedley's 2019 book specifically about air pollution.**
+**And Ritchie's book is NOT primarily about air pollution despite its title** — it is a
+general climate book in which air pollution appears in passing. **So the title misleads in
+two directions at once: it collides with other books, and it mis-describes its own
+contents.** Joins eternem.app/eternagame.org, projecteuler.chat/projecteuler.net, the two
+AMCs and the four Ethics Olympiads. **Confirm the author, and confirm the subject against
+the title.**
+
+**THE DAY'S STRUCTURAL FINDING: THE DISSENT ARRIVED FROM OPPOSITE DIRECTIONS.** Too
+government-focused and not practical for individuals, against "mainstream climate denier"
+for not challenging capitalism. **Those two cannot both be satisfied**, and that became
+section 8.
+
+**AND THE MORE IMPORTANT HALF — EACH DISSENT'S STATUS MATTERED MORE THAN ITS CONTENT.**
+The "denier" comment is **from an author promoting his own unpublished book**: an advocacy
+position with an interest, not criticism, reported at that strength and no higher. The
+climate-sensitivity objection is **a reader's technical critique, not a published review**,
+resting on a 2024 revision that could not be verified. The "not practical" complaint comes
+from a reviewer who **abandoned the book at 18%.** **STANDING PRACTICE, now stated
+explicitly: report not only what a critic said and how strong it is, but WHO IS SAYING IT
+AND WHAT THEY STAND TO GAIN — and how much of the book they read.** A self-interested
+objection and a disinterested one are not the same evidence even when identically worded.
+
+**Reception grade — the weakest this slot has had all week**, and said so: no major
+professional review reachable; one independent named outlet (Green Network Asia); reader
+reviews; publisher blurbs from Gates and *New Scientist* **not counted**. **"FT and New
+Statesman best book of 2025" is A LISTING, NOT A REVIEW** — a distinction worth keeping,
+since a best-of listing reads like reception and contains no argument.
+
+**Conflict reported, not resolved:** US edition date — MIT Press **17 Feb 2026** vs Our
+World in Data **3 Mar 2026**.
+
+**FOR THE 11-YEAR-OLD: YES — the first clear yes in this slot for a fortnight**, and the
+reason is the FORM, not the subject: fifty short data-based answers that need not be read
+in order or finished. **Record the form as a selection criterion for this slot: a
+question-and-answer structure is the most age-portable shape a serious book can have.**
+
+### SECTION 2 — THE TRIAGE JUDGEMENT, AND IT IS NEW
+
+Two deadlines fell on the same day: **RSI, blocked on an unknown nobody in this household
+can resolve, and the AMC 8, open, 750元, blocked only on a phone call.** The email said
+plainly: **if there is one hour available today, it belongs to the one that can actually be
+finished.**
+
+**STANDING PRACTICE: WHEN TWO DEADLINES COLLIDE, RANK THEM BY WHAT IS FINISHABLE, NOT BY
+WHAT IS MORE PRESTIGIOUS.** RSI is the bigger prize and the better story; it is also the
+one where every action available to this family is blocked behind an unidentified
+intermediary. **A digest that leads with the prestigious blocked item over the modest
+finishable one is flattering its reader rather than helping them.**
+
+**RSI's argument was deliberately held flat for the third consecutive issue** (five days,
+three days, two days), and the email said so: *the argument does not change with the
+arithmetic.* After Friday it becomes a 2028 planning question. **The item stays in this
+file after the deadline, because the unknown does not expire on the 11th.**
+
+### SECTION 7 — THE OBSTACLES AUDIT, REORDERED BY FINISHABILITY (9 DEC)
+
+1. **AMC 8's 在學學生 condition — NEW, and the most urgent item in the file.** Blocked by
+   nobody but a telephone; window closes Friday. **It displaced RSI at the top not because
+   it matters more but because it is the one that can still be finished.**
+2. **RSI's Taiwan partner organisation** — unidentified, two days, and it **stays on this
+   list after Friday** for the 2028 cycle.
+3. **Teammates** — the only obstacle no institution controls. Four routes, including the
+   **World Scholar's Cup FAQ's "Not at all!"** on same-school teams. Never pay a consultant.
+4. **Ethics Olympiad's Taiwan status and 2027 price** — blocked six weeks.
+   admin@ethicsolympiad.org.
+5. **Technovation's 2027 co-ed stream pilot** — undocumented.
+6. **MOE olympiad pipeline** — genuinely requires the 縣市主管機關.
+7. **The AMC 8 age ceiling, 15.5 vs 14.5 — NEW, unresolved, irrelevant at eleven.** Listed
+   so it is not forgotten when the elder child's cohort matters.
+
+**Honest shape, said out loud as always: six of seven are a single message only this family
+can send. Not one is blocked by the child's ability, and not one is blocked by money.**
+
+### SECTION 8 — CRITICISED FROM OPPOSITE SIDES (declared a cousin, second in a row)
+
+The question, the move (read criticisms against each other; a contradiction between two
+objections is free information), the trap (**being attacked from both sides does not prove
+you are right — a book can be wrong in a way that annoys everybody, and "the truth is in
+the middle" must be argued for, not inherited from the shape of the argument**), the better
+follow-up (*are these two critics even measuring the same thing?*), and the household
+exercise (each person states the strongest objection from the side they do NOT hold, then
+the two are tested for compatibility) are in the archive.
+
+**Declared a cousin of 8 December's mistake-vs-method**, both being about **how to read a
+critic** rather than how to judge the thing criticised. **Second consecutive from that
+family — the three-relatives limit means 10 December must break it and announce the break.**
+
+### THE GLOBE URL RETRACTION WAS DELIVERED
+
+As planned yesterday: one paragraph in today's email, its own section, saying the address
+`globe.ncu.edu.tw` **stands**, that this file held stronger provenance than the search did,
+and that **a good link was withdrawn on a thin search and a lesson then drawn from my own
+mistake — the lesson fine, the withdrawal not.** No separate correction email, because no
+advice changed. **The Rule 10 extension (a URL is a status claim; a weak search is evidence
+about the search) is now in force.**
