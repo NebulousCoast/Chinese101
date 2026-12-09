@@ -83,6 +83,15 @@ confirmed.
 | 臺師大英語學系 教學組徵才（依篩選條件排除） | https://www.eng.ntnu.edu.tw/?p=27673 | 3 Dec 2026 |
 | 中央大學英文系 tenure-track（領域不符） | https://english.ncu.edu.tw/?p=14431 | 3 Dec 2026 |
 | HYI 窗口（不受理個人申請） | hyiprog@fas.harvard.edu | 3 Dec 2026 |
+| 蔣經國基金會 — 獎助業務 | http://www.cckf.org/zh/programs | 10 Dec 2026 |
+| 蔣經國基金會 — 基金會簡介 | http://www.cckf.org/zh/about | 10 Dec 2026 |
+| 蔣經國基金會 — 獎助名單 2022-2023 | http://www.cckf.org.tw/zh/programs/recipients/734e52a9540d55ae-2022-20235e74 | 10 Dec 2026 |
+| 蔣經國基金會 電話（官網頁面所載） | +886-2-27045333 ext 219 | 10 Dec 2026 |
+| Fulbright Taiwan — Senior Research Award（英文頁，期限來源） | https://www.fulbright.org.tw/senior-research-award/ | 10 Dec 2026 |
+| 臺大 國際事務處 — 傅爾布萊特獎助計畫（校內推薦截止日來源） | https://oia.ntu.edu.tw/cooperation-with-ntu/international-funding/Fulbright | 10 Dec 2026 |
+| 國科會 — 求才訊息（輔仁職缺出處） | https://www.nstc.gov.tw/division/list/ba3d22f3-96fd-4adf-a078-91a05b8f0166?l=ch | 10 Dec 2026 |
+| 全國大專教師人才網 — 職缺查詢 | https://tjn.moe.edu.tw/EduJin/Opening/Index | 10 Dec 2026 |
+| 國科會 — 2027年臺灣獎助金（**方向相反，非她可申請**） | https://www.nstc.gov.tw/dc/ch/detail/d978075b-d723-4236-bfa3-03ae344975f6 | 10 Dec 2026 |
 
 **Not yet confirmed, so not yet linked:** AERA job board path, AILA job board path, Academic
 Positions, 臺科大 EMI centre, 中興大學 EMI centre. The 全國大專教師人才網 back end
@@ -173,8 +182,15 @@ ones this digest adds.
 
 ### Rule 5, as it applies here: the institutional deadline precedes the funder's
 
-**For every NSTC and MOE scheme, the operative deadline is HER UNIVERSITY'S internal cutoff,
-not the funder's.** The 研發處 reviews and batch-forwards applications, so it closes earlier,
+**SCOPE CORRECTED 10 DEC 2026 — READ THIS FIRST. This rule was originally written as applying
+to "every NSTC and MOE scheme", i.e. as a property of Taiwanese funders. THAT WAS TOO NARROW
+AND IT COST A WRONG DEADLINE. It applies to ANY scheme requiring institutional nomination,
+FOREIGN ONES INCLUDED. Evidenced on Fulbright, an American scheme: funder 31 Oct 2026, NTU's
+internal cutoff 12 Oct 2026 — nineteen days, and individual submission is not accepted at all.
+The test is not "who funds it" but "does the institution have to nominate".**
+
+**For every NSTC and MOE scheme — and for every nomination-based foreign scheme — the
+operative deadline is HER UNIVERSITY'S internal cutoff, not the funder's.** The 研發處 reviews and batch-forwards applications, so it closes earlier,
 and the gap differs between institutions. Verified instances:
 
 - **專題研究計畫 116年度:** NCKU's internal cutoff 115/12/31 (31 Dec 2026) 10:00am, system
@@ -732,3 +748,171 @@ bodies without comparing the two bodies to each other. Applied here properly: **
 headings listed (一…五); HTML h2 headings listed (一…五); the two lists confirmed IDENTICAL; then
 confirmed they contain the three required content sections.** Passed. **The fix transfers between
 the two digests and should be applied in both.**
+
+
+---
+
+## 2026-12-10 — standing findings（第四期）
+
+Gmail id `1a25d3a061a0a24c`. Section count run separately on each body: 一、二、三 in both.
+
+### THE CORRECTION: THE INSTITUTIONAL-DEADLINE RULE WAS SCOPED TOO NARROWLY
+
+**Issue 1 recorded the Fulbright Senior Research Award as "closed; next ~31 Oct 2027" and
+said nothing about institutional nomination.** It is right about the funder's date and wrong
+about her deadline.
+
+**The fact:** 資深學者獎助須由機關統一推薦 — the institution nominates as a body and
+**individual submission is not accepted.** NTU's 國際事務處 therefore set its own internal
+cutoff at **2026年10月12日**, complete materials out by **10月21日**, against the foundation's
+**31 Oct** — **nineteen days.**
+
+**The cost, stated in the email:** working to 31 Oct 2027 would put her ~3 weeks past her own
+university's cutoff and, with no individual route, **she could not submit at all.** A lost
+year, not a missing detail.
+
+**ROOT CAUSE AND THE FIX, which is the issue's most durable output: Rule 5's application note
+said "for every NSTC and MOE scheme". I had generalised the institutional-cutoff hazard to
+the wrong category — funder nationality instead of application mechanism.** The rule's scope
+is now corrected in place above. **THE TEST IS NOT "WHO FUNDS IT" BUT "DOES THE INSTITUTION
+HAVE TO NOMINATE".** Any scheme answering yes has a hidden earlier deadline set by an office,
+published nowhere near the funder's announcement.
+
+### THE REGULARITY THIS ISSUE ESTABLISHED, with three independent instances
+
+**NEARLY ALL INTERNATIONAL MONEY AVAILABLE TO HER IS NOMINATION-BASED, AND EVERY
+NOMINATION-BASED SCHEME HAS AN INTERNAL DEADLINE EARLIER THAN THE FUNDER'S.**
+
+| Scheme | Funder's date | Institutional date | Gap |
+|---|---|---|---|
+| Fulbright 資深學者 2027-28 | 31 Oct 2026 | NTU 12 Oct 2026 | **19 days** |
+| 國科會 國外短期研究 116 | 12 Aug 2026 | one school 11 Aug; another's system closed 5 Aug | 1–7 days, plus 三級教評會 |
+| 蔣經國基金會 all categories | varies | 機構同意函 required | unknown |
+
+**This is the strategic conclusion of issue 3 arriving with a price tag attached.** Issue 3
+concluded her international money must come from nomination- or invitation-based schemes.
+**Issue 4 establishes what that costs: every such scheme moves her real deadline earlier by
+an amount only her own university can tell her.**
+
+**SO THE SECTION-2 ACTION IS NO LONGER "FIND A SCHEME" BUT "GET THE LIST".** Ask 研發處 and
+國際處 for the international awards each administers, each internal cutoff, and whether 教評會
+review applies. **That list exists in no public announcement — it is internal rule — and it
+determines her real calendar.** Honest framing used in the email: nothing in section 2 is open
+to her individually right now, so the section's content is what to do now so that next year
+has something.
+
+### 蔣經國國際學術交流基金會 (CCKF) — NEW, and the verdict is split in a specific way
+
+Addresses added to the table above. **It runs TWO domains, cckf.org and cckf.org.tw, both
+live in search results; application PDFs sit on application.cckf.org.tw.**
+
+**ELIGIBILITY PASSES.** Awards go to 大學院校或學術機構的專任學者 plus degree students.
+Applicants are classified by **the region of their institution** — 國內, 美洲, 歐洲, 亞太,
+新興 — so a Taiwan-based scholar applies under **國內**. (Note the regional URL structure:
+`/zh/programs/american/...` and `/zh/programs/apac/...` are OTHER regions' pages, so do not
+link them as hers.)
+
+**WHY IT LANDS EXACTLY ON ISSUE 3'S PREDICTION — the reason this entry matters beyond itself.**
+The 國內 categories recurring in the award lists are **國際合作研究計畫類, 國際合作學術研討會類,
+國際合作出版補助類**. A Taiwanese scholar's money from this foundation is substantially
+**earmarked for international collaboration** — precisely the nomination/institution-anchored
+international category issue 3 said to look for. Not symbolic: a **2016 國內 國際合作學術研討會類
+award of NT$500,000 over six months** is on record. Other historical categories seen:
+學術機構補助, 資料蒐集, 研討會, 編著出版, 資深學者補助.
+
+**DATE CONFLICT BETWEEN THE FOUNDATION'S OWN TWO PAGES — the same-organisation-contradicts-
+itself case, now with a second instance in this digest's history (Brilliant was the first, in
+the children's digest).**
+- 獎助業務 page: 研討會/出版 two rounds, **8/1–9/15** and **12/1–次年1/15**; 歐洲 doctoral and
+  postdoc **12/1–次年1/15**; **其餘地區各類別 8/1–10/15**.
+- 基金會簡介 page: all categories close **10月15日**, with **1月15日** and **9月15日**
+  additionally for 研討會/出版.
+
+Same structure, conflicting detail; **searching cannot settle it and only the foundation can.**
+Per the standing corollary, **work to the earlier date**, with the reason given plainly in the
+email: **treat the earlier date as real and the worst case is submitting early; treat the later
+one as real and the worst case is not submitting.** Keep that sentence — it is the clearest
+statement of the corollary this digest has produced.
+
+**Mechanics:** 研究計畫類 and 學者補助類 go through an online system that **opens 8月1日 each
+year**; documents are **機構同意函**, 計畫摘要, 計畫書 (≤7 pages), 經費預算, 主持人履歷,
+近五年著作目錄. 研究計畫 ≤2 years in principle. Explicitly encourages scholars studying
+**Taiwan's political, economic, social and cultural development of recent decades.**
+
+**THE RESERVATION, AND IT IS THE ISSUE'S MOST IMPORTANT ONE: DISCIPLINE FIT IS DOUBTFUL AND
+THAT IS NOT THE SAME AS INELIGIBILITY.** The foundation publishes **《漢學研究通訊》** and its
+國內 recipients run to history and intellectual history (e.g. 蔡龍保, 呂妙芬). **Its centre of
+gravity is 漢學 and Taiwan studies, not 課程與教學.** The "encourages Taiwan's recent social
+development" clause could in principle hold Taiwanese education or bilingual policy research,
+**but that is my inference, not the foundation's words.** Email framing to preserve: **she
+passes eligibility, I do not know about discipline, and those are different things** — one
+letter or the phone number settles it, and **no proposal-writing time should go in before the
+answer does.**
+
+**NEW STANDING DISTINCTION, worth carrying: SEPARATE THE ELIGIBILITY FILTER FROM THE
+DISCIPLINE FILTER.** The three-filter rule (citizenship / residence / affiliation) decides
+whether she MAY apply. It says nothing about whether a funder wants her FIELD. CCKF is the
+first case where all three eligibility filters pass and the field is the open question —
+and reporting it as "eligible" without the field caveat would have sent her to write a
+seven-page proposal for a sinology foundation.
+
+**Second limit recorded:** most pages read were 2013–2022 award lists and older rules; the
+project term and ceiling appear as both **two years** and **three years / up to US$120,000**
+in different versions. 2027 rules must come from the foundation's current announcement.
+
+### THE "WRONG DIRECTION" TRAP HAS A THIRD INSTANCE, so it is now a habit not an anecdote
+
+1. **fulbrightscholars.org's "Taiwan Award"** — US scholars coming to Taiwan (issue 1).
+2. **Fulbright Taiwan's Sept/Oct deadlines** — postdoctoral, student, and US-citizen awards.
+3. **NEW: 2027年臺灣獎助金** — open online to 6月30日, announced ON NSTC'S OWN SITE by
+   **駐美國台北經濟文化代表處科技組**, for **foreign scholars coming to Taiwan.**
+
+**The third is the most dangerous of the three, because it is published by her own national
+funder in Chinese** — every surface cue says "domestic call" and the direction is reversed.
+**STANDING HABIT: when a scheme's name contains "Taiwan" or 臺灣, check its direction before
+anything else.**
+
+### 輔仁大學 教育領導與發展研究所 — the only field-adjacent open posting, 2026/12/31
+
+Found on NSTC's 求才訊息 page (link in the table). **The institute's own URL was not confirmed,
+so it was named without a link**, per the link rule.
+
+**Field adjacency is real:** 教育領導與發展 sits on the **教師專業發展** line, the third
+category she included when setting up this digest.
+
+**EXCLUSION FILTER APPLIED, AND THE POSTING DEFEATS A CLEAN VERDICT — which is itself the
+finding.** The notice reads **「專任／專案教學人員」, two appointment types in one posting.**
+專任助理教授級(含)以上 qualifies; **專案** is a fixed-term project appointment and **教學人員**
+points at teaching-track, both inside her stated exclusions. **So it cannot be judged either
+way from the notice.** The email gave the first question to ask rather than a verdict: **is
+this line 專任教研, or 專案教學?**
+
+**NEW HAZARD: A SINGLE POSTING CAN STRADDLE THE INCLUSION BOUNDARY.** Until now the exclusion
+filter worked by reading a posting and deciding. Taiwanese notices frequently advertise
+**專任／專案** together to keep options open, so the filter cannot always return a verdict from
+the text — and **"cannot tell from the notice" must be reported as such, with the
+disambiguating question, rather than resolved by guessing either way.**
+
+### THE DECEMBER TIMING READ, derived rather than searched
+
+Issue 3's 6–9 month lead time with starts on 2月1日 and 8月1日 means **December is the posting
+season for 2027年8月1日 starts.** Confirmed in shape: 全國大專教師人才網 carries many Nov–Dec
+postings at assistant professor and above with deadlines spread across **Dec 2026 – Apr 2027**.
+**So this is the month to check the board weekly** — a conclusion drawn from the established
+rhythm, not from a new search, and said as such.
+
+**Section limit unchanged and still mine:** the board cannot be enumerated by 課程與教學 or
+師資培育 keyword from this environment, only paginated lists and scattered entries. **Coverage
+here is a floor, not the real count, and the email said so.**
+
+### WHAT WAS DELIBERATELY NOT DONE, AND WHAT NEXT ISSUE OWES
+
+Per the no-padding rule, both stated in the email:
+- **MOE competitive programmes not re-searched** (issue 3 settled that MOE has no
+  individual-faculty bilingual research grant; BEST is institutional).
+- **No overseas vacancies this issue** — the search budget went to the nomination problem.
+  **Next issue's section 3 owes a sweep of all four boards** (jobs.ac.uk, HigherEdJobs, The
+  Chronicle, EURAXESS) using "English medium instruction" in full plus multilingual learners,
+  secondary English education, TESOL, bilingual education.
+- **Next issue's section 1 owes NSTC's bilateral windows as a single dedicated subject** —
+  carried from issue 3 and not yet done.
