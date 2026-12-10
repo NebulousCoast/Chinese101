@@ -6010,3 +6010,187 @@ and that **a good link was withdrawn on a thin search and a lesson then drawn fr
 mistake — the lesson fine, the withdrawal not.** No separate correction email, because no
 advice changed. **The Rule 10 extension (a URL is a status claim; a weak search is evidence
 about the search) is now in force.**
+
+
+---
+
+## FINDINGS — 10 December 2026 (day 95, even date → section 6, index 1 → NYT)
+
+Main email `1a25d50dfbde3ea3`. **Section 5 omitted; follow-up in the same thread
+`1a25d51a0b34e9ab`.** Delivered set across both emails: 1,2,3,4,5,6,8. Main email alone:
+1,2,3,4,6,8 — six.
+
+### RULE 11 FAILED AGAIN, AND THE ROOT CAUSE IS SEQUENCING, NOT ATTENTION
+
+**Section 5 was absent from BOTH bodies of the main email** — an omission in the writing, not
+a divergence between bodies. **Second occurrence of this exact failure; 2 December was the
+first.** Handled as on 2 December: follow-up in the same thread within minutes, stating the
+omission plainly and naming what was lost (the AMC 8 was the lead, so the casualties were
+**Technovation, the ILO Junior verdict, John Locke and the week's enrolment-gate pattern**).
+
+**THE DIAGNOSIS IS NOT "I WAS CARELESS", AND THAT MATTERS, BECAUSE "BE MORE CAREFUL" HAS NOW
+FAILED THREE TIMES.** Rule 11's three-step check **worked** — it detected the omission — but
+it ran **after the send**, for the third consecutive issue (8, 9 and 10 December). A check that
+reliably fires too late is not a safeguard; it is a post-mortem. Told to the family in exactly
+those terms: **the check works, my sequencing of it does not.**
+
+**RULE 11 AMENDMENT — THE CHECK MOVES TO THE FRONT. Write the expected heading list as the
+FIRST action of the turn, before any research or prose, and compose against it as a checklist.**
+The three-step comparison stays, but it becomes a confirmation of something already enforced
+rather than the only thing standing between an omission and the family. **Rationale: a check
+performed at the end can only detect; a list written at the start prevents. The failure mode
+this file keeps hitting is that the set is already incomplete by the time anything verifies
+it.**
+
+**Also recorded: the 2 Dec and 10 Dec failures have the same shape and the same victim.**
+Section 5 is the one most likely to be dropped, because the AMC 8 keeps appearing in the LEAD
+and the lead then *feels* like the section has been covered. **A section whose flagship item
+has been promoted to the lead is at elevated risk of being skipped — check it first, not
+last.**
+
+### SECTION 4 — *LINCOLN IN THE BARDO*, AND THE RANK RUN IS NOW THREE LONG
+
+**#18 from the University of Pennsylvania library guide** — the same numbered source behind
+**#20 Everett (28 Nov)** and **#19 Keefe (4 Dec)**. **Three consecutive ranks from one source
+that prints its numbers**, which is the strongest provenance this slot has assembled. The
+Times' own page has still never loaded here. **#5, #12, #14, #16, #17 remain unverified and
+unused.**
+
+Content and dissent are in the ledger and archive. What belongs here:
+
+**THE BOOK IS A METHOD LESSON FOR THIS DIGEST'S OWN PRACTICE, which is why it earned the slot
+rather than merely filling it.** It is built from short attributed quotations, some real
+(Keckley, Doris Kearns Goodwin) and some invented with equally plausible citations — "a
+patchwork of duly attributed, though often clearly invented quotations" — **and they contradict
+each other on purpose, to show the interpretive variance in the historical record. The book
+does not adjudicate.** That is Rule 5 (report conflicts, never pick) as a literary form.
+
+**RECEPTION GRADE — strongest in weeks, and the grade did real work.** ~42 reviews, 39
+rave/positive, 3 mixed *(flagged approximate: one blog post, not Book Marks)*; NPR's Corrigan
+"searing, inventive and bizarre". **Against 8 Dec (one named professional dissent) and 9 Dec
+(none reachable), this is near-consensus — so the email framed the dissent as a genuine
+minority view rather than a balance to strike.** Keep doing this: **the grade is what licenses
+how much weight to give a dissent, and three consecutive days of different grades made the
+scale legible.**
+
+**ATTRIBUTION LIMIT APPLIED, and it is the Werth/Dobraszczyk rule in a new costume:** Caleb
+Crain's "anti-novelistic" and "sentimental sadism" are the sharpest objections and **I did not
+read Crain's review** — they arrive via a blog summarising it. **Printed as second-hand with
+the wording possibly not exactly his.** The Sydney Review of Books objection, by contrast, was
+reached directly and was presented as such. **Say which dissents you read and which you were
+told about.**
+
+**A DETAIL WITHHELD, AND THE WITHHOLDING PRINTED — worth recording as the behaviour to
+repeat.** I believed there was a famous passage where the quotations disagree about **what the
+moon looked like**; it would have been the perfect illustration. **Could not verify it.** The
+general technique is multiply confirmed; that instance is not. **It did not go in, and the
+email said why: printing a vivid detail I could not stand behind is precisely the failure the
+book is about.** Note the temptation's shape — **the better a detail illustrates your point,
+the more it deserves verification, not less.**
+
+**NEW SOURCE HAZARD: AI-GENERATED REFERENCE SITES.** A page called **"Grokipedia"** asserted
+that **~50% of the novel's cited sources are fabricated.** Nothing else corroborates it; every
+other source says a minority. **Number not used, and the hazard was reported to the family as
+general: AI-generated reference sites now appear in search results looking exactly like
+encyclopaedias, with confident figures and no editorial accountability.** Add to the source
+hygiene list alongside aggregators and publisher blurbs. **Tell: a suspiciously precise
+statistic that nothing else repeats — check what the site IS before using the number.**
+
+### SECTION 2 — THE RSI CLOSING NOTE, and a generalisation worth keeping
+
+Tomorrow the item changes character, so the email named what six weeks of carrying it amounted
+to rather than dropping it quietly. **The research was not thin** — dates, fees, the age rule,
+the senior exclusion, homeschool eligibility, all from CEE's own documents. **The one fact
+needed to ACT — the name of an intermediary — sat behind a domain this container cannot open.**
+
+**GENERALISATION: A PROGRAMME CAN BE FULLY DOCUMENTED AND STILL UNREACHABLE, AND THOSE ARE
+DIFFERENT FAILURES.** Worth keeping because the two feel identical from the family's side and
+call for different responses: more research fixes the first, and only a human sending a message
+fixes the second. **When an item is in the second category, say so early and stop implying that
+more searching will help.**
+
+**After 11 Dec the question becomes "who is Taiwan's CEE partner, for the 2028 cycle?"** — same
+sentence, no clock, a year to use the answer. **The item stays in the file.**
+
+### SECTION 5 — THE ENROLMENT PATTERN IS NOW THE SECTION'S ORGANISING FACT
+
+Stated in the follow-up: **three of the section's four items turn on what KIND of student the
+child is, not on age or ability** — AMC 8's **在學學生**, the ILO's **"enrolled as a
+Middle-School student"**, and the MOE pipeline's **縣市主管機關** requirement. **Only
+Technovation and John Locke ask nothing about enrolment at all.**
+
+**So Technovation's standing value has changed: it is no longer just "free and open" but THE
+ONLY ITEM IN THE SECTION WITH NO ENROLMENT CONDITION ANYWHERE IN IT.** That is a stronger
+recommendation than it has been given before, and it should be said that way while the pattern
+holds.
+
+**The practical formulation to reuse:** *"can the child do this?" is usually settled long
+before "does this programme recognise how the child is schooled?" — and the second question
+needs an email or a phone call every time, never an inference.*
+
+### SECTION 6 — TRANSCRIPTION, AND THE FIRST ITEM THAT IS A METHOD RATHER THAN AN OPPORTUNITY
+
+**FloraDiva — NEW.** The **MUSE — Science Museum of Trento** asks the public to digitise the
+**handwritten labels of its historical botanical collections**, on Zooniverse. Announced via
+SciStarter: `https://scistarter.org/launch-of-floradiva-transcription-project`
+**Scores well on this section's test:** output is a dataset **a named museum keeps and uses**;
+a label transcribed is a specimen made searchable; **nobody at the museum decides whether this
+child takes part** — the gate is Zooniverse's account policy, **type 2, with parental
+sign-off.** **Limits:** Zooniverse still has **no establishable publication credit**, so *whose
+name ends up on the record* is as far as verifiable **nobody's**; and this was read **through
+SciStarter's announcement, not the project's own Zooniverse page.**
+
+**THE MORE USEFUL HALF, AND A NEW KIND OF SECTION-6 ITEM.** A **2026 paper on participatory
+transcription** (Zooniverse as case study) names four design dimensions, one being **single-
+track transcription vs multi-track with aggregation** — one volunteer per document, or several
+whose disagreeing readings are combined — plus **bias** as a dimension in its own right.
+`https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.934`
+
+**This is the first section-6 entry that is a METHOD rather than an opportunity, and that is
+worth doing again.** The section's standing job is to find real collaboration; **a research
+field's working problem — "my reading and your reading of the same page differ, now what" — is
+something an 11-year-old can actually meet**, and meeting it is more than most school science
+offers. **Limit: excerpts only, so how the paper handles volunteer credit (this section's
+standing question) is unknown.**
+
+**Closed, reported once:** **Transcribe 2026** (Douglass Day, Colored Conventions) is
+**complete**; 2022 results were published publicly, **2026 materials not yet posted.**
+`https://www.zooniverse.org/projects/douglassday/transcribe-2026` — annual transcribe-a-thon,
+**so a 2027 edition is likely, but no 2027 date was seen and the email said that is an
+expectation and not a date.** History projects index:
+`https://www.zooniverse.org/projects?discipline=history`
+
+**The pairing with the book was deliberate and is worth repeating as a technique:** the day's
+novel is contradictory attributed testimony, and the day's collaboration item is the citizen-
+science method for resolving exactly that. **When a book's method and a section's content
+rhyme, say so — it makes both more memorable than either alone.**
+
+### SECTION 8 — TWO HONEST WITNESSES WHO DISAGREE (family broken, as promised)
+
+The 8 and 9 Dec questions were both about **how to read a critic**; 9 Dec's email promised the
+10th would go elsewhere, **and it did.** This one is about **evidence, not opinion — two
+witnesses are not two critics**, because nobody is evaluating anything.
+
+Question, move (separate *wrong* from *lying* from *the event had no single appearance*), trap
+(**"accounts differ so nothing can be known" is as lazy as believing the first account**; the
+disagreement is narrower than it looks and the work is finding its edges — **what do they BOTH
+say?**) and the household exercise (three facts each, written separately, then compared;
+**expect contradictions and resist resolving them**; then ask which could be settled by
+evidence and which could not have been the same for both people) are in the archive.
+
+**Promise kept and announced — keep doing this.** Saying in advance that the next question will
+break a family, and then breaking it, is the clearest way to show the children that the
+sequence is designed rather than drifting.
+
+### VERIFIED ADDRESSES ADDED 10 DEC
+
+- `https://scistarter.org/launch-of-floradiva-transcription-project`
+- `https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.934`
+- `https://www.zooniverse.org/projects/douglassday/transcribe-2026`
+- `https://www.zooniverse.org/projects?discipline=history`
+- `https://sydneyreviewofbooks.com/reviews/good-grief-lincoln-in-the-bardo-by-george-saunders`
+- `https://bookmarks.reviews/reviews/all/lincoln-in-the-bardo/`
+- `https://www.npr.org/2017/02/09/514294006`
+- `https://www.tandfonline.com/doi/full/10.1080/13642529.2022.2135818`
+- `https://johnpistelli.com/2017/12/25/george-saunders-lincoln-in-the-bardo/` (blog; the
+  Crain attribution's second-hand source)
