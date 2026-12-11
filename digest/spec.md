@@ -1578,6 +1578,11 @@ which is the neighbour cross-check of 11 Nov working as designed.
 **#18 IS THE FIND: A TINTIN VOLUME ON THE LIST, and the FIRST title this slot has ever produced that
 the 11-year-old could simply read.** Hold it for a day when the younger child needs a book rather
 than a suitability warning — this slot has told them "no" for every entry so far.
+*(**USED 11 DEC 2026**, on the day the AMC 8 closed against an enrolment condition — i.e. the
+trigger condition written here was met and acted on. **THE HOLD-AND-SPEND MECHANISM WORKED AND IS
+WORTH REUSING:** naming a title's trigger condition in advance turned a lucky find into a
+deliberate placement twelve days later. **Three named unused titles remain in the band: #14 _Le
+Nom de la rose_ (Eco), #16 _Paroles_ (Prévert), #17 _Alcools_ (Apollinaire).**)*
 
 **AND THE 23 NOV REFUSAL IS VINDICATED, WHICH IS WORTH RECORDING BECAUSE IT ARGUES FOR THE
 DISCIPLINE.** On 23 Nov a LibraryThing copy gave only the ORDER, implying #13 Sartre and #14 Eco;
@@ -6194,3 +6199,152 @@ sequence is designed rather than drifting.
 - `https://www.tandfonline.com/doi/full/10.1080/13642529.2022.2135818`
 - `https://johnpistelli.com/2017/12/25/george-saunders-lincoln-in-the-bardo/` (blog; the
   Crain attribution's second-hand source)
+
+
+---
+
+## FINDINGS — 11 December 2026 (day 96, odd date → section 7, index 2 → Le Monde)
+
+Gmail id `1a26274355b8cedc`. Expected set written first: **1,2,3,4,5,7,8**. Delivered: the same.
+
+### RULE 11 AS AMENDED WORKED, FIRST TIME OUT — RECORD WHY
+
+The amendment of 10 Dec moved the heading list to the FRONT of the turn. Today it ran as
+designed: **the list was written out as the first action, before any research; section 5 was
+drafted early per the risk note; and the three-step check at the end was a CONFIRMATION rather
+than a discovery.** Seven sections, no omission, no follow-up email.
+
+**This is one data point, not a solved problem** — 2, 6 and 10 Dec all failed and three
+consecutive issues ran the check after sending. **Keep the amendment exactly as written and keep
+counting.** The thing that changed was not effort but ORDER, which is the only reason to expect
+it to hold.
+
+### SECTION 4 — THE SAVED TITLE WAS SPENT, AND THE MECHANISM IS THE FINDING
+
+On 29 November this file recorded Le Monde **#18 _Le Lotus bleu_** as *the first title this slot
+has ever produced that the 11-year-old could simply read*, with an explicit instruction: **hold
+it for a day when the younger child needs a book rather than a suitability warning.**
+
+**Today met that condition exactly** — the one competition the child could enter was closing
+that night on a condition about what KIND of student they are — **and the email said that was
+why the title was being spent today.**
+
+**STANDING TECHNIQUE, WORTH REUSING: WRITE A TITLE'S TRIGGER CONDITION INTO THE FILE WHEN YOU
+FIND IT, NOT A VAGUE "SAVE THIS".** A named trigger turned a lucky find into a deliberate
+placement twelve days later. A note saying only "good for the younger child" would have been
+spent on the first convenient day, or forgotten. **The same pattern should now apply to the
+banked Levizzani _Book of Clouds_, whose trigger is simply the next index-4 turn (13 Dec).**
+
+**Le Monde band after today: three named unused titles with stated ranks — #14 _Le Nom de la
+rose_ (Eco, 1980), #16 _Paroles_ (Prévert, 1946), #17 _Alcools_ (Apollinaire, 1913).** The
+#13–#18 entry is annotated in place.
+
+### *LE LOTUS BLEU* — THE CONTENT WORTH KEEPING
+
+Full detail in the ledger and archive. What belongs here:
+
+**The album is a documented case of a single relationship changing a working method.** Spring
+1934, Abbot Gosset introduced Hergé to **ZHANG CHONGREN (張充仁)**; Zhang taught him Chinese art,
+history, philosophy and politics and **drew or supplied every Chinese character in the album**;
+commentators now divide the series into **pre- and post-_Blue Lotus_**. Hergé lost touch with
+Zhang through the invasion and the civil war, and **French media located him in China in 1981
+and arranged a reunion** — a detail worth keeping for its own sake.
+
+**THE DISSENT IS BETTER SOURCED THAN THE PRAISE, WHICH IS THE REVERSE OF THIS SLOT'S USUAL
+PROBLEM AND WAS REPORTED AS SUCH.** A Tintinologist-hosted scholarly analysis: the intent to
+depict colonial oppression's inhumanity is **offset by the dehumanising characterisation of the
+Japanese.** The academic article *"'Yellow skin, black hair … Careful, Tintin': Hergé and
+Orientalism"*: the book **continues to perpetuate certain Orientalist assumptions** even as it
+marks an early attempt to portray a non-Western "Other" less pejoratively; Mitsuhirato
+**pig-snouted**. **The observation that makes it stick: Chinese characters drawn as individuals,
+Japanese as caricatures**, with one reviewer comparing the look to wartime propaganda.
+
+**THE DEFENCE WAS PRINTED WITH ITS STATUS ATTACHED, per Rule 15:** Zhang is **reported** to have
+praised it, and Chiang Kai-shek is **said** to have invited Hergé to China because of it. **Both
+reach me as reported rather than documented and were labelled as the defence's claims, not
+settled facts.** An academic lead exists and was NOT read — **Paul Bevan, 2020, Journal of the
+Royal Asiatic Society (Shanghai), on Zhang's role** — and is the obvious next source if this
+book ever needs firmer ground.
+
+**EDITION NOTE, now a pattern in this slot rather than an aside: the album was REDRAWN IN 1946**
+with changes to art and some plot details, and the 1946 version is what is in print. **With the
+Beauvoir (23 Nov) and Sartre (5 Dec) translation disputes, that is three times this slot has had
+to tell the family that the edition is part of the book. Treat "which version?" as a standing
+question for any pre-1960 title, not an occasional one.**
+
+**FIRST UNQUALIFIED "YES" FOR THE 11-YEAR-OLD THE SLOT HAS EVER GIVEN** — and the handover
+script matters as much as the verdict: **the Chinese writing was done by a real friend of the
+author's, and the book is unfair to Japanese people in a way it is not unfair to Chinese
+people.** Both said out loud, neither spoiling the story. **A book can be given to a child WITH
+its problem attached rather than withheld because of it** — which is a different move from the
+"not for the 11-year-old" line this slot has used for three months, and a better one where the
+text is actually readable.
+
+### SECTION 2 — THE REFRAME AS AN ITEM CLOSES
+
+RSI's application died tonight. The email reframed rather than dropped it: **from tomorrow the
+Taiwan-partner unknown stops being a deadline problem and becomes a research problem with a
+year of runway — which is a far better problem**, since the question is unchanged, the answer
+serves every future cycle, and **the best time to send it is when nobody is in a hurry.**
+
+**STANDING PRACTICE: WHEN A BLOCKED ITEM'S DEADLINE PASSES, CONVERT IT EXPLICITLY RATHER THAN
+LETTING IT FALL OFF.** The failure mode is silence — the item vanishes and the unknown survives
+unexamined. Say what it becomes.
+
+### SECTION 7 — THE DAY'S SHARPEST OBSERVATION IS ABOUT THE AUDIT ITSELF
+
+With both December deadlines expiring, the audit was printed with a note about **what the list
+becomes tomorrow: every remaining item is an unanswered question rather than a closing window.**
+
+**"That is a better list — questions keep, windows do not — but it is the kind of list that
+quietly stops getting worked on, because nothing on it is urgent. The four emails and one phone
+call do not expire. That is exactly why they tend not to get sent."**
+
+**KEEP THIS AND REUSE IT IN JANUARY.** It is the honest risk of this file's whole method: the
+digest is good at finding the one message that would unblock something and bad at making a
+non-urgent message get sent. **From 12 Dec the obstacles audit has no deadline pressure behind
+it at all until late January (City Nature Challenge city registration, John Locke's expected
+early-February opening), so the audit's framing has to do the work the calendar was doing.**
+
+**Audit order today put the AMC 8 first on "hours, not days" grounds and RSI second**, applying
+the 9 Dec triage rule (rank by what is finishable, not by what is prestigious) at its sharpest.
+
+### SECTION 1 — A CROSS-REFERENCE WORTH MAKING MORE OFTEN
+
+毛毛蟲兒童哲學基金會 was given a specific reason today rather than a routine re-listing: **today's
+section 8 is exactly the kind of question the 探索社群 method was built for, and the
+兒童哲學教育師資培訓 is the one route in this file that makes the PARENT the credentialled adult
+instead of hunting for someone else's permission.** **Re-verification sections read as filler
+unless the item is tied to something live in the same issue.** Do this deliberately.
+
+### SECTION 8 — THE ETHICS OF TAKING A SIDE (third distinct family this week)
+
+Declared and genuine: 8 and 9 Dec were **how to read a critic**, 10 Dec was **evidence and
+witnesses**, today is **the ethics of taking a side.** None is a relative of the others, which
+was the point after two consecutive relatives.
+
+The question (**can correcting one prejudice create another?**), the move (**sympathy is not the
+same as fairness** — real, earned, specific sympathy for one side supplies no reason to be
+accurate about the other, and here supplied a reason not to be), and the **two traps pulling
+opposite ways** (the unfairness does not cancel the improvement, because **a book can get better
+and worse in the same act**; and being right about the invasion does not excuse the caricature,
+because **being right about who is being wronged does not license being wrong about who is doing
+it**) are in the archive.
+
+**The household exercise uses the book itself**, which both children can read — *where exactly
+does the drawing change between the Chinese characters and the Japanese villain?*, then *if you
+were Hergé in 1934, with a friend telling you what was happening to his country, what would you
+have had to do to be fair to the invaders — and would you have wanted to?* **The email said this
+one should be uncomfortable, which is a thing worth saying when it is true.**
+
+**Note on handling: the question touches a live regional history for a Taiwanese household, and
+it was framed strictly as the BOOK's problem in 1934 — never as a claim about anyone today.**
+Keep that discipline whenever section 8 draws on national history.
+
+### VERIFIED ADDRESSES ADDED 11 DEC
+
+- `https://www.tintin.com/en/albums/the-blue-lotus`
+- `https://www.tintinologist.org/articles/analysis-bluelotus.pdf`
+- `https://www.researchgate.net/publication/272272645` (Hergé and Orientalism)
+- `https://en.wikipedia.org/wiki/The_Blue_Lotus` (read via the search index; the domain does not
+  load here, and the email said so)
