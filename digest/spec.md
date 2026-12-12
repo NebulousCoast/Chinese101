@@ -1659,14 +1659,14 @@ newsroom announcements:
 | 2015 | 2019 | Whistling Vivaldi | Claude M. Steele | used 25 Oct |
 | 2016 | 2020 | Our Declaration | Danielle Allen | used 31 Oct |
 | 2017 | 2021 | What Is Populism? | Jan-Werner Müller | used 12 Nov |
-| 2018 | 2022 | Speak Freely | Keith Whittington | **CONFIRMED 30 Nov** — princeton.edu's own 7 Feb 2018 announcement, "book on free speech and universities". **UNUSED** |
-| 2019 | 2023 | Stand Out of Our Light: Freedom and Resistance in the Attention Economy | James Williams | **CONFIRMED 30 Nov** — princeton.edu/news/2019/04/11, "The liberation of attention from digital distraction". **UNUSED** |
+| 2018 | 2022 | Speak Freely | Keith Whittington | **CONFIRMED 30 Nov** — princeton.edu's own 7 Feb 2018 announcement. **USED 6 DEC** |
+| 2019 | 2023 | Stand Out of Our Light: Freedom and Resistance in the Attention Economy | James Williams | **CONFIRMED 30 Nov** — princeton.edu/news/2019/04/11. **USED 12 DEC** |
 | 2020 | 2024 | — | — | **unknown; Lepore's _This America_ is a candidate** |
-| 2021 | 2025 | Moving Up Without Losing Your Way | Jennifer M. Morton | used 24 Nov |
+| 2021 | 2025 | Moving Up Without Losing Your Way | Jennifer M. Morton | **used TWICE — 13 Oct AND 24 Nov. DUPLICATE, found 12 Dec.** This row said "unused" when the table was built on 18 Nov and that is what caused it |
 | 2022 | 2026 | Every Day the River Changes | Jordan Salama | **used 30 Nov** |
 | 2023 | 2027 | — | — | **unknown** |
 | 2024 | 2028 | The Worlds I See | Fei-Fei Li | **UNUSED** |
-| 2025 | 2029 | On the Fringe: Where Science Meets Pseudoscience | Michael D. Gordin | **UNUSED** |
+| 2025 | 2029 | On the Fringe: Where Science Meets Pseudoscience | Michael D. Gordin | **USED 7 OCT — this row said UNUSED until 12 Dec and was a duplicate waiting to happen** |
 | 2026 | 2030 | Reader, Come Home | Maryanne Wolf | used 18 Nov |
 
 **UPDATED 2026-11-30 — FOUR NAMED UNUSED TITLES, and two of them are newly confirmed:**
@@ -6348,3 +6348,168 @@ Keep that discipline whenever section 8 draws on national history.
 - `https://www.researchgate.net/publication/272272645` (Hergé and Orientalism)
 - `https://en.wikipedia.org/wiki/The_Blue_Lotus` (read via the search index; the domain does not
   load here, and the email said so)
+
+
+---
+
+## FINDINGS — 12 December 2026 (day 97, even date → section 6, index 3 → Princeton)
+
+Main email `1a2679adbb426e63`. **Section 5 omitted; follow-up `1a2679bef3a1bcea`.**
+
+### THE DUPLICATE: MORTON WAS GIVEN TWICE, 13 OCT AND 24 NOV
+
+**_Moving Up Without Losing Your Way_ (Jennifer M. Morton) ran as book of the day on BOTH 13
+October and 24 November**, and the 24 Nov email presented it as a new find. Led the email.
+
+**The loss was not content** — the 24 Nov treatment was much fuller (Springer review symposium,
+best-sourced dissent of the period) — **but a day's slot, and the family's right to assume that
+when this digest calls a book new, it is.** Said in those words.
+
+**MECHANICAL CAUSE: THE 18 NOV PRE-READ TABLE WAS FILLED FROM THE SOURCE AND NEVER CHECKED
+AGAINST THE LEDGER.** Each row was marked used/unused from my own sense of what had been
+covered. **The ledger exists so that sense is never trusted.**
+
+**AND THE TABLE HELD A SECOND STALE LABEL, FOUND TODAY: GORDIN'S _ON THE FRINGE_, MARKED UNUSED,
+WAS THE BOOK OF THE DAY ON 7 OCTOBER** — and the table actively recommended Gordin as "the one
+this family should want most", so it was being reached for. **A second duplicate was avoided by
+luck, not by process.** Both rows are now corrected in the table above, along with Whittington
+(used 6 Dec) and Williams (used today).
+
+**THE FULL ENUMERATION WAS RUN, per Rule 14, and is recorded here so no future reader has to
+take it on trust: ALL 91 DATED LEDGER ENTRIES COMPARED BY TITLE. EXACTLY ONE DUPLICATE —
+MORTON.** Two authors appear twice with **different** books, which is permitted: **Ishiguro**
+(27 Sept, 17 Oct) and **Pinker** (28 Sept, 10 Oct). **Nothing else repeats.**
+
+**STANDING RULE 16 — THE LEDGER IS THE ONLY AUTHORITY ON WHETHER A BOOK HAS BEEN USED, AND ANY
+"UNUSED" LABEL IN ANY TABLE IN THIS FILE MUST BE CHECKED AGAINST IT BEFORE A BOOK IS CHOSEN, NOT
+AFTER.** Derived tables drift the moment they are written; the ledger is append-only and cannot.
+**And checking means locating the matching DATED LINE, not counting grep hits** — today's book
+showed two apparent hits that were both inside another day's entry discussing the table. That
+check is the same one that saved _Lincoln in the Bardo_ on 10 Dec, and it is now mandatory.
+
+**This is Rule 14's failure mode one level up.** Rule 14 said an "exhausted" label is only as
+good as its enumeration. **Rule 16 says a "used/unused" label is only as good as its last check
+against the append-only source.** Both are the same disease: a derived summary trusted in place
+of the record.
+
+### RULE 11 FAILED A THIRD TIME, AND YESTERDAY'S "IT WORKED" IS WITHDRAWN
+
+**Section 5 was again absent from both bodies.** Third occurrence (2 Dec, 10 Dec, 12 Dec).
+
+**On 11 Dec this file recorded that the 10 Dec amendment "worked, first time out" and said so to
+the family. THAT REPORT IS WITHDRAWN.** Today the expected list **was** written first
+(1,2,3,4,5,6,8) and a note **was** made to draft section 5 early — **and section 5 was left out
+anyway.**
+
+**THE META-LESSON, AND IT IS THE FILE'S OWN RULE 14 TURNED ON ITSELF: I DECLARED A PROCESS FIX
+AFTER ONE SUCCESS.** One clean run is not evidence. **A process change is not reported as
+working until it has survived several issues, and saying otherwise cost the family's confidence
+a second time.** 11 Dec's own entry even hedged ("one data point, not a solved problem") and then
+the email did not hedge. **Where the spec hedges, the email must hedge too.**
+
+**THE MECHANISM, NOW CONSISTENT ACROSS ALL THREE FAILURES AND WORTH TREATING AS ESTABLISHED:**
+the AMC 8 anchors section 5 and keeps being promoted into the deadline board, because it
+genuinely is the most time-sensitive item in the file. **Once it appears there, the section reads
+as already covered.** Today the board carried the AMC 8 payment deadline; section 5 then had
+nothing new to lead it, and it vanished.
+
+**RULE 11 AMENDMENT, SECOND ATTEMPT — PHYSICAL, NOT A REMINDER: SECTION 5 IS WRITTEN FIRST, AS
+ACTUAL PROSE, BEFORE THE LEAD AND BEFORE THE DEADLINE BOARD.** The 10 Dec amendment asked for a
+list and an intention; intentions have now failed twice. **The section must exist as text before
+the thing that displaces it is written.** The email also promised that a further failure would
+be reported as well — **so if 13 Dec fails, say so.**
+
+### SECTION 4 — WILLIAMS, AND THE WEEK'S BEST GENERALISATION
+
+Content in the ledger and archive. What belongs here:
+
+**THE DIAGNOSIS/REMEDY PATTERN IS NOW THREE INSTANCES IN A WEEK AND SHOULD BE TREATED AS A
+PROPERTY OF THE GENRE, NOT OF THE AUTHORS.** 5 Dec Sartre (no account of good faith in 700
+pages), 6 Dec Whittington (light on suggestions), 12 Dec Williams (praised for diagnosis, faulted
+for impractical solutions). **In all three, reviewers framed it as the author's personal
+failing.** The better reading: **naming a structural problem precisely is a complete piece of
+work, and it is not the same work as solving it.** **Operational consequence: a reviewer's
+disappointment about remedies is predictable enough to be DISCOUNTED, and the question to put to
+the family is whether the DIAGNOSIS holds.** Use this whenever the slot produces a critique book.
+
+**EPISTEMIC DISTRACTION is the keeper** — reflection, memory, prediction, leisure, reasoning,
+goal-setting. **It converts "screens are bad" into a list of named capacities, which is the only
+form in which the claim can be argued with or tested.** It also gave the only child-accessible
+handle in an otherwise undergraduate book.
+
+**RULE 15 APPLIED TWICE MORE.** (1) The sharpest dissent is a **conflict-of-interest objection
+about the author** — that an ex-Google employee may be too ready to absolve designers — and was
+printed as a reader's reasonable observation, not a published rebuttal. **Keep doing this: an
+objection about the author's interest is reportable, at its real strength, labelled.** (2) The
+**Nine Dots Prize** detail was withheld as unverifiable and the withholding was printed. Second
+time in three days that a remembered, load-bearing detail did not survive checking — **the
+pattern from 10 Dec holds: the better a detail illustrates the point, the more it needs
+verification.**
+
+**Blurb discipline held:** Tim Wu, Runciman and a NYT line all appear on the publisher's and
+Amazon's pages and were **explicitly not counted**, leaving the reception grade weak and the
+dissent better sourced than the praise — **two days running**.
+
+### SECTION 1 — THE CROSS-REFERENCE THAT EARNED ITS PLACE
+
+Today's book argues attention-capturing design erodes self-chosen goals. **Every item in section
+1 is free, un-gamified, no-streak, no-notification, and the do-not-buy list is mostly things
+that sell a schedule and a nudge.** So the section's standing conclusion — *money buys a
+schedule and someone noticing when you stop* — **describes exactly the mechanism the book is
+about, and whether that mechanism is a service or a problem depends on who set the goal.**
+
+**Noted 11 Dec that re-verification sections read as filler unless tied to something live in the
+same issue; two consecutive days of doing that deliberately have made section 1 the most
+interesting it has been in weeks.** Continue.
+
+### SECTION 6 — A GATE TYPE NOT PREVIOUSLY CATALOGUED
+
+**City Nature Challenge 2027** — `https://www.citynaturechallenge.org/organizers`
+Observation window **30 Apr – 3 May 2027**; **uploading and identification 4–16 May**, which is
+genuine slack worth telling a busy family about. **Organiser pipeline: New Organizer
+Informational Meeting → CNC Kickoff Meeting → Commitment to Organize form, available ONLY inside
+the Kickoff Meeting.** Two deadlines: **City Information form by JANUARY 2027**, and **1 FEBRUARY
+2027** for Project Registration — **another Rule 9 case: two stages, two dates.**
+
+**NO TAIWANESE CITY FOUND LISTED — recorded as NOT FOUND, not as absent**, since the
+participating-cities list appears early in the year and could not be read here.
+
+**GATE TAXONOMY, EIGHTH TYPE: A GATE ON WHETHER AN ADULT IN YOUR CITY VOLUNTEERS.** Not on the
+child, not on the work, not on enrolment. **Nobody is excluded — the city is simply absent unless
+someone does the paperwork.** It is the inverse of type 7: where an enrolment gate excludes a
+qualified child, this one excludes a whole city for want of a volunteer, **and the family can
+simply be the volunteer.** **First item in section 6 whose realistic role for this household is
+ORGANISER rather than contributor** — worth looking for more of these, because they are the only
+gates this family can open by deciding to.
+
+**Limits printed:** the Commitment form is behind a meeting whose date is unknown, and **how much
+work organising a city is was not guessed at.**
+
+**iNaturalist/Seek** restated with the standing licence finding: the **default licence gates GBIF
+entirely**; Seek shares nothing by default, which is **the safe option and the one that
+contributes nothing**; child accounts have a published parental-consent route. **Answer to the
+section's standing question: the account holder's name, and only if the licence permits.**
+
+### SECTION 8 — WHERE A DESIRE COMES FROM (fourth distinct family this week)
+
+Enumerated in the email: reading a critic (8th, 9th), weighing witnesses (10th), the ethics of
+taking a side (11th), **where a desire comes from** (12th).
+
+The move (**separate a desire from its origin, then ask whether the origin matters** — first
+language, taste in food and sense of humour were all installed and nobody doubts they are yours,
+so the narrower question is **what is different about a desire installed by something that
+wanted something from you**) and the two-directional trap (*nothing is mine* destroys even the
+desire to resist; *I chose it* ignores that choosing was the thing engineered) are in the
+archive.
+
+**The exercise — name a want from this week, trace its origin, sort by person / habit /
+advertisement / feed — is the most concrete section 8 has been**, and the email said it would be
+**more uncomfortable for the adults than for the 11-year-old**, which is true and worth saying
+when it is.
+
+### VERIFIED ADDRESSES ADDED 12 DEC
+
+- `https://www.citynaturechallenge.org/organizers`
+- `https://www.cambridge.org/core/books/stand-out-of-our-light/3F8D7BA2C0FE3A7126A4D9B73A89415D`
+- `https://blog.xot.nl/2019/03/26/review-of-stand-out-of-our-light-by-james-williams/index.html`
+- `https://medium.com/@smfoskett/experience-is-not-an-option-a-review-of-james-williams-stand-out-of-our-light-freedom-and-6f4f9a7c991e`
