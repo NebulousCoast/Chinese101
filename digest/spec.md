@@ -6513,3 +6513,162 @@ when it is.
 - `https://www.cambridge.org/core/books/stand-out-of-our-light/3F8D7BA2C0FE3A7126A4D9B73A89415D`
 - `https://blog.xot.nl/2019/03/26/review-of-stand-out-of-our-light-by-james-williams/index.html`
 - `https://medium.com/@smfoskett/experience-is-not-an-option-a-review-of-james-williams-stand-out-of-our-light-freedom-and-6f4f9a7c991e`
+
+
+---
+
+## FINDINGS — 13 December 2026 (day 98, odd date → section 7, index 4 → Nature/Science)
+
+Gmail id `1a26cc0fdf646c8c`. Set written first: **1,2,3,4,5,7,8**. Delivered: the same.
+
+### RULE 11, SECOND AMENDMENT: SECOND SUCCESS — AND DELIBERATELY NOT DECLARED FIXED
+
+**Section 5 was written as actual prose to a file before any other part of the email existed**,
+then pasted in. That is the amendment as written on 12 Dec, followed literally rather than as an
+intention.
+
+**It worked, and the email said so WITHOUT calling it fixed** — "two successes in three attempts,
+and the last time I announced a fix on one good day it failed the next." **That is the 12 Dec
+meta-rule applied to itself on the first occasion it could be: where the spec hedges, the email
+hedges.** Keep doing this until the amendment has survived a week, and keep saying which it was
+each day, because the family was promised a report either way.
+
+**Worth recording about the mechanism: writing to a FILE, not just "first", is what made the
+difference.** An intention to draft early failed twice; a file that exists cannot be skipped.
+**Generalise: where a step has failed repeatedly, make it produce an artefact rather than a
+state of mind.**
+
+### SECTION 4 — THE BANKED TITLE SPENT ON ITS STATED DATE, AND THE QUEUE GREW
+
+**_The Book of Clouds_ drawn today, exactly as the 8 Dec note specified.** The email named the
+mechanism and tied it to last week's duplicate: **a title held with a stated reason on a stated
+date, rather than remembered vaguely.** That contrast is the clearest argument this file has for
+the trigger-condition technique.
+
+**AND THE REPLENISHMENT OBLIGATION WAS MET — THE QUEUE GREW FOR THE FIRST TIME.** Mined Nature's
+**14 August 2026 column, d41586-026-02504-6, "Einstein the musician, AI prophets and more: Books
+in brief"**, Andrew Robinson reviewing five titles, *Nature* **657, 31 (2026)**. Two of the five
+surfaced:
+
+- **_Outsider Animals_ — Marlene Zuk, Princeton University Press, 2026.** Animals living
+  alongside humans, a chapter each: gulls, cockroaches, coyotes, with raccoons opening the book.
+  **Flagged as a probable YES for the 11-year-old, and as a direct pairing with section 6's
+  gate-type-6 finding that "wild" excludes pets, zoo animals and planted city trees** — a book
+  about exactly the animals that category fight is over.
+- **_Prophecy_ — Carissa Véliz, Swift, 2026.** AI analysed starting from divination's roots in
+  ancient Mesopotamia.
+
+**Three of the five remain unsurfaced from that column — a seam to finish.** And a NEW column was
+discovered in the same pass: **6 November 2026, "Medicinal plants, lessons from mushrooms and the
+power of smell"**, the most recent Books in brief found so far and entirely unmined.
+
+**INDEX-4 QUEUE AFTER TODAY — FIVE NAMED UNUSED TITLES, up from four:** _When the Forest
+Breathes_ (Simard), _The Unconscious_ (Melechi), _The Dark Frontier_ (Marlow), **_Outsider
+Animals_ (Zuk)**, **_Prophecy_ (Véliz)**. Unmined DOIs remaining: **d41586-026-02264-3** (17
+Jul), **d41586-026-02371-1** (31 Jul), **d41586-026-02725-9** (28 Aug), plus the **6 Nov** column
+and the three unsurfaced titles from 14 Aug.
+
+**THIS IS THE FIRST TURN WHERE DRAW-AND-EXTRACT NETTED POSITIVE.** 1 Dec's attempt "only partly
+succeeded" and the queue "went out at five rather than growing"; 3 Dec drew without extracting.
+**Extracting on the draw turn, as the rule says, is what did it — and mining a DOI directly beat
+searching by theme, which is how the earlier attempts failed.**
+
+### *THE BOOK OF CLOUDS* — WHAT BELONGS HERE
+
+**Operator properly identified, which Rule 6 usually has to apologise for:** Levizzani was
+**Director of Research at Italy's National Research Council and Professor of Cloud Physics at the
+University of Bologna until retirement in July 2024.**
+
+**RECEPTION GRADE THIN, AND A DISTINCTION DRAWN THAT IS WORTH REUSING: NO DISSENT WAS FOUND,
+WHICH IS NOT THE SAME AS NO DISSENT EXISTING.** No full-length critical review; Nature's notice
+is a paragraph, *Il Fatto Quotidiano*'s is shorter, and the Kummerow and Pretor-Pinney lines are
+**publisher blurbs, not counted.** **A book four to eight months old with no reachable review has
+not been tested in public yet — say that rather than implying consensus.** This is the mirror of
+the 12 Dec problem (praise all blurbs, dissent better sourced): here there is neither.
+
+**AND THE AUDIENCE TELL, worth keeping as a reading technique: two of the three named praisers
+are a cloud physicist and the founder of a cloud-appreciation society.** When the blurbers are
+all inside the subject's own enthusiast community, **that tells you who the book is for rather
+than how good it is.**
+
+**DATE CONFLICT, reported not resolved:** 24 April 2026 (this file, 8 Dec) vs April 2026 (Wiley)
+vs **30 June 2026 (Amazon.ca)**; the Kindle edition has its own ISBN. **Publisher's own page
+beats any retailer.**
+
+**EDITION QUESTION, THIRD INSTANCE IN THREE WEEKS — now a standing expectation, not an aside.**
+Beauvoir (23 Nov), Sartre (5 Dec), Levizzani (today, tr. Stephen N. Lyle). **Treat "which
+version?" as a routine question for any translated title, and say there IS a translator even
+when no dispute is known** — the point is that "the book" is a decision someone made in English.
+
+**FIRST BOOK IN THIS SLOT'S HISTORY WHERE THE CHILD CAN CHECK THE AUTHOR'S MAIN CLAIM
+THEMSELVES** by going outside. **Record that as a selection criterion: a book whose central claim
+is testable by the reader, without equipment, is worth more to an 11-year-old than a better book
+that is not.** Second unqualified yes in a week (Le Lotus bleu 11 Dec).
+
+### THE CALENDAR CLIFF — AND THE AUDIT HAS TO CARRY JANUARY
+
+**After 14 Dec nothing in this file expires for six weeks.** The email said so plainly and said
+why it matters: **a digest with no deadlines is where a digest earns or loses its keep**, and
+every obstacle is now a question rather than a window.
+
+**THE AUDIT WAS WRITTEN ACCORDINGLY — eight items, ordered by what unblocks fastest, with the
+risk named in the email rather than left implicit:** *four emails and a phone call have sat here
+for weeks; none of them expires; that is exactly why none has been sent — an item with no
+deadline competes with everything else in a family's week and loses every time.* **And a single
+recommendation was made rather than a list: if one goes this month, the MOE pipeline call, because
+it is the only one where the other end is a government office whose answer cannot be guessed and
+whose process cannot be entered late.**
+
+**STANDING PRACTICE FOR A QUIET MONTH: WHEN THE CALENDAR STOPS DOING THE WORK, THE AUDIT MUST
+RANK AND RECOMMEND, NOT JUST LIST.** A flat list of non-urgent items is indistinguishable from no
+list. **Pick one and say why it is first.**
+
+**City Nature Challenge entered the audit as item 6** — and is **the one item that will acquire a
+deadline soon** (City Information form, January). Noted as such so it does not sit at the bottom
+of a no-deadline list until the deadline arrives.
+
+### SECTION 1 AND 3 — TIE-INS TIGHTENED
+
+**Section 1:** from tomorrow it is the only part of the digest describing things startable at any
+hour without permission, and **the standing conclusion cuts both ways in a quiet month — nobody
+will notice if the child stops, and the six weeks to the AMC 8 exam are exactly when that
+matters.** Third consecutive day of tying a re-verification item to something live; keep it.
+
+**Section 3:** the term-time-diary argument was given a calendar edge — **mid-December to
+mid-January is the window where a one-paragraph request is a small favour rather than an
+interruption, and after that the spring term fills up.** Sharper than the standing version and
+true; reuse the dated form.
+
+### SECTION 7(B) — ADVENT OF CODE'S END, REFRAMED RATHER THAN MOURNED
+
+**The event finished yesterday.** The reframe is the finding and is worth repeating next
+December: **twelve problems now sit in the archive with no clock, no leaderboard and nobody
+watching, which removes the one bad feature of a December puzzle event — that it rewards doing it
+at midnight in a race.** A child working day 1 to day 12 in January gets the same problems and
+more thinking time. **A closed event is not always a lost opportunity; sometimes the closing is
+what makes it usable.**
+
+### SECTION 8 — WHAT AN ADMISSION OF IGNORANCE CONTAINS (fifth distinct family in six days)
+
+Enumerated in the email: reading a critic (8th, 9th), weighing witnesses (10th), ethics of taking
+a side (11th), where a desire comes from (12th), **what an admission of ignorance contains**
+(13th).
+
+The move (**distinguish an admission of ignorance from an absence of knowledge** — Levizzani can
+say where the uncertainty is, how large and why it is hard, which is a great deal of knowledge
+about a thing not known; **the shape of someone's uncertainty is information**) and the
+two-directional trap (dismissing the field, when the uncertainty is specific and bounded and
+named by the people who established everything around it; or taking it as charming modesty and
+missing that **a real gap in the middle of an important question is a real gap**) are in the
+archive.
+
+**The exercise is the best-calibrated one yet: say something you do not know, then say as much as
+you can about the gap — how big, what would settle it, who would know, why nobody has found
+out. The difference between a shrug and a map is obvious within a minute.**
+
+### VERIFIED ADDRESSES ADDED 13 DEC
+
+- `https://www.politybooks.com/bookdetail?book_slug=the-book-of-clouds-how-to-read-the-sky--9781509572380`
+- `https://www.nature.com/articles/d41586-026-03217-6` (Books in brief, the Levizzani notice)
+- `https://www.nature.com/articles/d41586-026-02504-6` (Books in brief, 14 Aug 2026 — the column
+  mined today)
