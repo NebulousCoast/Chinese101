@@ -92,6 +92,12 @@ confirmed.
 | 國科會 — 求才訊息（輔仁職缺出處） | https://www.nstc.gov.tw/division/list/ba3d22f3-96fd-4adf-a078-91a05b8f0166?l=ch | 10 Dec 2026 |
 | 全國大專教師人才網 — 職缺查詢 | https://tjn.moe.edu.tw/EduJin/Opening/Index | 10 Dec 2026 |
 | 國科會 — 2027年臺灣獎助金（**方向相反，非她可申請**） | https://www.nstc.gov.tw/dc/ch/detail/d978075b-d723-4236-bfa3-03ae344975f6 | 10 Dec 2026 |
+| 國科會 — 計畫徵求專區（**雙邊案的正規索引，比搜尋可靠**） | https://www.nstc.gov.tw/folksonomy/rfpOverview?l=ch | 14 Dec 2026 |
+| 國科會 — 科教發展及國際合作處 最新公告（**她的領域與國際合作同一個處**） | https://www.nstc.gov.tw/sci/ch/list/b3aa92b4-989b-43a9-b21d-0122c2ab4bc9 | 14 Dec 2026 |
+| 臺大研發處 — 2028-2033 臺荷 NSTC-NWO 公告 | https://ord.ntu.edu.tw/w/ordntu/news_plan_26080712100426032 | 14 Dec 2026 |
+| 臺大研發處 — 2028 臺法 NSTC-ANR 公告 | https://ord.ntu.edu.tw/w/ordntu/news_plan_26080712064259716 | 14 Dec 2026 |
+| jobs.ac.uk — assistant professor 分類 | https://www.jobs.ac.uk/categories/assistant-professor-jobs | 14 Dec 2026 |
+| jobs.ac.uk — 語言與文學分類 | https://www.jobs.ac.uk/search/languages-literature-and-culture | 14 Dec 2026 |
 
 **Not yet confirmed, so not yet linked:** AERA job board path, AILA job board path, Academic
 Positions, 臺科大 EMI centre, 中興大學 EMI centre. The 全國大專教師人才網 back end
@@ -512,6 +518,10 @@ route.
 - 臺捷 and 臺以 calls also exist.
 - **No 116年度 call for Japan, Germany or the UK surfaced. Recorded as "not found", NOT as
   "does not exist"** — the distinction this digest holds itself to.
+  *(**CLARIFIED 14 DEC 2026 — THE YEAR WAS THE PROBLEM, NOT THE COUNTRIES. The open calls are for
+  2028年度 and 2028-2033年度: this programme's calls run ONE TO TWO YEARS AHEAD of the execution
+  year, so searching "116年度" could not find the windows that were open. Not a search failure —
+  the right question asked of the wrong column.** See the 14 Dec findings block.)*
 
 **THE MECHANISM FINDING, which is worth more than any one date: these are not one annual window
 but a dozen country-specific ones scattered through the year, and the thing that reliably
@@ -916,3 +926,134 @@ Per the no-padding rule, both stated in the email:
   secondary English education, TESOL, bilingual education.
 - **Next issue's section 1 owes NSTC's bilateral windows as a single dedicated subject** —
   carried from issue 3 and not yet done.
+
+
+---
+
+## 2026-12-14 — standing findings（第五期）
+
+Gmail id `1a271d0f80e6bcb1`. Section count run separately on each body: 一、二、三 in both.
+**Both items issue 4 owed were delivered** — bilateral calls as a dedicated subject, and the
+four-board overseas sweep.
+
+### THE YEAR-OFFSET CLARIFICATION, led with as a 釐清 rather than a correction
+
+Issues 3 and 4 recorded that no **116年度** bilateral call surfaced for Japan, Germany or the UK,
+honestly marked "not found". **The countries were never the issue: the open calls are 2028年度 and
+2028-2033年度, because this programme's calls run ONE TO TWO YEARS AHEAD of the execution year.**
+
+**Framed to her as what it is — not a search failure but the right question asked of the wrong
+column — and with the practical consequence stated: if she wants a bilateral route abroad, the
+things to look at now are the 2028 calls, and the lead time is far longer than this digest had
+implied.** The 506-line entry is annotated in place.
+
+**GENERALISATION WORTH CARRYING: BEFORE RECORDING A SCHEME AS "NOT FOUND FOR YEAR X", CHECK WHAT
+YEAR ITS CALLS ARE CURRENTLY LABELLED WITH.** A call cycle that runs ahead of its execution year
+makes a correctly-performed search return nothing, and the nothing looks like absence.
+
+### SECTION 1 — NSTC BILATERAL CALLS, THE OWED SUBJECT, DONE
+
+**Canonical index (more reliable than searching):** 計畫徵求專區,
+`https://www.nstc.gov.tw/folksonomy/rfpOverview?l=ch`
+
+**AND A STRUCTURAL FIND WORTH MORE THAN ANY ONE CALL: 科教發展及國際合作處 covers BOTH 科學教育
+and 國際合作.** Her field's counterpart office at NSTC *is* the office that runs international
+cooperation. `https://www.nstc.gov.tw/sci/ch/list/b3aa92b4-989b-43a9-b21d-0122c2ab4bc9`
+
+| Call | Funder's date | Institutional date | Note |
+|---|---|---|---|
+| **2028 臺奧 (NSTC-FWF)** | 116/2/17 | **校內 116/2/10(三)** | **Cleanest instance yet — exactly one week, both dates in writing** |
+| **2028-2033 臺荷 (NSTC-NWO)** | not read | **NTU 116/3/2(二) 17:00** | Requires 「國科會國合計畫校內申請書」 **signature flow completed — not an email** |
+| **2028 臺法 (NSTC-ANR)** | not read | — | **Stage one received by the French ANR**; flow differs from an ordinary NSTC case |
+
+**THE SECTION'S MOST IMPORTANT FINDING — THE DISCIPLINARY GATE SITS ON THE COUNTERPART, NOT ON
+NSTC.** No bilateral call aimed at 人文社會 or 教育 was found, **and the email was careful about
+what that means: not that education is ineligible, but that a bilateral call's scope is set by
+the COUNTERPART AGENCY'S OWN REMIT, and counterparts differ by country.**
+
+- **Canada's counterpart is NSERC — Natural Sciences and Engineering Research Council — which by
+  its own name excludes education.** That inference is safe because it is in the name.
+- **Austria's FWF, France's ANR and the Netherlands' NWO are general research councils** normally
+  covering humanities and social science — **but that was my inference from what kind of body each
+  is, and their remits were NOT checked one by one today. Printed as "worth checking", not
+  "confirmed".**
+
+**OPERATIONAL RULE GIVEN, and it is a new one for this digest: when looking at a bilateral call,
+the first thing to check is not the deadline but whether the counterpart agency accepts education
+projects. That decides the outcome earlier than anything on the NSTC side.** This is the
+three-filter discipline turned around — applied to the FUNDER's scope rather than to her status.
+
+**TWO DOMESTIC CALLS SURFACED IN THE SAME SEARCH AND WERE REPORTED AS NOT-BILATERAL:**
+**116年度人文學及社會科學學術性專書寫作及經典譯注計畫** and **116年度「人文及社會科學研究卓越計畫」**.
+**Neither's deadline or eligibility was read, so the names went out without dates.**
+
+**AND THE 專書寫作 LINE IS THE LEAD TO FOLLOW — flagged in the email as the least-mentioned and
+most output-aligned route this section has produced**, for a scholar wanting to turn years of
+curriculum-and-instruction work into a book. **NEXT ISSUE OWES both calls' deadlines and
+eligibility.**
+
+### SECTION 2 — THE REGULARITY NOW HAS FIVE INDEPENDENT INSTANCES
+
+| Scheme | Funder | Institutional | Gap |
+|---|---|---|---|
+| Fulbright 資深學者 2027-28 | 31 Oct 2026 | NTU 12 Oct 2026 | **19 days** |
+| 國科會 國外短期研究 116 | 12 Aug 2026 | one school 11 Aug; another's system closed 5 Aug | 1–7 days + 三級教評會 |
+| 蔣經國基金會 (all categories) | varies | 機構同意函 required | unknown |
+| **2028 臺奧 FWF** *(new)* | 116/2/17 | **116/2/10** | **1 week** |
+| **2028-2033 臺荷 NWO** *(new)* | not read | **NTU 116/3/2 17:00, signed off** | unknown |
+
+**THE ONE-SENTENCE FORM THESE FIVE NOW SUPPORT, and the most reusable line of the issue:
+國科會與基金會公告的是「最後收件日」，貴校公告的是「您的截止日」，而兩者之間平均差了一到三週.**
+Keep this sentence — it compresses four issues of evidence into something she can act on without
+reading the table.
+
+Nothing newly open; said plainly. The action is unchanged from issue 4 (**get the list from
+研發處 and 國際處**) but now rests on five instances rather than three.
+
+### SECTION 3 — THE FOUR-BOARD SWEEP: NO MATCH, AND THE ABSENCE IS THE FINDING
+
+Swept jobs.ac.uk, HigherEdJobs, The Chronicle, EURAXESS with **"English medium instruction" in
+full** plus multilingual learners / secondary English education / TESOL / bilingual education,
+**never the acronym**.
+
+**Near-misses, each with its problem printed:** CityU Hong Kong (English Applied Linguistics,
+**all three professorial ranks — usually a real tenure line**; cached page, date may have passed);
+**HKUST (Guangzhou)** (Associate／Assistant Professor of Education **plus** Senior Lecturer／
+Lecturer in English Language Education); Nottingham Ningbo (assistant rank, posted July 2026);
+Leeds (Associate Professor of **Medical** Education, MBChB **Curriculum Lead**, closing Jan 2027 —
+**curriculum leadership in the wrong discipline**).
+
+**THE STRADDLING-POSTING HAZARD REACHED A SECOND INSTANCE — AND THE FIRST DIAGNOSIS WAS WRONG.**
+On 10 Dec, 輔仁's 「專任／專案教學人員」 was recorded as **"a habit of Taiwanese notices"**. HKUST
+(Guangzhou) does the same thing **in English**. **Two instances overturn the first reading: it is
+a habit of the academic hiring market, not of Chinese-language notices — institutions advertise
+several ranks together to keep their options open.** **So the first question about any posting is
+which rank and which appointment type, never an inference from the job title.** Corrected in the
+email explicitly rather than quietly.
+
+**THE SECTION'S REAL FINDING — GEOGRAPHY, AND IT SHOULD STEER HER SEARCH FROM NOW ON.** Nearly
+every posting close to her profile sits in **Hong Kong or Sino-foreign campuses in mainland
+China**, not in UK/US/EU institutions themselves. **Structural: EMI is only a problem requiring
+specialist academic staff in systems CONVERTING their teaching language to English.** British and
+American universities do not need EMI specialists; **Hong Kong, Singapore, mainland China, Japan,
+Korea and Taiwan do.**
+
+**Two consequences given: (1) the geographic centre of her search moves to East Asia — the only
+board with anything was jobs.ac.uk, and what it listed were Asian campuses; (2) it explains why
+her expertise is scarce in Taiwan, because what Taiwan is doing is what manufactures these posts.
+Framed as bad news and good news together: few posts, but few people who can do it.**
+
+**Section limit, and it is mine:** all of it from search results and **cached pages**; **no live
+posting's own page was read and the dates may all have passed.** The section was given as **"where
+to look", not "these are open".**
+
+**NEXT ISSUE OWES: query CityU, HKUST(GZ) and Nottingham Ningbo's own 人事室 and school pages
+directly rather than sweeping the boards again** — the boards have now been shown to return
+cached and stale entries for this profile.
+
+### WHAT NEXT ISSUE OWES
+
+1. **The two domestic NSTC humanities/social-science calls' deadlines and eligibility**, 專書寫作
+   first.
+2. **Direct institutional queries for the three Asian campuses**, replacing board sweeps.
+3. Still open from earlier issues: whether FWF/ANR/NWO's remits actually admit education.
