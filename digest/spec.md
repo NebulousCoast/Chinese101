@@ -6736,3 +6736,81 @@ AMC 8 payment closed today. **Nothing in the file expires until late January.** 
 - **15 Dec (odd → sections 1,2,3,4,5,7,8; index 6-day = 0 → GatesNotes):** section 8 **must break the mistake-vs-method family** — two consecutive relatives, limit three.
 - Mine the remaining Nature seams: `d41586-026-02264-3`, `d41586-026-02371-1`, `d41586-026-02725-9`, the **6 Nov** column, and the three unsurfaced titles from 14 Aug. Index-4 queue currently holds **Zuk, *Outsider Animals*** and **Véliz, *Prophecy*** (banked 13 Dec; mining a DOI directly beat searching by theme).
 - Section 6's next step is now **not** another MUN sweep: the individual route is settled and closed. Look instead for a **correspondence/online** collaboration with no age floor at 13.
+
+---
+
+## 15 December 2026 — findings (day 100, odd, index 0 → GatesNotes)
+
+**Issue sent 08:10 Taipei, `1a277135425696a6`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+
+### SECTION 5 — THE ENROLMENT BARRIER HAS ITS FIRST DOCUMENTED COUNTER-EXAMPLE
+
+**2027 國文跨越盃－全國國語文競賽**, 主辦 **臺灣探究與實作教育學會 (TRPEC)**, trpec.com.tw (**BLOCKED from this container**, so the 簡章 was not read directly).
+
+- **報名 即日起至 116年2月11日(四) 晚上12點** — OPEN NOW, closes **Thu 11 Feb 2027**.
+- **競賽 116年2月21日(日) 09:00–11:00**, 國小組 to **10:30**.
+- **參賽對象 國小、國中及高中職學生**, grouped by 學習階段 → the 11-year-old sits in the 國小 band.
+- **Rule 2's weekday test PASSES:** 11 Feb 2027 is a Thursday, 21 Feb 2027 a Sunday. Current 簡章, not last year's.
+
+**THE SENTENCE, AND IT IS THE MOST IMPORTANT LINE THIS FILE HAS RECORDED IN SECTION 5:**
+
+> **三項競賽均採學生個別報名方式，學校不需統一辦理報名**
+
+Relayed by at least seven Taiwanese schools' own announcement pages (嘉義縣民雄國中, 嘉義縣新埤國小, 嘉義縣義竹國小, 桃園壽山高中, 彰化多所國小, 北一女中). **All three competitions are registered BY THE STUDENT, and the school is told it does not need to act.** This is not 九九文教's "個別報名 exists alongside school registration" — **it is the school being explicitly excused.**
+
+**GATE TYPE 7 NOW HAS A PUBLISHED EXCEPTION.** Nine months of this file have recorded enrolment status as the characteristic obstacle. It remains the characteristic obstacle, but it is **no longer universal**, and the exception is not an obscure foreign programme — it is a **national competition in Taiwan, in Chinese, advertised through the school system itself.**
+
+**The other two, same operator, same sentence, dates unreadable here:** 2027 英文跨越盃－全國英文單字競賽; 2027 生物達爾文盃－全國生物能力競賽.
+
+**NOT CONFIRMED, AND HELD BACK ACCORDINGLY (Rule 5):** one search returned **報名費 580元** and a **線上監考** at-home invigilated format needing a webcam; a second, thorough search found **neither**. Both were printed as single-source and **not stated as facts**. If the at-home format is real it is **the first item in the whole file the child sits without going anywhere** — the single highest-value thing for the family to check.
+
+**THE OPERATOR PROBLEM, AND THE RULE THAT GOVERNED IT.** TRPEC was already in this file: its 全國國小學術能力檢定賽 is recorded as **a benchmark test sold as a competition** (升私中、資優學力檢測題型, 880元) with a mobile number and a commercial email domain. **That assessment stands for the 檢定賽 and was NOT extended to the 跨越盃**, on the explicit authority of Rule 6's own warning — *never let one clause describe two items, because it will describe the worse one.* **The digest knew this operator for six weeks and never noticed it runs a portfolio.** That is the actual research failure, and it is a new kind: **not a missing source but an un-followed one.**
+
+### THE LEAD — YESTERDAY'S OWN NEW RULE TURNED ON MYSELF
+
+Yesterday's email said nothing in this file expires until late January. **True of the file, false of the world:** the 跨越盃 was open as I wrote it. **This is Rule 11(b) exactly — a true sentence whose only natural inference is false** — and it was led with in those terms, one day after that rule was written. **"Nothing in *this file*" is a defensible phrasing, not an honest one.**
+
+**NEW STANDING COROLLARY TO RULE 10.** The prompt-is-a-backup rule stops a stale status word shipping as novelty. Its mirror, learned today: **a claim about what is OPEN is a claim about the completeness of my search, not about the world.** Where the file is the only evidence, say "I did not find" rather than "there is nothing", because the reader cannot hear the difference and will act on the stronger one.
+
+### SECTION 2 — THE BARRIER IS A PROPERTY OF STATE-MEDIATED SELECTION, NOT OF TAIWAN
+
+Set the MOE pipeline's 考生一律向所就讀學校報名…不接受學生個人報名 beside TRPEC's 學校不需統一辦理報名. **Same country, same month, opposite rules.** So the institutional obstacle is **not** a feature of Taiwanese competitions, of large competitions, or of competitions with international ends. **It is a feature of state-mediated selection specifically.** Practical consequence, and it changes where effort goes: **the MOE route will never be unlocked by finding a better web page — it needs a call to a government office. The private route needed only a search in the right language.**
+
+### SECTION 4 — PROVENANCE, AND A NEAR-REPEAT OF THE GLOBE ERROR
+
+*Who Knew* was held on **one secondary report** (Forbes, 25 Nov 2025). **First search today: nothing.** I was one query from writing "membership could not be confirmed" — the identical move that wrongly withdrew `globe.ncu.edu.tw` on 8 Dec. **The second search returned gatesnotes.com/holiday-books-2025 itself, Kirkus, Forbes, and a dedicated book page** at `https://www.gatesnotes.com/books/books-home-topic/reader/who-knew`. **The rule did not save me; running the second search did** — recorded because a rule that only works when you remember to apply it needs a second mechanism, and here the mechanism was *do not accept a null result from one query*.
+
+**2026 GATES HOLIDAY LIST: STILL NOT PUBLISHED, and the Rule 14 enumeration of what was checked today** — searched for a December 2026 holiday list directly; found the **summer 2026** list (live on gatesnotes), the **November 2025** holiday list (five picks, all now used after today), and comparison sites stating Gates posts twice yearly, summer around May–June and holiday late November–December. **Nothing for holiday 2026.** Now **20 days past** last year's 25 Nov posting. **INDEX 0 IS NOW EXHAUSTED AGAIN** — all five Nov-2025 picks used, summer 2026 used — and per Rule 14 that label carries its scope: *the lists checked were summer 2026 and holiday 2025, and no 2026 holiday list exists to check.*
+
+**TWO NEW BLOCKED DOMAINS, both holding the full-length reviews:** `newtownreviewofbooks.com.au`, `hollywoodreporter.com`. **No complete critical review of this book was read here.**
+
+**RECEPTION ASYMMETRY, NOTED BECAUSE IT IS THE REVERSE OF THE USUAL:** praise was reachable and named (Kirkus, Gopnik in the New Yorker, Deadline's own article) while the **principal dissent (NYT, Alexandra Jacobs, rated Mixed by Book Marks) reached me only as an aggregator's characterisation.** For six weeks the complaint in this slot has been that dissent is better sourced than praise. Today it inverted, and **the honest handling is identical either way: say which side you read.**
+
+### SECTION 7(C) — THE AUDIT'S TOP ITEM IS NOT A MESSAGE FOR THE FIRST TIME
+
+New order: **1. the 跨越盃's 簡章 (fee, format, 自學 eligibility) — closes 11 Feb, blocked by nothing but opening a web page**; 2. AMC 8's 在學學生 condition; 3. RSI's Taiwan CEE partner; 4. teammates; 5. Ethics Olympiad Taiwan status and price; 6. Technovation's co-ed pilot; 7. MOE pipeline; 8. AMC 8 age ceiling.
+
+**For three months every version of this list closed with "six or seven of these are a single message only this family can send."** That still holds for items 2–8. **It does not hold for item 1** — a web page with a deadline, openable tonight. The audit's standing framing has to be updated rather than recited.
+
+**PRICE CORRECTION, 南山 小學數學奧林匹亞 (Rule 9, and it is a big one).** This file recorded the post-初賽 stage as "a separate NT$700 later". **Today's 簡章 gives the 第一階段培訓費 as 4,800元** — **nearly seven times the entry fee**, at the stage that leads to the **APMOPS invitational**. Also newly read: **決賽 116年4月17日(六)** (Saturday — checks out), **APMOPS 116年5月下旬**, and the prize structure **初賽前70% 獎狀 / 決賽前20% 獎盃、獎牌或獎狀**. **Conflict reported, not picked: trust today's page over November's inference; treat 700元 as the entry only.** And the prize line deserves its own note — **a certificate awarded to the top 70% of entrants is participation, not achievement**, which is the section's own diagnostic-versus-credential test applied to a prize rather than to a test.
+
+### SECTION 8 — BREAK DECLARED AND KEPT
+
+"Can you take credit for something you didn't see coming?" — intention vs outcome in assigning credit; the trap that **the person who succeeded is the least reliable witness about whether they planned it**, and that **"I had no idea" is not automatically honest** because modesty makes a successful person look wise and lucky at once. **Announced as a deliberate break** from the reading-a-critic family (8th, 9th, 14th).
+
+### PROCESS — FIRST CLEAN RUN UNDER THE THIRD AMENDMENT, AND WHY
+
+The amendment was followed **mechanically rather than attentionally**, which is the point:
+1. Section 5 written to its own file first (as since 12 Dec).
+2. **Both bodies written to files with section 5 deliberately ABSENT**, marked `7 — CHALLENGES` / `<!--SECTION5-->`.
+3. **A script spliced it in**, asserting the marker occurred exactly once and no section-5 heading already existed.
+4. **`grep` listed the headings in each file** → 1,2,3,4,5,7,8 in both.
+5. Only then was the send composed; **the archive was generated from the same text file rather than retyped.**
+
+**The artefact checked is now the artefact sent, instead of my memory of it.** **One clean run. Not fixed — four for six.** The meta-rule forbidding a success report after one run is why this paragraph hedges, and that rule exists because the identical claim was made on 11 Dec and failed on the 12th.
+
+### Next issues
+
+- **16 Dec (even → 1,2,3,4,5,6,8; index 1 → NYT):** section 6's stated next step is a **correspondence or online collaboration with no age floor at 13** — Model UN is settled and closed, do not re-sweep. NYT ranks remain secondary-sourced via the Penn library guide; #5, #12, #14, #16, #17 unverified and unused.
+- **Index 0 is exhausted again** (scope recorded above). **The index-4 queue is the substitution mechanism** and holds **Zuk's _Outsider Animals_** and **Véliz's _Prophecy_**; unmined Nature seams `d41586-026-02264-3`, `d41586-026-02371-1`, `d41586-026-02725-9`, the 6 Nov column, and the three unsurfaced 14 Aug titles.
+- **Section 5's live question is now a deadline, not an unknown:** the 跨越盃 closes 11 Feb and must be re-checked **every turn** under Rule 13 until it closes or the family reports back.
