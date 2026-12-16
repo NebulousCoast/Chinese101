@@ -6814,3 +6814,79 @@ The amendment was followed **mechanically rather than attentionally**, which is 
 - **16 Dec (even → 1,2,3,4,5,6,8; index 1 → NYT):** section 6's stated next step is a **correspondence or online collaboration with no age floor at 13** — Model UN is settled and closed, do not re-sweep. NYT ranks remain secondary-sourced via the Penn library guide; #5, #12, #14, #16, #17 unverified and unused.
 - **Index 0 is exhausted again** (scope recorded above). **The index-4 queue is the substitution mechanism** and holds **Zuk's _Outsider Animals_** and **Véliz's _Prophecy_**; unmined Nature seams `d41586-026-02264-3`, `d41586-026-02371-1`, `d41586-026-02725-9`, the 6 Nov column, and the three unsurfaced 14 Aug titles.
 - **Section 5's live question is now a deadline, not an unknown:** the 跨越盃 closes 11 Feb and must be re-checked **every turn** under Rule 13 until it closes or the family reports back.
+
+---
+
+## 16 December 2026 — findings (day 101, even, index 1 → NYT)
+
+**Issue sent 08:10 Taipei, `1a27c38de27373c1`. Seven sections — 1,2,3,4,5,6,8. No follow-up needed.**
+
+### THE STRUCTURAL FINDING, AND IT RESTATES A STANDING DISCLOSURE
+
+**Six Taiwanese domains failed DNS resolution from this container today:** `trpec.com.tw`, `www.ttsh.tp.edu.tw`, `www.whs.tc.edu.tw`, `www.tsjh.cyc.edu.tw`, `www.wcps.cyc.edu.tw`, `nybc.tw`. With `99cef.org.tw` and `globe.ncu.edu.tw` already on record as index-only, the conclusion is now general:
+
+> **NO TAIWANESE SOURCE IN THIS FILE HAS EVER BEEN READ DIRECTLY.** Every Taiwanese fact — AMC 8 fees and deadlines, the GLOBE national office, the 跨越盃's individual-registration sentence, the bird-count window — arrives through the search index.
+
+**The blocked-domains line in the trigger prompt lists mostly Western publishers and therefore READS like a foreign-source problem. The operative fact is the reverse: the sources that actually generate enterable opportunities for this household are precisely the ones that can only be read second-hand.** This was made the lead, because a limit that shapes every section deserves saying once properly rather than in a clause.
+
+**IT DOWNGRADES NOTHING, and the email said so explicitly.** A DNS failure is evidence about the container, not the resource — the same rule whose breach wrongly withdrew `globe.ncu.edu.tw` on 8 December. The 跨越盃's window, date, 國小 band and individual-registration sentence are corroborated across **at least eight** independent school pages.
+
+**NEW BLOCKED-DOMAIN ENTRIES (section 4's own line too):** `newtownreviewofbooks.com.au`, `hollywoodreporter.com` (added 15 Dec), plus today's six.
+
+### SECTION 5 — THE AUDIT'S TOP ITEM MOVES FROM "NOT DONE" TO "NOT MINE"
+
+Re-checked under Rule 13 as required. **Confirmed again across six further school pages** (文昌國小, 新埤國小, 東石國中, 水上國中, 復興高中, 大同高中), all carrying 三項競賽均採學生個別報名方式，學校不需統一辦理報名.
+
+**Two schools attach the 簡章 itself as a PDF** — 大同高中 carries 「2027國語文跨越盃簡章」, a Taichung senior high carries 「全國國語文競辦法」. **Four attempts to open those pages all failed.** The 簡章 holds the fee, the exam format, the prize structure and — the governing question — **whether eligibility says 在學學生 or says nothing about enrolment.**
+
+**This is a category change in the obstacles audit and it was reported as one.** For three months the audit could fairly say more research might shift an item. **This one it cannot.** The item is now a five-minute errand for a household browser in Taiwan, and the email said plainly: *it is not a research task any more, and I cannot do it for you.* **Record the family's answer here if it comes back.**
+
+**Still single-source and still not stated as fact:** 報名費 580元 and a 線上監考 at-home format — one search produced both, **three subsequent searches produced neither.**
+
+### SECTION 6 — NYBC, AND A NEW GATE MECHANISM THAT IS PURELY LINGUISTIC
+
+**2027 臺灣新年數鳥嘉年華.** National survey window **2026.12.19 – 2027.01.10**, from the organiser's homepage **as rendered in the search index** (nybc.tw unreadable here; the email carried that caveat). Routes: **報名鳥鄉民**, **成為鳥老大** (樣區負責人), **報名學生挑戰隊**.
+
+**學生挑戰隊 IS NOT FOR THIS CHILD.** It has run annually **since 2016** and exists to **subsidise 大學生** to take on remote survey areas; the 2026 round selected **three teams at NT$10,000 each**. Announcements: `https://nybc.tw/news/6969`, `https://nybc.tw/news/6971`. **No 2027 eligibility line was readable, so this is reported from what the scheme has been.**
+
+**GATE MECHANISM, recorded as a companion to the nine-type taxonomy rather than a tenth type, because the mechanism is linguistic rather than structural:**
+
+> **A WORD IN A PROGRAMME'S NAME IS NOT AN ELIGIBILITY STATEMENT.** "Student challenge team" reads as an invitation to a schoolchild and means a funded expedition for undergraduates. **The remedy costs nothing — read the eligibility line, not the title — and the cost of not doing it is a family preparing for something it was never in.**
+
+**Also found: 觀霧新年數鳥嘉年華**, 林業及自然保育署新竹分署, 觀霧國家森林遊樂區, **31 Dec – 1 Jan**, four sittings of fifteen, **60 places**, **未成年須由家長同行** — a parental-accompaniment condition, **one of the very few in this file the family can satisfy by deciding to** (type-8 adjacent). Registration opened **25 Nov**, so likely full. Leaders named in coverage: 陳柏璋 (森之形自然教育團隊), 王正安. **Only contact published is a mobile number, 0963-511973** — Rule 6 disclosure applied, framed as scale rather than doubt.
+
+**THE SECTION'S OWN TEST WENT UNANSWERED AND WAS REPORTED AS SUCH:** whether NYBC observations reach an international database, and whether participants are credited, is exactly what nybc.tw would say. **So it was reported as a NATIONAL count with an UNVERIFIED international end** — and paired with iNaturalist to make the real variable visible: **the same morning's observations feed a national dataset, a global one, or neither, and the decider is the LICENCE at upload, not the effort.**
+
+### SECTION 2 — THREE MECHANISMS, NOT ONE BARRIER
+
+Yesterday established that the institutional barrier is a property of **state-mediated selection**, not of Taiwan. Today adds a third kind, so the set is now:
+
+1. **A government office that must act** (MOE pipeline: 不接受學生個人報名) → needs a phone call.
+2. **A private operator that says the school need not** (TRPEC) → needed a search in Chinese.
+3. **A word in a programme name narrower than it sounds** (NYBC 學生挑戰隊) → needs only reading the eligibility line instead of the title.
+
+**Useful because the three have different remedies and different costs**, and only the first is genuinely immovable.
+
+### SECTION 4 — PROVENANCE AND A PROMOTED SOURCE HAZARD
+
+**Index 1's single-source problem eased.** Two further independent secondary sources (a bookshop list, a LibraryThing table) print the numbers and **agree with each other** on all five remaining ranks: **#5 Franzen, #12 Didion, #14 Cusk, #16 Chabon, #17 Beatty.** All ten greps zero. **Four remain after today.** Still not nytimes.com's own page, and the email said both halves.
+
+**RULE 8'S HARD EXCEPTION APPLIED TO A PUBLICATION, NOT A URL:** the source naming Gail Caldwell's Pulitzer-cited review did not name the paper it ran in, **so the email did not name it either.** Same logic as never inventing an address.
+
+**RULE 15 EXTENDED BY A GOOD CASE:** the Pulitzer board gave the **fiction** prize to this novel and the **criticism** prize to a review of it, the same year. A jury's decision is counted where a jacket is not; **a prize to a book and to a review of the book is as close as reception gets to a controlled experiment.**
+
+**SOURCE HAZARD PROMOTED FROM ONE-OFF TO PATTERN.** **Grokipedia**, the AI-generated encyclopaedia that produced the uncorroborated ~50%-fabricated-sources figure about *Lincoln in the Bardo* on 10 Dec, surfaced again today asserting a critic named Myers faulted the novel's portrayal of Jewish identity as superficial. **Original unfindable; claim not used.** The repeat tell is exact: **it looks like a reference work and offers a specific, checkable-sounding criticism that nothing else repeats.** Expect it in this slot's searches.
+
+**A DISSENT SHAPE WORTH ADDING TO THE SLOT'S READING RULES:** every substantial objection here is aimed **at the book's central claim** (escapism) rather than at execution, and the academic complaint is that the claim **has been admired rather than tested for twenty-five years.** That is the strongest kind of dissent and the rarest — compare the analysis-strong/remedy-thin family, where critics attack what the book did not attempt.
+
+### PROCESS — SECOND CLEAN RUN, SAME MECHANICS
+
+Identical procedure to 15 Dec: section 5 to its own file first; both bodies written to disk **with section 5 deliberately absent** (markers `6 — INTERNATIONAL COLLABORATION` and `<!--SECTION5-->`); a script spliced it in under assertions; **`grep` listed the headings in each file → 1,2,3,4,5,6,8 in both**; only then the send; archive generated from the same text file.
+
+**Two clean runs. Not fixed — five for seven.** The meta-rule forbidding a success claim after one run still governs, and the tally is kept in the open for the same reason.
+
+### Next issues
+
+- **17 Dec (odd → 1,2,3,4,5,7,8; index 2 → Le Monde):** three named unused titles with stated ranks — **#14 Le Nom de la rose (Eco), #16 Paroles (Prévert), #17 Alcools (Apollinaire)**. Say every time that the list is a **1999 Fnac/Le Monde reader poll about memorability, not a canon**. Section 7's audit must carry the 跨越盃 at the top **as a family errand, not a research item**, and keep the 南山 price correction (4,800元 training fee) as an August diary item.
+- **THE SCHOLAR DIGEST FIRES THURSDAY 17 DEC.** Owed from 14 Dec: the two domestic NSTC humanities/social-science calls (**專書寫作及經典譯注 first**), direct institutional queries to CityU / HKUST(GZ) / Nottingham Ningbo 人事室 pages rather than board sweeps, and whether FWF/ANR/NWO remits admit education.
+- **Rule 13 watch list:** the 跨越盃 (closes 11 Feb) and the NYBC window (opens 19 Dec) must be re-checked on every turn they appear.
