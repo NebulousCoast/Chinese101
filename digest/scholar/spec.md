@@ -61,7 +61,7 @@ confirmed.
 | 臺師大 EMI 教學資源中心 (RCEMI) | https://rcemi.ntnu.edu.tw/ | 30 Nov 2026 |
 | 臺大雙語教育中心 (CBE) | https://cbe.ntu.edu.tw/ | 30 Nov 2026 |
 | 教育部 全國大專教師人才網 — 前台 | https://tjn.moe.edu.tw/EduJin/ | 30 Nov 2026 |
-| jobs.ac.uk | https://www.jobs.ac.uk/ | 30 Nov 2026 |
+| jobs.ac.uk **（17 Dec 2026：此網域今日無法從容器解析。這是容器端的證據，不是網址的證據；條目保留）** | https://www.jobs.ac.uk/ | 30 Nov 2026 |
 | HigherEdJobs | https://www.higheredjobs.com/ | 30 Nov 2026 |
 | The Chronicle — jobs | https://jobs.chronicle.com/ | 30 Nov 2026 |
 | EURAXESS | https://euraxess.ec.europa.eu/ | 30 Nov 2026 |
@@ -98,6 +98,14 @@ confirmed.
 | 臺大研發處 — 2028 臺法 NSTC-ANR 公告 | https://ord.ntu.edu.tw/w/ordntu/news_plan_26080712064259716 | 14 Dec 2026 |
 | jobs.ac.uk — assistant professor 分類 | https://www.jobs.ac.uk/categories/assistant-professor-jobs | 14 Dec 2026 |
 | jobs.ac.uk — 語言與文學分類 | https://www.jobs.ac.uk/search/languages-literature-and-culture | 14 Dec 2026 |
+
+| 國科會法規 — 補助人文學及社會科學**學術性專書寫作**計畫作業要點 | https://law.nstc.gov.tw/LawContent.aspx?id=FL036905 | 17 Dec 2026 |
+| 國科會法規 — 補助人文學及社會科學**經典譯注**研究計畫作業要點 | https://law.nstc.gov.tw/LawContent.aspx?id=GL000135 | 17 Dec 2026 |
+| 成大研發處 — 116年度經典譯注「暫不徵求構想表」公告 | https://ord.ncku.edu.tw/news-1642.html | 17 Dec 2026 |
+| **FWF — Project Finder 學科分類**（503 Educational Sciences 列於社會科學群）*(搜尋索引取得，未直接開啟)* | https://m.pf.fwf.ac.at/en/research-in-practice/science-disciplines | 17 Dec 2026 |
+| **NWO — 研究領域與學科清單 PDF**（教育科學列於社會科學）*(搜尋索引取得)* | https://www.nwo.nl/sites/nwo/files/media-files/Research%20areas%20and%20disciplines.pdf | 17 Dec 2026 |
+| NWO — 社會科學與人文學領域 審查小組總覽 *(搜尋索引取得)* | https://www.nwo.nl/en/overview-panels-domain-social-sciences-and-humanities | 17 Dec 2026 |
+| CityU HRO — 學術職缺頁 *(搜尋索引取得；17 Dec 無法解析該網域)* | https://www.cityu.edu.hk/hro/en/job/current/academic.asp | 17 Dec 2026 |
 
 **Not yet confirmed, so not yet linked:** AERA job board path, AILA job board path, Academic
 Positions, 臺科大 EMI centre, 中興大學 EMI centre. The 全國大專教師人才網 back end
@@ -1057,3 +1065,133 @@ cached and stale entries for this profile.
    first.
 2. **Direct institutional queries for the three Asian campuses**, replacing board sweeps.
 3. Still open from earlier issues: whether FWF/ANR/NWO's remits actually admit education.
+
+---
+
+## 2026-12-17 — standing findings（第六期）
+
+Gmail id `1a28147faea58a32`. **Section count run separately on each body, as the prompt requires:**
+plain text 一、二、三 one each (lines 23 / 79 / 99); HTML `h2` = 期限一覽表 / 一、/ 二、/ 三、, the
+three numbered sections one each. **ALL THREE ITEMS ISSUE 5 OWED WERE DELIVERED.**
+
+### SECTION 1 — THE OWED CALL IS OPEN, AND IT IS THE LEAD
+
+**116年度人文學及社會科學學術性專書寫作及經典譯注計畫 — OPEN. 徵求 115/12/2 – 116/1/29，階段=計畫書.**
+Issue 5 flagged 專書寫作 as the least-mentioned and most output-aligned route this digest had produced
+**and could not give a date.** It has one now, and it closes in about five weeks.
+
+- NSTC system opened **115/12/11**; one university's **校內截止 116/1/22**, school must 備函送件 by 1/29.
+- **Three categories, choose ONE, one application per year:** 人文行遠專書 / 學術性專書（不含編注、
+  教科書及論文合集）/ 經典譯注.
+- 學術性專書 and 經典譯注: **執行期限最長 3 年**, **研究主持費 每月 2 萬元**, 執行自 **116/8/1** 起.
+- **Eligibility:** 申請機構須經核定為補助單位; PI and co-PI must meet 〈補助專題研究計畫作業要點〉
+  第三點 的人文社會領域人員資格; retired staff may apply if the institution provides 寫作設備 and
+  handles admin.
+- **THE CLAUSE MOST LIKELY TO BITE, AND IT IS A QUALIFICATION BAR NOT A REPORTING CLAUSE:**
+  **曾執行過人文行遠專書／學術性專書／經典譯注者，須敘明出版情形並上傳版權頁；尚未出版者，不得申請。**
+  Flagged to her as something to settle in advance **for any prospective co-PI as well as herself**,
+  because it is discovered at submission otherwise.
+- **A SEPARATE STATE, REPORTED SEPARATELY RATHER THAN BLENDED:** 成大／文藻／弘光 all forwarded
+  **116年度「人文學及社會科學經典譯注研究計畫」暫不徵求構想表**. This does NOT contradict the call
+  above — **the call is at the 計畫書 stage; the suspended one is the 經典譯注 構想表 stage.**
+  Two stages of one programme in opposite states; printed as its own paragraph.
+
+**116年度人文及社會科學研究卓越計畫 — 公告文號 1150010826（人文處）.** 每年上限 **500萬元**,
+主持費 每月 3萬元, 執行自 116/8/1 起最長 3 年. **總計畫及子計畫彙整成一案，由總計畫主持人提出.**
+
+> **THE ELIGIBILITY READ THAT MATTERS MORE THAN THE DATES:** this is a **總計畫／子計畫 team
+> programme, not an individual grant.** Its barrier is not her status but **whether she already has a
+> set of 子計畫主持人 to hang under one case.** Framed to her as **next year's team-formation
+> question, not this January's submission question.** Detailed eligibility text not read — said so.
+
+### THE STRONGEST EVIDENCE THIS DIGEST HAS EVER HAD FOR ITS CENTRAL RULE
+
+**ONE CALL (卓越計畫). SEVEN UNIVERSITIES. SEVEN DIFFERENT INTERNAL DEADLINES.**
+
+| 學校 | 校內截止 |
+|---|---|
+| 文化大學 | 116/1/21 17:00 |
+| 世新大學 | 116/1/22 |
+| 屏東大學 | 116/1/22 |
+| 政治大學 | 116/1/25(一) 17:00 |
+| 長庚大學 | 系統 116/1/26(二) 09:00；校內簽核 1/26 中午；各級主管 1/27 09:00 |
+| 成功大學 | 116/1/28(四) 09:00 |
+
+**Five-plus working days of spread on one announcement.** The standing sentence
+（國科會公告的是「最後收件日」，貴校公告的是「您的截止日」）**is no longer an inference.**
+
+**AND A CONFLICT REPORTED NOT RESOLVED, per the rule:** 長庚 gives the NSTC system close as 1/26 09:00
+and 成大 as 1/28 09:00. **Both cannot be the funder's own system close**; one is that school's own
+processing time. **Said plainly that I cannot tell which, and to work to the earlier.**
+
+**WHY THE SIXTH INSTANCE IS DIFFERENT FROM THE FIRST FIVE, and this is the reusable point:** the first
+five show the school's date is EARLIER than the funder's. **The sixth shows the schools' dates differ
+from EACH OTHER, so no school's date can be inferred from another's.** That moves "ask 研發處 and
+國際處 for your own internal timetable" from **worth doing to irreplaceable** — and the ask is for
+**the dates themselves, not a description of the process.**
+
+### THE COUNTERPART-REMIT QUESTION — ANSWERED TWO OF THREE, AND THE RULE SHARPENED
+
+Issue 5's operational rule (check the counterpart's remit before the deadline) is now tested:
+
+| 對口 | 教育領域 | 證據 |
+|---|---|---|
+| **FWF（奧地利）** | **PASSES** | FWF's own discipline classification lists **503 Educational Sciences** under the **Social Sciences** group, beside psychology and sociology; humanities are a separate group |
+| **NWO（荷蘭）** | **PASSES** | NWO's own research-areas list places educational sciences under social sciences; its SSH panel overview likewise |
+| **ANR（法國）** | **STILL UNCONFIRMED** | only 2013/2015 Open Research Area documents found; **no current ANR remit statement read. NOT upgraded.** |
+
+> **AND THE SAME SEARCH SUPPLIED THE COUNTER-EXAMPLE THAT SHARPENS THE RULE:** NWO's own
+> **"Humanities PhD programme"** restricts eligibility to applications whose **main discipline is
+> within the Humanities.** So **agency-level remit ≠ programme-level eligibility.**
+> **CORRECT FORM OF THE RULE: do not ask "does this agency fund education", ask "what does THIS
+> CALL's eligibility clause say". The first is a necessary condition; only the second is the answer.**
+
+**PRACTICAL CONSEQUENCE, GIVEN AS THE SECTION'S RECOMMENDATION:** of the three bilateral routes,
+**2028 臺奧 FWF is now the only one with BOTH a confirmed in-remit counterpart AND both dates in
+writing** — 校內 **116/2/10**, about eight weeks out.
+
+### SECTION 3 — HALF DELIVERED, AND THE OTHER HALF HAS A PERMANENT CAUSE
+
+**CityU（香港城市大學）— SUBSTANTIVE PROGRESS.** Professor／Associate Professor／Assistant Professor
+(English Applied Linguistics), and per the search index the university's own recruitment page states
+**applications will be considered until the position(s) is/are filled.** **If that is right, issue 5's
+worry that the posting's date "may have passed" does not apply to CityU — it has no closing date to
+pass.** Department interests include **TESOL, English for Specific Purposes, Language and Literacy
+Education.** **Still unconfirmed: whether it is tenure-track or the university's substantiation-track,
+and whether it is still live — the other face of "until filled" is that it may be filled already.**
+
+**HKUST（廣州）— LIKELY CLOSED**, an aggregator giving expiry **2026/12/8**. The 14 Dec straddling-rank
+finding restated: one advertisement covering professorial and lecturer ranks is **a habit of the
+academic hiring market, not of Chinese-language notices**, so the first question about any posting is
+**which rank and which appointment type, never an inference from the title.**
+
+**寧波諾丁漢 — NOT UPGRADED.** School of Education and English, Assistant Professor (Applied
+Linguistics / Applied Linguistics and ELT), PhD required; an aggregator's salary band
+**RMB 450,190–592,815** is **dated January 2026 and treated as stale.** Its own page not reached.
+
+**輔仁 教育領導與發展研究所, 2026/12/31** — carried from 10 Dec, **two weeks out**, and **explicitly
+marked as not re-confirmed this issue** because the page could not be reopened.
+
+### THE METHOD LIMIT, AND IT IS NOW STRUCTURAL RATHER THAN CIRCUMSTANTIAL
+
+**Failed to resolve today: `www.cityu.edu.hk`, `jobs.chronicle.com`, `www.jobs.ac.uk`.** jobs.ac.uk is
+in this file's verified URL table as "confirmed 14 Dec" — **it does not resolve today. That is evidence
+about the container, not about jobs.ac.uk; the row stands, annotated in place.**
+
+**Combined with the children's digest's six unreachable Taiwanese domains the same morning, the general
+statement is broader than yesterday's: it is not that Taiwanese domains are blocked, it is that
+essentially every institutional primary page either digest relies on can only be read through the
+search index.**
+
+**Consequence written into the email:** issue 5's section-3 limit ("where to look", not "these are
+open") **is not lifted and now has a reason I cannot work around.** The last mile of all three
+postings belongs to her, **exactly like the institutional deadlines in section 1** — the same handover
+shape, arrived at from two different directions in one issue.
+
+### WHAT NEXT ISSUE OWES
+
+1. **ANR's current remit statement** — the one unfinished third of the counterpart question.
+2. **卓越計畫's detailed eligibility text**, from 研發處 轉知 or NSTC's own call document.
+3. **Verify the three postings through a route her campus network can reach** — and say plainly that
+   this is a request to her, not a research task I can complete.
+4. Carry **輔仁 (12/31)** and **專題研究計畫 校內 (late Dec)** as the two nearest dates until they pass.
