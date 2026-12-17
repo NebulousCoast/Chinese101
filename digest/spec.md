@@ -6890,3 +6890,142 @@ Identical procedure to 15 Dec: section 5 to its own file first; both bodies writ
 - **17 Dec (odd → 1,2,3,4,5,7,8; index 2 → Le Monde):** three named unused titles with stated ranks — **#14 Le Nom de la rose (Eco), #16 Paroles (Prévert), #17 Alcools (Apollinaire)**. Say every time that the list is a **1999 Fnac/Le Monde reader poll about memorability, not a canon**. Section 7's audit must carry the 跨越盃 at the top **as a family errand, not a research item**, and keep the 南山 price correction (4,800元 training fee) as an August diary item.
 - **THE SCHOLAR DIGEST FIRES THURSDAY 17 DEC.** Owed from 14 Dec: the two domestic NSTC humanities/social-science calls (**專書寫作及經典譯注 first**), direct institutional queries to CityU / HKUST(GZ) / Nottingham Ningbo 人事室 pages rather than board sweeps, and whether FWF/ANR/NWO remits admit education.
 - **Rule 13 watch list:** the 跨越盃 (closes 11 Feb) and the NYBC window (opens 19 Dec) must be re-checked on every turn they appear.
+
+---
+
+## 17 December 2026 — findings (day 102, odd, index 2 → Le Monde)
+
+**Issue sent 08:10 Taipei, `1a2815ea88b924e3`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+**The scholar digest issue 6 also went out this morning at 07:46 (`1a28147faea58a32`); both triggers fire on a Thursday and neither was skipped.**
+
+### CORRECTION 1 — "I CANNOT DO IT FOR YOU" WAS OVERSTATED
+
+16 Dec's section 5 said the 跨越盃's 簡章 was unreadable from here and that reading it had become a
+five-minute family errand. **Today its contents arrived through the SEARCH INDEX from a Taipei
+school's hosted copy.** The *page* still does not resolve; the *document* was reachable by a route
+I had not tried before announcing that I had run out of routes.
+
+**Same shape as the 8 Dec GLOBE withdrawal: a failed attempt is evidence about the attempt.**
+I converted "I could not open this page" into "this cannot be read from here".
+
+> **NEW STANDING SEARCH HABIT, and it is the usable part:** when a Taiwanese institution's own page
+> will not load, **search for the DOCUMENT it published rather than the page**. Schools and city
+> education bureaux republish 簡章, 實施要點 and 轉知 as PDFs on their own servers, **and those
+> copies are indexed even when the originals are unreachable.** Both of today's load-bearing finds
+> came this way — the 簡章 from a school server, the MOE eligibility clause from a municipal PDF.
+
+### CORRECTION 2 — THE ENROLMENT CLAIM OF 15 DECEMBER WAS WRONG
+
+**跨越盃 參賽資格, from the 簡章: 全國公私立國小至高中在學學生，以及高中畢業之學測重考生皆可報名.**
+
+15 Dec said the enrolment question "is answered" because 三項競賽均採學生個別報名方式，學校不需統一辦理報名.
+**Two different sentences in two different parts of the document:**
+
+| Sentence | What it governs | Status |
+|---|---|---|
+| 學校不需統一辦理報名 | **who files the paperwork** | true, and still true |
+| 參賽資格…在學學生 | **who may enter** | **an enrolment condition, declared absent** |
+
+**A competition can excuse the school from the process and still require the student to be enrolled
+in one.** Conflating the two is exactly what gate type 7 exists to prevent.
+
+**THE AGGRAVATING FACT, PRINTED RATHER THAN SOFTENED:** the governing refinement was **already in
+this file, dated 9 December, about the AMC 8** — *selling seats to parents does not mean the
+eligibility clause has dropped the school; 九九文教 takes a parent's money and still words 報考資格
+as 在學學生.* **The rule existed, in writing, about a neighbouring competition, six days before
+I broke it.**
+
+> **META-RULE ADDED: A RULE YOU CAN QUOTE AND STILL NOT APPLY IS NOT YET A RULE; IT IS A NOTE.**
+> The remedy cannot be resolve. **It is a question that must be asked of every section-5 item as a
+> separate step: "what does the 報考資格 / eligibility clause say, in its own words?" — asked of the
+> clause itself, never inferred from any procedural statement elsewhere in the document.**
+
+**Cost if unchecked:** a child prepared through January for a February competition they may not be
+eligible to enter, and the broader relaxation about the enrolment problem on a false "solved".
+
+**AND THE WITHHOLDING RULE'S GOOD CASE, FOR ONCE.** 15 Dec declined to state 報名費 580元 and the
+線上監考 at-home format as single-source. **Both are now confirmed from the 簡章, and both were
+true.** 一律採網路報名，並採線上監考機制進行，考生應試設備須具備攝影機及穩定網路功能，並須配合全程監考規範
+— **the first item in this entire file the child would sit without going anywhere.**
+組別: 國小組(低/中/高年級) + 國中組; the 11-year-old is **高年級**.
+
+### THE FIND THAT MATTERS MORE — AND IT INVERTS A GENERALISATION MADE TWICE
+
+**教育部 全國語文競賽, 國小學生組 eligibility:**
+> 就讀公私立國小且未滿十五歲之學生，**或相當於國小階段之高級中等以下教育階段非學校型態實驗教育學生**
+
+**非學校型態實驗教育學生 NAMED IN THE ELIGIBILITY CLAUSE ITSELF.** Not a workaround, not an
+inference, not a procedural concession — **the category this household occupies, written into the
+definition of who competes.** First time in nine months.
+
+**And a published individual route, 高雄市 112年 市賽實施計畫:**
+> 相當國小、國中或高中教育階段之非學校型態實驗教育學生（學籍設於本市學校或本局），**得以國小、國中或高中組身分報名市賽（採個別報名，不列入團體成績計算）**
+
+**LIMITS, STATED IN THE EMAIL BECAUSE THIS IS TOO GOOD TO OVERSELL:** one city, **112年 = 2023,
+four years old**; **no 116年 實施要點 found at all today**; 新竹市 115年 says **初賽時間由各校自行訂定**,
+leaving open who runs a 初賽 for a child with no school; the **學籍設於本市學校或本局** condition must
+be read against how this family's 自學 status is registered; and it is a **three-stage** competition
+(初賽/複賽/決賽) so Rule 9 applies per stage.
+
+> **THE INVERSION, AND IT OVERTURNS 15 AND 16 DEC:** both issues stated that the institutional
+> barrier is **"a property of state-mediated selection specifically"**. Today: a **private**
+> competition excuses the school procedurally and **requires 在學學生**; a **state** competition
+> demands the state pipeline and **names 非學校型態實驗教育學生**. **THE PRIVATE ROUTE HAS THE
+> EASIER PROCESS AND THE HARDER GATE; THE STATE ROUTE HAS THE HARDER PROCESS AND THE SOFTER GATE.**
+> **The barrier does not sit reliably on either side — it must be read off each competition's own
+> eligibility clause, every time.** Which is what gate type 7 always said.
+
+### SECTION 2 — TWO MOE COMPETITIONS, OPPOSITE RULES ON INDIVIDUAL ENTRY
+
+- **MOE olympiad pipeline: 不接受學生個人報名** — individual registration refused outright.
+- **MOE 全國語文競賽: 採個別報名** permitted for experimental-education students (one city's plan).
+
+**So "the state requires an institution" is not a fact about the state; it is a fact about
+particular programmes.** Practical consequence given: this makes the 縣市主管機關 call **more**
+worth making, because the family can now **cite a precedent inside the same ministry**. *Asking an
+office whether they will register a 自學 student is a different conversation when you can name a
+programme where the answer is already yes.*
+
+### SECTION 4 — THE STRONGEST CORROBORATION SHAPE THIS SLOT HAS SEEN
+
+A **peer-reviewed article of this year** (*"In the Beginning Was Laughter…"*, journal **Religions**)
+independently centres the laughter thread that the entry's own reading centres. **Recorded as a
+distinct and superior form of corroboration: not a source agreeing with a fact, but an independent,
+reviewed reading arriving at the same emphasis.** Rank above a listing, above a blurb, beside a
+judges' citation.
+
+**Also:** NYRB "Murder in the Monastery?" (July 1983) praised **Weaver's** translation. **Early
+reviews warmer than the later consensus — the reverse of this slot's usual drift.** **Rule 15
+withholding applied** to the unverifiable "first hundred pages as a deliberate barrier" claim, with
+the near-miss named ("laughed aloud at least once every 100 pages") because **that is how a
+near-match becomes a false memory.** **Fourth translation note in four weeks.**
+
+**Le Monde queue after today: TWO remain** — #16 *Paroles* (Prévert), #17 *Alcools* (Apollinaire).
+
+### SECTION 7(C) — THE AUDIT GAINS ITS FIRST SHARED ITEM
+
+**跨越盃 簡章 leaves the list — answered, and the answer closed the door.** Noted in the email that
+**an item leaving the audit is not automatically good news.**
+
+New #1: **the 116年 全國語文競賽 實施要點 and how a 自學 student enters it**, split explicitly —
+*my half* (find the 116年 要點 and current municipal plans; **failed today**) and *her half* (how the
+學籍 is registered; who would run a 初賽). **First item in three months that neither party can
+finish alone**, and that was said out loud. Items 2–8 unchanged; #2 (AMC 8's 在學學生) is **sharper**
+because the identical words now appear in a second competition — **it is the standard phrasing, and
+the standard phrasing is the obstacle.**
+
+### PROCESS — THIRD CONSECUTIVE CLEAN RUN, SAME MECHANICS
+
+Section 5 to its own file first; both bodies to disk **with section 5 deliberately absent** (markers
+`7 — CHALLENGES` / `<!--SECTION5-->`); script splice under assertions; `grep` on each file →
+**1,2,3,4,5,7,8 in both**; then the send; archive generated from the same text file.
+**Three clean runs. Not fixed — six for eight.**
+
+### Next issues
+
+- **18 Dec (even → 1,2,3,4,5,6,8; index 3 → Princeton/Harvard):** named unused title **Fei-Fei Li,
+  _The Worlds I See_ (2024)**; gaps at 2020 and 2023; Lepore's *This America* a confirmed Pre-read of
+  unknown year. **Rule 16 by dated line, and the 18 Nov table's labels are NOT to be trusted.**
+- **Section 6's next step stands:** a correspondence/online collaboration with no age floor at 13.
+  **The NYBC window opens 19 Dec** — carry it, and Rule 13 it every turn.
+- **Keep hunting the 116年 全國語文競賽 要點.** It is now the file's top research item.
