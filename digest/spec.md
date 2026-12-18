@@ -7029,3 +7029,131 @@ Section 5 to its own file first; both bodies to disk **with section 5 deliberate
 - **Section 6's next step stands:** a correspondence/online collaboration with no age floor at 13.
   **The NYBC window opens 19 Dec** — carry it, and Rule 13 it every turn.
 - **Keep hunting the 116年 全國語文競賽 要點.** It is now the file's top research item.
+
+---
+
+## 18 December 2026 — findings (day 103, even, index 3 → Princeton Pre-read)
+
+**Issue sent 08:10 Taipei, `1a28686052b43264`. Seven sections — 1,2,3,4,5,6,8. No follow-up needed.**
+
+### THE INDEX-3 CORRECTION — TWO OPPOSITE DEFECTS, ONE CAUSE
+
+| What this file said | What Princeton's own pages say |
+|---|---|
+| **Fei-Fei Li, _The Worlds I See_** = "the named unused title" for index 3 | **NOT on the Pre-read list at all.** Only Princeton link found: a CS lecture giving copies to the first 300 attendees |
+| **Lepore, _This America_** = "a confirmed Pre-read of **unknown year**" | **Class of 2024**, stated plainly on president.princeton.edu |
+
+> **ROOT CAUSE: PRINCETON LABELS THESE BOOKS TWO WAYS ON TWO OF ITS OWN PAGES** —
+> **president.princeton.edu by CLASS year, princeton.edu/news by SELECTION year, offset by four.**
+> A title is "2019" on one page and "Class of 2023" on the other. **Notes built across both without
+> noticing produced a phantom title and a shelved real one at the same time.**
+
+**SECOND DEFECT TRACED TO THE 18 NOVEMBER DERIVED TABLE** (the first produced the Morton duplicate).
+**The append-only ledger has produced none.** *A derived table drifts the moment it is written.*
+
+**AND RULE 16 NEEDS ONE MORE TURN OF THE SCREW, from today's own near-miss:** a first grep of
+`^2026-.*Lepore` **returned a hit and looked like a dated entry**, because ledger entries are **one
+line each**, so any mention anywhere in a line matches a date-anchored pattern. Extracting the
+**title field** (`^date — Title —`) returned zero and was correct.
+> **RULE 16, SHARPENED: count the TITLE FIELDS, not the dated lines, and not the hits.**
+
+### INDEX 3 CLOSED, WITH THE RULE 14 ENUMERATION WRITTEN OUT
+
+Every title on president.princeton.edu's Pre-read list, checked against ledger **title fields**:
+
+Appiah *The Honor Code* (6 Nov) · Susan Wolf *Meaning in Life* (19 Oct) · Steele *Whistling Vivaldi*
+(25 Oct) · Allen *Our Declaration* (31 Oct) · Müller *What Is Populism?* (12 Nov) · Whittington
+*Speak Freely* (6 Dec) · Maryanne Wolf *Reader, Come Home* (18 Nov) · Gordin *On the Fringe* (7 Oct) ·
+Williams *Stand Out of Our Light* (12 Dec) · Morton *Moving Up* (13 Oct, and in error 24 Nov) ·
+Salama *Every Day the River Changes* (30 Nov) · **Lepore *This America* (18 Dec)**.
+
+**INDEX 3 IS GENUINELY EXHAUSTED.** The recorded **"gaps at 2020 and 2023" were never gaps** — they
+were the labelling offset. **2023 = Williams, used 12 Dec.**
+
+**CONSEQUENCE FOR THE ROTATION:** index 0 exhausted (15 Dec), **index 3 exhausted today**. Live veins:
+**1 (NYT, four ranks left — #5 Franzen, #12 Didion, #14 Cusk, #17 Beatty), 2 (Le Monde, two left —
+#16 Prévert, #17 Apollinaire), 5 (Booker, three left), 4 (Nature/Science + the queue holding Zuk and
+Véliz).** **On an index-0 or index-3 day, substitute from the index-4 queue and say so.**
+
+### SECTION 5 — YESTERDAY'S TOP ITEM, SUBSTANTIALLY ANSWERED
+
+**NEW CONFIRMED ADDRESS, and the file had none for this competition until today:**
+`https://nlc.moe.edu.tw` — 教育部's standing home for 全國語文競賽; **舉辦原則** at
+`https://nlc.moe.edu.tw/module/Pages/Index.php?ID=10`; past 要點 hosted as PDFs on the same server.
+
+**WHY NO 116年 要點 EXISTS — a date, not a dead end.** Each year's 實施要點 is 核定 by a ministerial
+函: **109年 by 教育部109年5月19日臺教社(四)字第1090070548號函**; **111年 by 教育部111年4月26日臺教社(四)
+字第1110039332號函**. **Both April–May of their own year → the 116年 要點 should appear about April
+or May 2027.** Rule 2's corollary applies: that is when to start checking.
+
+**STRUCTURE, from the ministry's own 舉辦原則: 初賽、複賽、決賽, with 複賽：以直轄市、縣（市）為競賽單位.**
+**So the city/county round IS the 複賽 — the SECOND stage.** If 高雄市's individual-entry wording for
+非學校型態實驗教育學生 refers to the 市賽 and the 市賽 is the 複賽, **such a student may enter at stage
+two directly, needing no school-level 初賽.** **PRINTED AS AN INFERENCE FROM TWO DOCUMENTS, NOT A
+RULE READ** — and flagged in the email as *exactly the kind of convenient conclusion this file got
+wrong three days ago*. It converts yesterday's vague worry into a precise question for the 縣市 bureau.
+
+**RULE 8 EXERCISED AND SAID OUT LOUD:** per-year sites exist (language111.eduweb.tw,
+language113.eduweb.tw) and **the obvious 116年 guess was NOT printed**, because *a pattern is not an
+address*. The 116年 site will be linked from nlc.moe.edu.tw.
+
+### SECTION 2 — ONE CALL, TWO PROGRAMMES
+
+The olympiad pipeline routes a 自學 student through the **直轄市、縣(市)主管機關**; the 語文競賽's
+**複賽 uses 直轄市、縣(市) as its competition unit** and one municipal plan permits individual entry.
+**The same office sits at the centre of both.** Recommendation upgraded accordingly: **one
+conversation, opened with the question that already has a published answer somewhere** (how a
+非學校型態實驗教育 student is registered for the 語文競賽 複賽), **then the olympiad pipeline, which
+has none.** Asking about a documented practice beats asking for an exception.
+
+### SECTION 6 — THE STANDING TASK IS DONE, AND THE 8 DEC LIMIT CASE HAS A SECOND INSTANCE
+
+**GLOBE AT NIGHT (NSF NOIRLab) — a real collaboration with NO age floor at 13.** Method: >1 hour
+after sunset on a moonless night, ~10 minutes of dark adaptation, match the **faintest visible star**
+to a chart, add cloud cover, submit; a phone fills date/time/location. Measures **light pollution**;
+~20 years of readings form a public record. **Named accountable operator** (the opposite of Physoly),
+**no school, no teacher statement, no enrolment clause, no fee, and NO ACCOUNT REQUIRED.**
+URLs: `https://noirlab.edu/public/announcements/ann26002/`, `https://robotics.nasa.gov/globe-at-night/`,
+`https://scistarter.org/globe-at-night`. **No 2027 campaign calendar found**; monthly ten-day windows
+while the Moon is down in the first half of the night (2026: 9–18 Apr, 4–13 Aug); globeatnight.org
+will carry the 2027 dates.
+
+> **THE 8 DECEMBER LIMIT CASE IS NOW A REGULARITY, NOT AN OBSERVATION.** Anonymous 中文維基百科
+> editing has no gate, and *therefore* attributes to an IP address. Globe at Night has no gate, and
+> *therefore* an observation without an account **carries nobody's name** (SciStarter: a free account
+> "is not required" but is what lets participation **be credited**). **AT THE OPEN END OF THE SCALE
+> THE GATE DOES NOT DISAPPEAR — IT BECOMES AN ATTRIBUTION DECISION THE FAMILY MAKES ITSELF.**
+> Two independent instances. **Treat it as a property of open projects and check it on every one.**
+
+**Pairing printed:** tomorrow's bird count and Globe at Night are the same shape — fixed window,
+ordinary observation, public dataset — **differing in exactly one respect: whose name is on the
+record.** The count has a registration route and therefore a participant; Globe at Night does not.
+**The account is the whole of the difference and costs nothing.**
+
+**NYBC: the survey window OPENS 19 DECEMBER** (tomorrow) and runs to 10 January. Carried in the
+deadline board under Rule 3.
+
+### SECTION 1 — THE TIE THAT IS NOT FILLER
+
+Today's two real finds were **permanent addresses** (nlc.moe.edu.tw, NOIRLab) while everything else
+in the issue is **a window**. Framed as the division of labour rather than an apology:
+**section 1 is the part that does not expire**, and the repetitiveness is the same property as the
+usefulness — *a child can start Exercism on any day of any year, which is true of nothing else in
+this email.*
+
+### PROCESS — FOURTH CONSECUTIVE CLEAN RUN
+
+Section 5 to its own file first; both bodies to disk with section 5 **deliberately absent** (markers
+`6 — INTERNATIONAL COLLABORATION` / `<!--SECTION5-->`); script splice under assertions; `grep` on each
+file → **1,2,3,4,5,6,8 in both**; then the send; archive generated from the same text file.
+**Four clean runs. Not fixed — seven for nine.**
+
+### Next issues
+
+- **19 Dec (odd → 1,2,3,4,5,7,8; index 4 → Nature/Science):** the queue holds **Zuk's _Outsider
+  Animals_** and **Véliz's _Prophecy_** — **draw in order AND extract one new installment on the turn
+  you draw.** Unmined Nature "Books in brief" DOIs: `d41586-026-02264-3`, `d41586-026-02371-1`,
+  `d41586-026-02725-9`, the 6 Nov column, and three unsurfaced 14 Aug titles.
+- **NYBC opens tomorrow** — the board must say so on the day, and Rule 13 governs it until 10 Jan.
+- **Section 7(C)'s audit:** the 語文競賽 item stays at #1 but its two halves have moved — my half is now
+  *watch for the 116年 要點 from April*, hers is *the 學籍 question and the 複賽 entry route*.
