@@ -7157,3 +7157,121 @@ file → **1,2,3,4,5,6,8 in both**; then the send; archive generated from the sa
 - **NYBC opens tomorrow** — the board must say so on the day, and Rule 13 governs it until 10 Jan.
 - **Section 7(C)'s audit:** the 語文競賽 item stays at #1 but its two halves have moved — my half is now
   *watch for the 116年 要點 from April*, hers is *the 學籍 question and the 複賽 entry route*.
+
+---
+
+## 19 December 2026 — findings (day 104, odd, index 4 → Nature/Science)
+
+**Issue sent 08:10 Taipei, `1a28babec11c3fa8`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+
+### THE DAY'S FAILURE — AN UN-FOLLOWED PORTFOLIO, AND IT COST ELEVEN OF TWELVE DAYS
+
+**2027 第3屆跨越盃全國數學能力競賽 — 臺灣探究與實作教育學會. OPEN, CLOSES 115年12月31日(星期四).**
+
+| Field | Value |
+|---|---|
+| 報名 | 即日起至 **115年12月31日(星期四)** |
+| 競賽 | **116年1月10日(星期日) 09:00–11:00**, 國小組 to 10:30 |
+| 報名費 | **NT$380** |
+| 組別 | includes **國小高年級** — this child's band |
+| 報名方式 | **線上方式，學生個人上網報名，不需學校統一辦理** |
+| 獎項 | 金牌獎 top 5%, top ten published 116年1月22日; 銀牌/銅牌/優選/熱愛數學獎/參賽證書 |
+| 報名頁 | `https://trpec.com.tw/view-reg.php?id=37` (search-index address; domain unreachable here) |
+| **參賽資格** | **NOT READ. The sibling 國文跨越盃 reads 全國公私立國小至高中在學學生.** |
+
+**Rule 2 weekday test PASSES on all three labels:** 31 Dec 2026 Thursday, 10 Jan 2027 Sunday,
+22 Jan 2027 Friday.
+
+> **WHY IT WAS MISSED, AND IT IS SELF-INFLICTED.** The **15 December** entry stated that TRPEC runs
+> a **portfolio** of competitions, called the failure *"not a missing source but an un-followed
+> one"* — **and then listed the three competitions in the announcement at hand and never searched
+> for a fourth.**
+>
+> **RULE 14 EXTENDED TO OPERATORS: WHEN YOU DISCOVER THAT AN ORGANISATION RUNS MORE THAN ONE
+> COMPETITION, ENUMERATE THE WHOLE SET THAT DAY AND WRITE THE LIST DOWN.** Marginal cost: one
+> search. Cost of omission: **eleven days of a twelve-day window.**
+
+**TRPEC's known portfolio, written down now:** 國文跨越盃 (國語文), 英文跨越盃 (英文單字),
+生物達爾文盃 (生物), **數學跨越盃 (數學)**, plus 全國國小學術能力檢定賽 (the 880元 benchmark test).
+**Assume more until enumerated; this list is not asserted complete.**
+
+**ELIGIBILITY DISCIPLINE APPLIED, per the 17 Dec correction:** the email stated plainly that the
+registration sentence governs **who files** and 參賽資格 governs **who may enter**, that they are
+different sentences in different parts of the document, and that **nobody should pay the 380元
+before the clause is read.**
+
+**AND A JUDGEMENT WITHHELD RATHER THAN SOLD:** 10 Jan is twelve days before the AMC 8 on 22 Jan,
+same subject, both timed and externally marked. Presented as **either ideal rehearsal or one exam
+too many**, with the email saying explicitly that it would not pretend the exciting reading is the
+right one.
+
+### SELF-AUDIT 2 — SECTION 1'S "POOL IS EXHAUSTED" LABEL
+
+Today's defect prompted an audit of a label of the same kind. **The 24 Oct entry says every
+substantial platform on the pool list has had an entry — and then lists what to RECOMMEND. It does
+not list the pool.** The thing checked is not written down.
+
+**NOT WITHDRAWN** (nothing suggests it is wrong, and a weak audit is evidence about the audit) but
+**recorded as "probably true, not demonstrated"**, disclosed in the email, and **added to the
+obstacles audit as item 9: reconstruct the pool list and record the enumeration.** Note also that
+the same 24 Oct entry still says **"the NT$700 AMC 8 entry"**, a figure corrected to **750元** on
+9 Dec — a stale number inside an old entry, now flagged.
+
+### SELF-AUDIT 3 — YESTERDAY'S PATTERN CLAIM WITHDRAWN
+
+18 Dec called Eco and Lepore a **second instance** of dissent aimed at the central claim.
+**Re-reading the Eco entry: the dissent actually printed there was that the digressions overwhelm
+the mystery — which is EXECUTION.** So the claim rested on a misdescription of the previous day's
+own reporting. **Simard today is a genuine and strong instance. Honest count: one clean, one
+arguable.**
+
+> **A PATTERN ASSEMBLED FROM MEMORY OF YOUR OWN RECENT WORK IS A DERIVED SUMMARY LIKE ANY OTHER.**
+> Third costume this week for the same defect (the Princeton table, the queue abbreviation, this).
+
+### SECTION 4 — SIMARD, AND THE LIMIT THAT MATTERS MOST
+
+**_When the Forest Breathes_, Knopf 2026, 336pp.** Provenance **read before writing** (banked
+25 Nov from a Nature "Books in brief" installment) — the check yesterday's failure made mandatory.
+**Queue is FIVE deep, not two:** Simard, Melechi, Marlow, Zuk, Véliz, **all five title-field-verified
+unused today.** **Used today: Simard. FOUR REMAIN.**
+
+**The dissent is empirical, not stylistic:** a citation review co-authored by **Justine Karst**
+questions whether mycorrhizal networks are widespread, whether fungal connections benefit seedlings,
+and whether trees recognise kin through them. **Simard's reply, quoted:** *"I think what [the
+reviewers] are critiquing is that we've claimed that this mycorrhizal network is the only one in
+operation, and that's not true."* Plus: critics excluded papers; critics offer no original experiment.
+
+> **THE LIMIT, PRINTED AS THE SECTION'S CENTRE RATHER THAN A FOOTNOTE: the Karst review PREDATES
+> the book and no 2026 review found engages whether the book answers it. So the most interesting
+> question — does it meet its strongest critics or go round them — is exactly the one I cannot
+> answer.** This is a new and useful shape: *a reception gap that is itself the finding.*
+
+**Reception:** Library Journal positive; **Undark** 17 Apr 2026 most critical but about logging and
+grief, not the science; readers on "desperation… verging on dread" and on anthropomorphism.
+**All via excerpts; nothing opened in full; nature.com blocked.**
+
+### SECTION 7(C) — THE AUDIT'S TOP ITEM HAS A DEADLINE AGAIN
+
+New #1: **read the 跨越盃數學 簡章's 參賽資格 before 31 December** — *the only item on the list that
+expires*, and neither a message nor a research task but **a document one person can open in a
+minute.** New #9: reconstruct section 1's pool. Items 2–8 carried.
+
+**Framing noted:** for three weeks the audit closed on "almost everything here is a message only
+this family can send". **Today item 1 breaks that for the first time.**
+
+### PROCESS — FIFTH CONSECUTIVE CLEAN RUN
+
+Section 5 to its own file first; both bodies to disk with section 5 **deliberately absent**;
+script splice under assertions; `grep` on each file → **1,2,3,4,5,7,8 in both**; then the send;
+archive generated from the same text file. **Five clean runs. Not fixed — eight for ten.**
+
+### Next issues
+
+- **20 Dec (even → 1,2,3,4,5,6,8; index 5 → Booker):** three longlist-only titles remain, all
+  grep-verified unused on 14 Dec — *Helen of Nowhere*, *The Renovation*, *All Them Dogs*.
+  **Re-verify by TITLE FIELD before choosing.**
+- **Section 6:** NYBC window is open (to 10 Jan) and Globe at Night is in the pool with its
+  attribution finding. **Next step: a correspondence/online collaboration that is not observation-
+  based**, since both current finds are the same shape.
+- **Rule 13 watch:** 跨越盃數學 (closes 31 Dec) and the NYBC window — re-check every turn.
+- **Owed:** enumerate TRPEC's full competition set; reconstruct section 1's platform pool.
