@@ -7275,3 +7275,246 @@ archive generated from the same text file. **Five clean runs. Not fixed — eigh
   based**, since both current finds are the same shape.
 - **Rule 13 watch:** 跨越盃數學 (closes 31 Dec) and the NYBC window — re-check every turn.
 - **Owed:** enumerate TRPEC's full competition set; reconstruct section 1's platform pool.
+
+---
+
+## 20 December 2026 — findings (day 105, even, index 5 → Booker)
+
+**Issue sent, `1a290d74c0b496fe`. Seven sections — 1,2,3,4,5,6,8. No follow-up needed.**
+
+### RULE 11 — SIXTH CONSECUTIVE CLEAN RUN. NINE FOR ELEVEN. NOT FIXED.
+
+Same mechanism as 15-19 Dec, unchanged and still mechanical: section 5 written as prose to
+`section5-2026-12-20.md` **before the lead and before the deadline board**; both bodies written to
+disk with section 5 **deliberately absent** (markers `BOOKMARKER: 6 — INTERNATIONAL COLLABORATION`
+in text, `<!--SECTION5-->` in HTML); a Python splice under four assertions per body (marker unique,
+section 5 absent beforehand, s5 header correct, exactly one occurrence afterwards); `grep` on each
+file; the three-step comparison written out as literal text; then the send. The archive was
+generated from the same text file and verified by `grep "^## "`.
+
+**Six clean runs do not make it fixed.** Meta-rule (a) still governs: do not report a process fix as
+working after one success — and six is not many against five failures.
+
+### TWO CORRECTIONS LED WITH, AND THEY ARE ONE DEFECT
+
+**1. YESTERDAY'S 組別 ROW CAME FROM A SIBLING COMPETITION.** The 19 Dec table for 2027 第3屆跨越盃全國
+數學能力競賽 carried `| 組別 | includes 國小高年級 — this child's band |` and the email said 國小高年級
+**five times**. Provenance traced today: that row is **line 6950 of this file, inside the 17 December
+entry, describing the 國文跨越盃** — 580元, exam 116年2月21日, a different competition by the same
+operator. Its own words there: `組別: 國小組(低/中/高年級) + 國中組`.
+
+Today's reading of the **maths** competition's own registration page: **參賽對象 1. 國小組（全年級）
+2. 國中組（全年級） 3. 高中組.** And the search explicitly warned that the 2025 第2屆 was 國小-only with
+低/中/高年級 banding and should not be carried over.
+
+> **THIS IS A PROVENANCE CORRECTION, NOT A FACTUAL REVERSAL, AND IT WAS PRINTED AS ONE.** The 簡章
+> may still band 國小組 internally; that is unread. What is established is that the claim was
+> **presented as read from a document it was not read from.** Rule 6's clause — *never let one
+> clause describe two items, it will describe the worse one* — applied here to a 組別 rather than an
+> accountability statement. **EXTEND RULE 6: the sibling-contamination hazard is not limited to
+> accountability clauses. Any field copied across two products of one operator inherits the wrong
+> document.** The practical cost: if 國小組 is 全年級 with no internal band, an 11-year-old sits the
+> same paper as a six-year-old, which makes a medal easier and the signal weaker — **the opposite of
+> what yesterday implied.**
+
+**2. SECTION 1'S "POOL IS EXHAUSTED" LABEL — THE ENUMERATION WAS ACTUALLY RUN.** Yesterday it was
+audited and recorded as *probably true, not demonstrated* (obstacles-audit item 9). Today the
+enumeration was run against this file by grep, not from memory.
+
+**THE POOL, WRITTEN DOWN FOR THE FIRST TIME — 19 named platforms, by occurrence count in spec.md:**
+CS50x (32), Exercism (23), Project Euler (17), Khanmigo (14), freeCodeCamp (13), Calling Bullshit
+(13), Wolfram (12), Physoly (12), Omega Learn (12), Brilliant (12), AoPS (12), Prindle (9),
+Duolingo (9), Khan Academy (5), 毛毛蟲兒童哲學基金會 (3), Labster (3), Desmos (2), Codecademy (2),
+Art of Problem Solving (2, same item as AoPS).
+
+**AND IT IMMEDIATELY PAID OFF, EXACTLY AS RULE 14 PROMISES. `Scratch` → ZERO occurrences in 485,000
+characters. `GeoGebra` → ZERO.** Neither is obscure; both are squarely aimed at an 11-year-old.
+
+> **THE LABEL WAS NOT FALSE AND WAS NOT WITHDRAWN. THE WORD WAS RETIRED.** "Exhausted" was true of
+> the list as it stood; its **scope** was never written down, and the scope excluded at least two
+> obvious candidates. **From today section 1 says "re-verifying the nineteen platforms on file" and
+> names the number, because a number can be wrong in a way that "exhausted" cannot.**
+
+**THE SYNTHESIS PRINTED, AND IT IS THE WEEK'S LESSON FROM TWO DIRECTIONS:** both corrections are
+**labels that were accurate about a smaller thing than they appeared to describe.** "This child's
+band" was accurate about a sibling competition; "exhausted" was accurate about a list nobody had
+written out. **A LABEL IS A CLAIM ABOUT ITS OWN SCOPE, AND AN UNSTATED SCOPE IS WHERE THE ERROR
+HIDES.** This was asserted from greps run today, not from memory of recent work — the 19 Dec caution
+about derived summaries was respected deliberately.
+
+**ACTION FOR SECTION 1: Scratch and GeoGebra are now in the pool as UNEXAMINED.** Neither has ever
+had an entry. Both need the Rule 1 citizenship/residence check and the Rule 9 price-every-stage
+check before being recommended.
+
+### TRPEC'S FULL PORTFOLIO — THE 19 DEC DEBT, PAID
+
+Operator: **臺灣探究與實作教育學會 (TRPEC)**, trpec.com.tw **BLOCKED from this container** — every
+figure below came from school 轉知 announcements and indexed registration pages, and the email said so.
+
+| Competition | 報名截止 | 競賽日 | 費用 | 對象 |
+|---|---|---|---|---|
+| **數學跨越盃** 全國數學能力競賽 (2027 第3屆) | **115年12月31日(四)** | 116年1月10日(日) 09:00–11:00, 國小組 to 10:30 | **380元** | 國小(全年級)/國中(全年級)/高中 |
+| **國文跨越盃** 全國國語文競賽 | 116年2月11日(四) | 116年2月21日(日) | **580元** | 國小、國中、高中職 |
+| **英文跨越盃** 全國英文單字競賽 | 116年2月18日(四) | 116年2月28日(日) | **not stated — not printed** | 國小、國中、高中職 |
+| **生物達爾文盃** 全國生物能力競賽 | 116年2月25日(四) | 116年3月7日(日) | **not stated — not printed** | 國小、國中、高中職 |
+| 全國國小學術能力檢定賽 | — | — | 880元 | benchmark test sold as a competition |
+| 全國高中學術能力檢定賽 | 115年11月15日 (PAST) | 115年11月22日 (PAST) | — | **高中 only — not this child's**; no 2027 window published |
+
+All four take individual registration: **學校無須統一辦理報名，請有興趣之學生及家長依個人學習興趣自行報名參加.**
+
+> **THE RULE 2 RESULT IS THE STRONGEST THIS FILE HAS HAD, AND IT IS A NEW KIND OF RESULT.** Every
+> 報名截止 is a **Thursday**; every 競賽日 is the **Sunday ten days later**; each competition runs
+> **one week after the last**. Verified by `date -u -d`. **FOUR INDEPENDENT DATE PAIRS FALLING INTO
+> ONE REGULAR PATTERN IS MUTUAL CORROBORATION, NOT FOUR SINGLE SOURCES.** Rule 2's weekday test was
+> designed to separate this year's 簡章 from last year's; **an operator-wide calendar regularity does
+> more — it lets several items vouch for each other.** Look for the operator's rhythm, not only the
+> single label.
+
+**NEW CONFIRMED ADDRESSES (Rule 8):**
+- `https://www.tljh.cyc.edu.tw/modules/tadnews/index.php?nsn=5216` — 數學跨越盃 轉知
+- `https://phes.chc.edu.tw/posts/2162` — 國文/英文/生物 轉知
+- `https://www.jsjh.cyc.edu.tw/modules/tadnews/index.php?nsn=19623` — same three
+- `https://www.ssjh.cyc.edu.tw/modules/tadnews/index.php?nsn=7133`, `https://www.icjh.cyc.edu.tw/modules/tadnews/index.php?nsn=7863`, `https://lsps.chc.edu.tw/posts/3356` (第2屆 國小), `https://www.ymsh.tp.edu.tw/wp-content/uploads/doc/ym111/29229781_1150810001_ATTCH1.pdf` (高中檢定賽 PDF)
+- `https://mses.chc.edu.tw/storage/074602/posts/950/files/文稿1_0000523A00_ATTCH2.pdf` — **2025 第2屆 簡章 PDF on a school server.** Not this year's; recorded as the wrong-edition document so it is never read as current.
+
+**THE 簡章 STILL NOT OPENED:** `2027第3屆跨越盃全國數學能力競賽簡章.pdf`, ~1.5 MB. Filename recorded so a
+future search can target the document rather than the site (the 16 Dec habit).
+
+### 參賽資格 — THE ARGUMENT THIS FILE HAD THE MATERIALS FOR SINCE 17 DECEMBER
+
+Clause as available through announcements: **在學學生，以及高中畢業之學測重考生，均可依規定報名.** Same
+shape as the 國文跨越盃's **全國公私立國小至高中在學學生，以及高中畢業之學測重考生皆可報名** (recorded 17 Dec).
+
+> **THE NEW READING, AND IT POINTS THE WRONG WAY.** The clause does not simply say 在學學生. It says
+> 在學學生 **AND** 高中畢業之學測重考生 — **a category of person enrolled at no school at all.** The
+> organiser has already thought about entrants outside enrolment and **written an exception for one
+> of them. They did not write one for 非學校型態實驗教育.**
+>
+> **AN EXCEPTION THAT EXISTS IN THE SAME SENTENCE MAKES THE OMISSION OF A SECOND EXCEPTION EVIDENCE
+> RATHER THAN OVERSIGHT.** Weak evidence, printed as weak. But it is the first time this file has
+> been able to say anything at all about an enrolment silence other than "unread".
+>
+> **GENERALISATION FOR GATE TYPE 7: when an eligibility clause carves out one non-enrolled category
+> by name, the clause is not silent about non-enrolment — it is selective about it, and the
+> household's absence from the carve-out is informative.** Contrast 全國語文競賽, which names
+> 非學校型態實驗教育學生 **inside** the clause (17 Dec). Same ministry-vs-private split, opposite outcome.
+
+**STANDING INSTRUCTION UNCHANGED: do not pay the 380元 before someone reads that clause.**
+
+### SECTION 6 — THE NON-OBSERVATION COLLABORATION, FOUND
+
+**Distributed Proofreaders — `https://www.pgdp.net/c/`.** Volunteers worldwide proofread scanned
+public-domain books in rounds until publishable as a Project Gutenberg e-book. **The shared artefact
+is a published book with a permanent identifier.** No observation, no fieldwork, no equipment, no weather —
+which is exactly the recorded next step ("a correspondence/online collaboration that is **not**
+observation-based, since both current finds are the same shape").
+
+**VERIFIED:** registration by email confirmation, then an introductory email with login instructions
+(`https://www.pgdp.net/wiki/DP_Official_Documentation:Proofreading/Beginning_Proofreaders'_FAQs`);
+all new proofreaders start in **Proofreading Round 1 (P1)**; English-language P1 projects carry a
+**14-day reserve restricted to proofreaders with fewer than 22 days on site or fewer than 501 pages**
+— a deliberate beginners' lane; **US public domain only.**
+
+**THE ATTRIBUTION FIND, AND IT IS THE MOST PRECISE IN THE FILE.** Project Gutenberg e-books carry a
+Credits line in the file itself: *"Produced by David Edwards and the Online Distributed Proofreading
+Team at http://www.pgdp.net"*; on another title *"Produced by The Bookworm, Asad Razzaki and the
+Online Distributed Proofreading Team"* (`https://www.gutenberg.org/files/33712/33712-h/33712-h.htm`,
+`https://www.gutenberg.org/ebooks/50366.html.images`).
+
+> **INDIVIDUALS ARE NAMED — BUT THE NAMED INDIVIDUALS ARE THE PRODUCERS AND POST-PROCESSORS, NOT THE
+> ROUND PROOFREADERS, WHO ARE CREDITED COLLECTIVELY AS "THE TEAM".** So *whose name ends up on the
+> record?* has a precise answer: **your name appears if you take the finishing role, and not if you
+> only proofread.** That is not a gate. **It is a visible path from anonymous contribution to named
+> credit, inside one project, with the step clearly marked** — the first item in the file with that
+> property.
+>
+> **THE ATTRIBUTION SCALE NOW HAS THREE MAPPED POINTS, and this is the generalisation:** 8 Dec —
+> anonymous 中文維基百科 editing has no gate at all and therefore the attribution is an IP address;
+> 12 Dec — the City Nature Challenge excludes nobody and simply omits any city where no adult files;
+> 20 Dec — contribution is open and **credit is role-dependent**. **NONE IS AN ELIGIBILITY RULE AND
+> ALL THREE DECIDE WHETHER THE WORK CAN BE POINTED AT LATER**, which is what this household actually
+> needs from a collaboration. Ask of every section-6 item: not only *can the child join*, but *at
+> which role does a name appear*.
+
+**NOT VERIFIED AND LOAD-BEARING — GATE TYPE 3.** **No minimum age stated anywhere reached today** —
+not the registration page, not the beginning proofreaders' FAQ, not any secondary account. Printed
+as *a gate nobody will state*, explicitly **not** as evidence of no floor: the site is US-operated,
+COPPA bears on US services with actual knowledge of under-13 registrants, and an 11-year-old is
+under 13. **Do not register the child before one email to the project or one careful read of the
+registration form.** One secondary aggregator (news.lavx.hu) claims DP tracks no volunteer hours and
+cannot certify participation; **single uncorroborated source**, printed as such because it bears on
+what the credit is worth.
+
+### SECTION 4 — THE RENOVATION, AND A HYPOTHESIS LOGGED WITH ITS INSTANCE COUNT
+
+**Rule 16 ran by TITLE FIELD, which is the 18 Dec sharpening, not by grep hit count:**
+`awk -F' — ' '/^20[0-9][0-9]-/ {print $2}' digest/ledger.md` → 99 title fields, zero matches on
+*Helen of Nowhere*, *The Renovation*, *All Them Dogs*. **Two index-5 titles remain: Helen of Nowhere
+(Makenna Goodman), All Them Dogs (Djamel White).**
+
+**Booker 2026 context:** winner **M. John Harrison, *The End of Everything***; judges Mary Beard
+(chair), Raymond Antrobus, Jarvis Cocker, Rebecca Liu, Patricia Lockwood; longlist announced 28 July
+2026, 13 books. Three debuts longlisted: Orhan (*The Renovation*), Rebecca Perry (*May We Feed the
+King*), Djamel White (*All Them Dogs*). *The Renovation* **also longlisted for the 2026 National Book
+Award for Fiction — two independent juries.**
+
+**Reception grade THIN**, and said so. **Reached directly:** The Indiependent, Bookish Elf. **Reached
+only through the search index:** Irish Times, 8 Sep 2026 — *"Important and funny but it doesn't quite
+land"*, "a genuinely noble novel, worth reading for the political education it provides alone",
+heavy symbolism "doesn't fully land". **NOT COUNTED:** the Penguin page (publisher copy is marketing)
+and a **reported** Kirkus line (a review quoted through a blog is not a review read). **The Booker
+judges' "hilarious fantasy … laughing out loud" was printed as SECOND-HAND** because it reached me
+through secondary reporting of the judges' remarks, **not** from the Booker's own citation page —
+which is the 14 Dec distinction applied in reverse: a judges' citation counts, *reporting about* a
+judges' citation does not count the same.
+
+> **A NEW HYPOTHESIS, LOGGED WITH ITS INSTANCE COUNT ATTACHED, AND EXPLICITLY NOT CALLED A RULE.**
+> Reading rule (b) says a book built on **leaving things out** attracts praise and blame in identical
+> words, so **a split verdict is not evidence about the book** (Aridjis 2 Dec, Cline 8 Dec, Riley
+> 14 Dec). *The Renovation* is built on the opposite move — allegory + dementia + exile + bureaucratic
+> satire in one structure — **and its dissent is not split. It CONVERGES**: Irish Times "symbolism
+> doesn't land", Bookish Elf "stops being a novel and becomes a briefing", a reader "more frustrated
+> than moved". Three vocabularies, one complaint.
+>
+> **IF IT HOLDS: ADDITION AND OMISSION FAIL DIFFERENTLY IN CRITICISM — OMISSION PRODUCES
+> DISAGREEMENT, ADDITION PRODUCES CONSENSUS — AND CONSENSUS IS THEN THE MORE TRUSTWORTHY SIGNAL.**
+> **ONE INSTANCE.** The 19 Dec lesson was precisely that a pattern assembled from memory of recent
+> reading is a derived summary like any other, so this is **to be tested the next three times index 5
+> or index 1 comes up**, and not restated as established before then.
+
+**Not for the 11-year-old** (the prison, the dementia and the exile are each handleable; together
+relentless, with no relief) — **but the device was handed over** as the evening's question, which is
+the 11 Dec *Le Lotus bleu* move: give the child the text's problem rather than withholding the text.
+
+### SECTION 2 — THE OPERATOR-ENUMERATION METHOD, TRANSFERRED
+
+Yesterday's failure produced a method, and the method was aimed at a new target. **教育部 is an
+operator too**, and this file already knows it runs **two national competitions with opposite rules
+on individual entry**: the olympiad pipeline (`不接受學生個人報名`) and 全國語文競賽 (eligibility clause
+names 非學校型態實驗教育學生). **Nobody has asked what else that ministry runs.** Permanent home
+`nlc.moe.edu.tw`; 要點 核定 April–May of their own year. **This is now section 2's next concrete task,
+and unlike the 縣市主管機關 phone call it does not need the family** — which is the point, since
+section 2's standing complaint is that its only live item is blocked on a call nobody makes.
+
+### SECTION 8 — RELATIVE ANNOUNCED, BREAK PROMISED
+
+Family: judging a source (8th, 9th, 14th, 19th). Today approached it from the one place none of them
+stood — **what to do when the source got it right by accident**, built directly on today's own 組別
+correction. **The move: separate whether a claim is true from whether the speaker had any business
+saying it. The trap: thinking you must pick. The useful test: what the wrong route predicts about the
+NEXT claim, which is a different question from what it says about this one.**
+**TOMORROW BREAKS THE FAMILY. THAT WAS PROMISED IN THE EMAIL AND MUST BE KEPT (21 Dec, odd, index 0).**
+
+### STANDING ITEMS CARRIED
+
+- **跨越盃數學 closes 31 Dec** — Rule 13, re-check every turn. **參賽資格 still unread in its own words.**
+- **國文 11 Feb / 英文 18 Feb / 生物達爾文盃 25 Feb** — now on the board; re-check fees for 英文 and 生物.
+- **NYBC window open to 10 Jan.** Today's Rule 13 re-check **returned nothing at all** — printed as a
+  **failed re-check, not a changed status**, and the window **not withdrawn** (Rule 10 extended, 8 Dec:
+  a weak search is evidence about the search).
+- **John Locke from 1 February**, Rules 2 and 13.
+- **Obstacles-audit item 9 (section 1's unstated scope): DISCHARGED** — pool enumerated above, two
+  unexamined platforms found. New sub-item: Scratch and GeoGebra unexamined.
+- **Owed:** the 簡章 PDF's 參賽資格 clause verbatim; 英文/生物 fees; Distributed Proofreaders' age floor;
+  MOE's full competition portfolio; Scratch and GeoGebra first-pass checks.
+
