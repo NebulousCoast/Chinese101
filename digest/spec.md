@@ -7518,3 +7518,157 @@ NEXT claim, which is a different question from what it says about this one.**
 - **Owed:** the 簡章 PDF's 參賽資格 clause verbatim; 英文/生物 fees; Distributed Proofreaders' age floor;
   MOE's full competition portfolio; Scratch and GeoGebra first-pass checks.
 
+
+---
+
+## 21 December 2026 — findings (day 106, odd, index 0 → GatesNotes)
+
+**Issue sent, `1a295f9c04aae12d`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+
+### RULE 11 — SEVENTH CONSECUTIVE CLEAN RUN. TEN FOR TWELVE. NOT FIXED.
+
+Mechanism unchanged since 15 Dec: section 5 written as prose to `section5-2026-12-21.md` before the
+lead and the deadline board; both bodies written with it **deliberately absent** (`BOOKMARKER: 7 —
+CHALLENGES` in text, `<!--SECTION5-->` in HTML); a Python splice under four assertions per body;
+`grep` on each file; the three-step comparison written out as literal text; then the send. Archive
+generated from the same text file and verified by `grep "^## "`.
+
+### INDEX 0 REOPENED — AND RULE 14 DID ITS JOB WITHOUT A MISTAKE BEING FOUND FIRST
+
+**THE 2026 GATES HOLIDAY LIST IS PUBLISHED**, c. 19 Dec 2026, found on today's Rule 13 re-check
+after 20+ days of watching: `https://www.gatesnotes.com/books/books-home-topic/reader/holiday-books-2026`
+("5 books to enjoy this holiday season"). Also confirmed today:
+`https://www.gatesnotes.com/books/books-home-topic/reader/summer-best-2026`.
+
+**The five picks:** *The Body* (Bill Bryson) · ***Profits, Prophets, Coaches, and Kings*** (Jared
+Diamond) · *Theo of Golden* (Allen Levi) · *The Correspondent* (Virginia Evans) · a **Geoffrey Cain**
+title the page's tags suggest is *Steve Jobs in Exile* — **NOT CONFIRMED from the body text and
+therefore not asserted** (Rule 15: withhold a detail you cannot stand behind).
+
+> **WHY THIS LED THE EMAIL RATHER THAN SITTING IN SECTION 4, AND IT IS THE DAY'S BEST FINDING ABOUT
+> THE PROCESS RATHER THAN THE WORLD.** On 15 Dec index 0 was recorded as exhausted again **and its
+> scope was recorded in the same breath** — the lists checked were summer 2026 and holiday 2025, and
+> no 2026 holiday list existed to check. **Today one exists. The label did not have to be withdrawn,
+> argued with, or caught by anybody. IT EXPIRED ON ITS OWN, because its scope was written beside it.**
+> **This is the first time this file has seen Rule 14 work without a mistake being discovered first.**
+> Every previous instance of the rule was a post-mortem; this one is the rule behaving as designed.
+> **A SCOPED LABEL IS SELF-CANCELLING AND AN UNSCOPED ONE HAS TO BE CAUGHT.** That is the whole
+> argument for Rule 14, and it now has a positive instance rather than only cautionary ones.
+
+**Index-0 state: four unused titles** (Bryson, Levi, Evans, and the unconfirmed Cain). The index-4
+substitution queue (Zuk's *Outsider Animals*, Véliz's *Prophecy*) was **not drawn on** and remains
+banked.
+
+### THE TRIGGER PROMPT IS STALE AND THE LEDGER CAUGHT IT — RULE 16 FIRING IN THE RIGHT PLACE
+
+The standing instructions still say **Barry Diller's *Who Knew* is an unused index-0 title.** It ran
+as **book of the day on 15 December** (ledger line 100). The dated line was located before a title was
+chosen, so **nothing shipped wrong** — and that is the point worth recording: all five previous Rule 16
+entries in this file are post-mortems on a duplicate or a near-miss. **This one is the check firing at
+the designed moment on a prompt that had drifted.** Rule 10's premise — *this prompt is a backup, not
+a status board* — is confirmed from the other direction: the prompt was the stale thing, not the email.
+
+**A THIRD SUBSTRING POSING AS A MATCH.** Checking the five new titles **by author field** returned one
+apparent hit on `Levi` — inside **Vincenzo Levizzani** (13 Dec), not Allen Levi.
+> **Counting grep hits would have wrongly EXCLUDED a usable title.** Previous instances (10, 12 Dec)
+> were substrings that would have wrongly *included* one. **Both directions now evidenced: the
+> failure mode of hit-counting is not biased, it is simply unreliable, which is why the rule is
+> "locate the matching dated line".**
+
+### SECTION 5 — YESTERDAY'S PROVENANCE CORRECTION RESOLVED, AND IN THE REASSURING DIRECTION
+
+Yesterday's 組別 row was flagged as read out of the **國文跨越盃's** 簡章 rather than the maths
+competition's, and the email **deliberately did not say the claim was false** — it said the consequence
+was open and named the bad case (國小組 全年級 with no internal band → the child sits the same paper as
+a six-year-old).
+
+**TODAY'S SCHOOL 轉知 FOR THIS COMPETITION — not the sibling's — SAY:**
+> **依不同學習階段設置 國小低年級組、國小中年級組、國小高年級組、國中組及高中組**
+
+**Five bands; 國小高年級組 exists; the bad case does not apply.** New addresses:
+`https://www.mhjh.cyc.edu.tw/modules/tadnews/index.php?nsn=6380` (嘉義縣立民和國中) and 基隆女中's copy,
+which carries the 學會's own covering-letter text 檢送本會辦理…活動資訊乙份.
+
+> **THE METHOD POINT, PRINTED IN THE EMAIL AND WORTH KEEPING:** a provenance correction is **not an
+> accusation that a fact is wrong — it is a flag that a fact has not been checked, and its whole value
+> is that it gets checked next.** Yesterday's row was sourced badly **and turned out to be right.**
+> **THAT IS THE NORMAL OUTCOME OF A BADLY SOURCED CLAIM, AND IT IS EXACTLY WHY BAD SOURCING IS HARD TO
+> NOTICE.** A rule that only fired when a badly sourced claim was also false would almost never fire.
+
+**CONFLICT STILL OPEN, REPORTED NOT RESOLVED (Rules 4/5):** the organiser's own registration page lists
+**參賽對象 as three categories** (國小組 全年級 / 國中組 全年級 / 高中組); school announcements list **five
+組別**. **The reconciliation — 參賽對象 answers who may enter, 組別 answers how entrants are grouped and
+judged — is AN INFERENCE and was marked as one.** The 簡章 PDF remains unopened.
+
+**參賽資格 unchanged and still the only thing worth doing in the remaining ten days:** 在學學生，以及
+高中畢業之學測重考生. The 17 Dec argument stands — one non-enrolled category is named, 非學校型態實驗教育
+is not, and an exception in the same sentence makes the second absence evidence. **Do not pay the 380元.**
+
+### SECTION 1 — "NINETEEN PLATFORMS" USED FOR THE FIRST TIME, AND ONE OF THE TWO GAPS CLOSED
+
+Yesterday retired "exhausted" in favour of a count. **Today the count did work: Scratch had its first pass.**
+
+**SCRATCH — first pass. CONFLICT (Rule 5):**
+
+| Source | Threshold |
+|---|---|
+| **Scratch's own forum + Scratch Wiki** (since **6 Nov 2024**) | **under SIXTEEN** must give a parent's email, parent must confirm |
+| Several third-party guides | under 13, on COPPA grounds |
+
+**Trust SIXTEEN** — the organisation's own forum and wiki outrank a third-party guide, the same
+reasoning that settled 輔仁 in the scholar digest this week. Addresses:
+`https://scratch.mit.edu/discuss/topic/787896/`,
+`https://en.scratch-wiki.info/wiki/Email_Address_Confirmation`,
+`https://en.scratch-wiki.info/wiki/Creating_an_Account`.
+
+> **THE GATE MATTERS MORE THAN THE NUMBER, AND IT IS A LAYERED ONE.** Without parental confirmation
+> projects can be **created and saved**; what is withheld is **the social actions** — sharing,
+> commenting, participating. **So the gate is on the part of the activity where other people see the
+> work.** That is **gate type 2 layered on gate type 4**, and functionally **it is the Seek pattern**:
+> the version available without an adult's signature is the version that contributes nothing anyone
+> else can see. **An 11-year-old can build on Scratch today and cannot publish on Scratch today.**
+> **NEW GENERALISATION, third instance after Seek and anonymous 中文維基百科 editing: where a platform
+> splits making from sharing, the gate always lands on sharing — because sharing is where the platform
+> acquires a duty of care and making is where it does not.**
+
+**GEOGEBRA — NOT CHECKED, and said so in the email.** Today's search covered Scratch and returned
+nothing at all on GeoGebra. **"Two platforms now checked" was the easiest false sentence available
+this morning and was not written.** Rule 1 still owed on it.
+
+### SECTION 7 — THE AUDIT HAS A DEADLINE AGAIN, AND FOR THE FIRST TIME IT HAS ITEMS THAT ARE MINE
+
+Eleven items, ordered by finishability. **Item 1 is 跨越盃's 參賽資格 — ten days, one call** — and it is
+**the direct descendant of the AMC 8 item that topped this list on 9 December and was lost by not being
+called.** Items **2 (英文/生物 fees), 3 (GeoGebra), 4 (Scratch's parent confirmation)** are **mine, or a
+two-minute action rather than a question.**
+
+> **TWO CHANGES OF SHAPE, BOTH REPORTED:** (1) from 12 Dec the audit's problem was that nothing on it
+> expired so nothing got done, and **the framing had to do the work the calendar had stopped doing —
+> that is over for ten days.** (2) **For the first time the list is not entirely the family's: eight of
+> eleven, not all-but-one.** Still nothing blocked by either child's ability; still nothing blocked by
+> money. **Watch whether the audit drifts back to all-theirs once items 2-4 are discharged.**
+
+Ethics Olympiad now **eight weeks blocked** and written down as *blocked*, per Rule 4. Advent of Code:
+the 2026 specifics **still never read** (domain unreachable) and **explicitly not inferred from the 2025
+announcement** — the Rule 2 error named in place.
+
+### SECTION 8 — THE PROMISED BREAK WAS KEPT
+
+The 8th, 9th, 14th, 19th and 20th were all "how to judge a source"; **yesterday's email promised in
+writing that today would break the family, and it did.** Tonight: **if somebody else would have done
+the same thing anyway, does the person who actually did it deserve the credit?** — the counterfactual,
+Diamond's Hamlet test, with the trap being **to treat the test as a verdict rather than a question**
+(run it hard enough and nobody deserves credit for anything). **Announcing a break in advance and then
+keeping it has now worked twice; this is the second kept promise and the technique is confirmed rather
+than provisional.**
+
+### STANDING ITEMS CARRIED
+
+- **跨越盃數學 closes 31 Dec** — Rule 13, every turn. 參賽資格 still unread in its own words.
+- **國文 11 Feb / 英文 18 Feb / 生物達爾文盃 25 Feb** — on the board; **fees for 英文 and 生物 still owed (mine).**
+- **NYBC to 10 Jan** — today's row **stood on the 18-19 Dec reading and was labelled as such, not as
+  re-confirmed**, because today's search was not repeated. Stated rather than quietly carried.
+- **John Locke from 1 February**, Rules 2 and 13.
+- **Owed:** GeoGebra first pass; 英文/生物 fees; the 簡章 PDF's 參賽資格 verbatim; the Geoffrey Cain title;
+  Distributed Proofreaders' age floor; MOE's full competition portfolio.
+
