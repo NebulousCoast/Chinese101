@@ -7672,3 +7672,180 @@ than provisional.**
 - **Owed:** GeoGebra first pass; 英文/生物 fees; the 簡章 PDF's 參賽資格 verbatim; the Geoffrey Cain title;
   Distributed Proofreaders' age floor; MOE's full competition portfolio.
 
+
+---
+
+## 22 December 2026 — findings (day 107, even, index 1 → NYT)
+
+**Issue sent, `1a29b1f49d3ce6c6`. Seven sections — 1,2,3,4,5,6,8. No follow-up needed.**
+
+### RULE 11 — EIGHTH CONSECUTIVE CLEAN RUN. ELEVEN FOR THIRTEEN. NOT FIXED.
+
+Mechanism unchanged since 15 Dec. Section 5 to `section5-2026-12-22.md` first; both bodies written
+with it absent (`BOOKMARKER: 6 — INTERNATIONAL COLLABORATION` / `<!--SECTION5-->`); scripted splice
+under four assertions per body; `grep` on each file; three-step comparison as literal text; then the
+send. Archive generated from the same text file and verified by `grep "^## "`.
+
+### THE TRIGGER PROMPT WENT STALE FOR THE SECOND DAY RUNNING — AND THE PATTERN IS NOW THE FINDING
+
+**Yesterday:** the prompt listed Diller's *Who Knew* as unused; it ran 15 Dec.
+**Today:** the prompt lists five unused NYT ranks — #5, #12, #14, **#16**, #17. **#16 ran on 16
+December** (Chabon, *Kavalier & Clay*, ledger line 101). spec.md's own 18 Dec rotation note already
+held the correct list of **four**.
+
+> **Two days, two stale lines, both caught by the ledger before a title was chosen, neither shipped.**
+> **THE GENERALISATION, AND IT IS NEW: THE PROMPT GOES STALE AT EXACTLY THE RATE THE WORK MOVES,
+> WHICH IS DAILY.** Rule 10 already said *this prompt is a backup, not a status board*; what two
+> consecutive days establish is the **mechanism** — any count, any "unused" list, any "still open" in
+> the standing instructions is a **snapshot of a moving thing, and a snapshot of a moving thing is
+> wrong by tomorrow.** Not unreliable. **Dated.** Treat every such line as requiring a spec.md check,
+> and expect roughly one stale line per issue rather than treating each as a surprise.
+
+**Index 1 after today: THREE ranks left — #5 Franzen, #12 Didion, #14 Cusk.** Note the standing
+caveat recorded earlier: **#12 and #14 are each evidenced only by a list's ORDER, never by a stated
+number**, so they are weaker than #17 was.
+
+### SECTION 4 — THE SELLOUT, AND A THIRD DISTINCT SHAPE OF CRITICAL SPLIT
+
+Rank **#17**, secondary-sourced from two independent sources (the novel's Wikipedia article, read via
+the search index since en.wikipedia.org is unreachable; and `https://thegreatestbooks.org/books/3534`).
+**Two sources agreeing on a number is better than this slot usually gets**, and the caveat was still
+printed, as it must be every time.
+
+**NEW CONFIRMED ADDRESSES:** `https://thebookerprizes.com/the-booker-library/books/the-sellout` ·
+`https://thegreatestbooks.org/books/3534` · `https://cherwell.org/2016/11/15/review-the-sellout-by-paul-beatty/` ·
+`https://theoxfordculturereview.com/2016/12/12/review-the-sellout/` ·
+`https://www.altaonline.com/books/fiction/a63907101/paul-beatty-the-sellout-satire-america/` ·
+`https://www.anisfield-wolf.org/2016/10/review-paul-beattys-the-sellout-deserves-the-man-booker-prize-and-then-some/`
+
+**RULE 15 APPLIED IN A NEW PLACE.** The Booker chair **Amanda Foreman**'s "savage wit… not seen since
+Swift or Twain" is a judges' citation, which 14 Dec established this file *does* count — **but it
+reached me through a third-party review, not the Booker's own citation page, so it was printed as
+second-hand.** **REFINEMENT WORTH KEEPING: a judges' citation counts; REPORTING ABOUT a judges'
+citation is one remove further out and is labelled like any other second-hand quote.** The 14 Dec rule
+was about *what kind of source* a citation is; this is about *how it reached me*, and the two tests
+are independent.
+
+> **THE THIRD SHAPE OF SPLIT, LOGGED AS ONE INSTANCE AND NOT AS A RULE:**
+> - **14 Dec (Riley):** book built on omission → praise and blame in identical words → the split is
+>   about the reviewer, not the book.
+> - **21 Dec (Diamond):** nobody disagrees about the contents → the split is whether a strained
+>   method ruins a good question.
+> - **22 Dec (Beatty):** nobody disagrees that it is good and nobody much disagrees about what it
+>   does → **the disagreement is about WHAT KIND OF THING IT IS, and the AUTHOR sides with the
+>   dissenters against the jury that crowned it.**
+>
+> **One instance.** The 19 Dec lesson (a pattern assembled from memory of recent reading is a derived
+> summary) was cited in the email itself when logging it. **Test it on the next genre-disputed book
+> rather than restating it.**
+
+### SECTION 1 — BOTH UNEXAMINED PLATFORMS NOW DONE; AUDIT ITEM 3 DISCHARGED
+
+**GEOGEBRA — first pass, and the age picture is the REVERSE of Scratch's.**
+
+| Source | Says |
+|---|---|
+| **GeoGebra's own privacy page** (`https://www.geogebra.org/privacy`, full text also at `https://github.com/geogebra/legal/blob/main/geogebra_privacy_policy.md`) | services are aimed at students **including students under the age of 13**; COPPA-compliant; no personal data without parent/school permission |
+| Apple App Store listing (`https://apps.apple.com/cy/app/geogebra-math-solver/id6447292944`) | **13+** rating, in-app purchases for premium subscriptions **priced in euros** |
+
+> **RESOLVED RATHER THAN LEFT AS A CONFLICT, AND THE REASONING IS REUSABLE: an App Store age rating is
+> a CONTENT CLASSIFICATION SET BY THE STORE, not an eligibility rule set by the publisher.** The two
+> are not contradictory. **Trust the publisher's own document on eligibility; treat the store rating
+> as what it is.** Printed anyway, because 13+ is the figure a parent sees first.
+
+**STILL OPEN on GeoGebra (Rule 1):** no Terms of Service text reached, **no minimum-age clause from
+GeoGebra itself**, and **nothing on regional availability or Taiwanese pricing**. Euro prices on a
+store listing say nothing about what is purchasable from Taipei — the Khanmigo trap exactly. A
+third-party report (`https://privacy.commonsense.org/privacy-report/GeoGebra`) says **account creation
+is not required at all**, which would make this the only pool item with no account gate — **about six
+years old and third-party, so printed as a lead, not a finding.**
+
+> **THE PAIRING WITH YESTERDAY, MARKED AS AN INFERENCE.** Scratch: make freely, publish only once a
+> parent confirms — the gate sits where other people see the work. GeoGebra: possibly no account at
+> all, policy written to *include* younger children. **If both hold they are two ends of one trade:
+> the platform that asks for nothing also records nothing about who made what.** The 8 Dec limit case
+> again. **Marked an inference because whether GeoGebra sharing works without an account was not
+> established.**
+
+### SECTION 6 — ZOONIVERSE PROJECT BUILDER: THE FIRST ITEM WHERE THE FAMILY IS NOT THE CONTRIBUTOR
+
+`https://www.zooniverse.org/lab` · also `https://www.zooniverse.org/get-involved/collaborate` and the
+operator consortium, **Citizen Science Alliance**, `https://www.citizensciencealliance.org/`.
+
+**ANYONE CAN BUILD A ZOONIVERSE PROJECT.** Upload data, choose the volunteer tasks (marking,
+annotation, transcription), export classifications. Zooniverse's own pages: **no technical expertise
+required**, and **free**. Nothing read today conditions building on age, enrolment, institution or
+country.
+
+> **GATE TYPE 8 IN ITS PUREST FORM SO FAR — purer than the City Nature Challenge, because the CNC
+> needs a city and this needs only a question.** Every other section-6 item answers *may this child
+> contribute to someone else's research*. **This answers: may this child POSE a research problem and
+> have strangers help solve it.**
+
+**RULE 9 APPLIED — THE GATED STAGE IS VISIBILITY, NOT BUILDING.** Building is open; **being publicly
+listed and featured on Zooniverse's projects page requires passing a review** confirming the project
+fits the platform. **Two different things: a private project shared with whoever you like (nobody's
+permission) vs a public project in Zooniverse's directory (an editorial decision).** Custom tools
+beyond the builder require partnering with Zooniverse and take much longer.
+
+**NOT ESTABLISHED:** whether a **minor may hold a project-owner account**, and **what the review
+criteria are**. Source base is conference abstracts 2017–2022 plus Zooniverse's own pages; the review
+process may have changed. Both must be settled before work goes in.
+
+> **THE ATTRIBUTION SCALE NOW HAS FOUR POINTS AND, FOR THE FIRST TIME, A SHAPE:**
+> 8 Dec — anonymous 中文維基百科: no gate, attribution is an IP address.
+> 12 Dec — City Nature Challenge: nobody excluded, the city is absent unless an adult files.
+> 20 Dec — Distributed Proofreaders: producer named, round proofreaders credited collectively.
+> 22 Dec — Project Builder: the project is yours; the question is whether anyone will see it.
+> **AS THE GATE ON PARTICIPATION FALLS AWAY, A GATE ON VISIBILITY APPEARS IN ITS PLACE — AND THE
+> SECOND IS THE ONE NOBODY ADVERTISES.** This is the section's most useful generalisation to date and
+> it should now be the first question asked of any new section-6 item.
+
+**PRACTICAL CONSEQUENCE WRITTEN INTO SECTION 3:** asking an academic to supervise something requests
+**their time**; asking whether their lab has unclassified images, scans or field notes requests
+**their problem**, and a Zooniverse project can be built around exactly that **by the family rather
+than the lab**. **The second ask costs the department nothing and solves something, so it is easier to
+say yes to.** This is the best improvement to the UT-department ask since it was first written.
+
+### SECTION 5 — THE FEE QUESTION ATTEMPTED AND NOT ANSWERED, WHICH WAS SAID
+
+Audit item 2 (英文/生物 fees, **mine not theirs**) was worked today. **Not found.** Every 轉知 uses
+詳見各項活動簡章, which puts the fee in the 簡章 and not the announcement.
+
+**What the attempt DID produce — the 16 Dec habit paying off partly:** the 簡章 PDFs are attached to
+school pages. New addresses: `https://www.ssjh.cyc.edu.tw/modules/tadnews/index.php?nsn=7133` ·
+`https://www.wcps.cyc.edu.tw/modules/tadnews/index.php?nsn=4511` ·
+`https://www.mhjh.cyc.edu.tw/modules/tadnews/index.php?nsn=6439` ·
+`https://www.tsjh.cyc.edu.tw/modules/tadnews/index.php?nsn=9960` ·
+`https://www.icps.cyc.edu.tw/modules/tadnews/index.php?nsn=10780` · `https://rces.chc.edu.tw/posts/3077` ·
+`https://dches.chc.edu.tw/posts/2296`. **All read through the search index, not opened. wcps.cyc.edu.tw
+and tsjh.cyc.edu.tw are recorded in this file as previously unreachable — appearing in a search index
+is not the same as resolving, and that was said.**
+
+> **STATUS CHANGED FROM "NOT STATED ANYWHERE" TO "LOCATED BUT NOT READ", WHICH IS A REAL STEP AND NOT
+> THE ANSWER.** Fees not printed: **380元 (數學) vs 580元 (國文) proves this operator does not use a
+> single price**, so inferring the other two from a sibling is the 19 Dec error exactly.
+
+**跨越盃數學 at nine days: 組別 settled (國小高年級組 exists), 參賽資格 unmoved.** The email said plainly
+that this **is no longer a research task** — it is one call asking two questions — and that it would be
+dishonest to keep presenting it as something being worked on. **Say this rather than carrying it.**
+
+### SECTION 8 — NEW FAMILY OPENED
+
+Yesterday's counterfactual family was one instance; today deliberately starts a different one rather
+than extending it. **Tonight: if something works, does it matter what you call it?** — the
+word-versus-world distinction, with the move being that **what you call a thing decides what you may
+expect of it** (satire → who is it attacking; report → are the figures right; same pages, different
+obligations), and **the trap being that the author does not get to decide: a maker knows their
+intention and is not the authority on the result.** Drawn straight from the day's reception dispute.
+
+### STANDING ITEMS CARRIED
+
+- **跨越盃數學 closes 31 Dec (nine days)** — one call, not research.
+- **國文 11 Feb / 英文 18 Feb / 生物達爾文盃 25 Feb** — 英文/生物 fees **located but not read**.
+- **NYBC to 10 Jan** — still standing on the 18–19 Dec reading, labelled as such for the second day.
+- **John Locke from 1 February**, Rules 2 and 13.
+- **Owed:** the 簡章 PDFs' fee lines; GeoGebra's ToS, minimum-age clause and Taiwan availability;
+  whether a minor may own a Zooniverse project and what the review criteria are; Distributed
+  Proofreaders' age floor; MOE's full competition portfolio (a January task — 要點 核定 April–May).
+
