@@ -7849,3 +7849,153 @@ intention and is not the authority on the result.** Drawn straight from the day'
   whether a minor may own a Zooniverse project and what the review criteria are; Distributed
   Proofreaders' age floor; MOE's full competition portfolio (a January task — 要點 核定 April–May).
 
+
+---
+
+## 23 December 2026 — findings (day 108, odd, index 2 → Le Monde)
+
+**Issue sent, `1a2a044c64f887c6`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+
+### RULE 11 — NINTH CONSECUTIVE CLEAN RUN. TWELVE FOR FOURTEEN. NOT FIXED.
+
+Mechanism unchanged since 15 Dec and still mechanical. Section 5 to its own file first; both bodies
+written with it absent (`BOOKMARKER: 7 — CHALLENGES` / `<!--SECTION5-->`); scripted splice under four
+assertions per body; `grep` on each file; three-step comparison as literal text; then the send.
+
+### THE DAY'S CORRECTION — A NEW RULE, AND IT IS ABOUT AN OMISSION RATHER THAN AN ERROR
+
+**STANDING RULE 17 (new today): AN ITEM WHOSE RECOMMENDED ACTION IS "ASK THEM" MUST CARRY THE
+ADDRESS, MAILBOX OR NUMBER IT IS ASKING THE FAMILY TO USE — OR SAY PLAINLY THAT NONE COULD BE FOUND.**
+
+For three days (21, 22, 23 Dec) this email said the 跨越盃 eligibility question had stopped being a
+research task and become one phone call. On 22 Dec it said so twice and added that it would be
+dishonest to keep presenting it as something being worked on. **Every word was true and none of it was
+usable, because no number was ever printed.** The competition was searched on 19, 20, 21, 22 and 23
+Dec — its 簡章, its 組別, its 參賽資格, its siblings' fees — and **the organiser's contact page was never
+searched once.** It took one query today.
+
+> **WHY THIS IS A DIFFERENT CLASS OF DEFECT FROM EVERY OTHER CORRECTION IN THIS FILE.** The others were
+> wrong facts, stale labels or mis-sourced claims — things that are false and can be caught by
+> checking. **This was a correct instruction with its last step missing, and a correct instruction does
+> not fail any check.** "Make the call" reads like completed advice. **It is not completed advice until
+> it carries the number.** Nothing in Rules 1–16 would have caught it, which is why it needed its own
+> rule rather than a note under an existing one.
+
+**IMMEDIATE SECOND APPLICATION, FOUND BY APPLYING THE NEW RULE TO THE REST OF THE ISSUE:** section 2
+has called the 縣市主管機關 call "the highest-value call in the file" for weeks and **has never printed a
+number for that either.** Here there is no single number to print — the office depends on the family's
+own 直轄市/縣市 — **and the family's city has never been stated and was never asked for.** So the email
+asked: *tell me the city and the next issue carries the 教育局/教育處 switchboard.* **This is the first
+time this digest has asked the family for a fact about themselves.**
+
+**Items that already passed the new test, checked rather than assumed:** Dr Patrick Miller
+(pmiller@hsutx.edu), JEI (emerginginvestigators.org), the Ethics Olympiad
+(admin@ethicsolympiad.org — which is why that item has sat on the audit honestly for eight weeks while
+the 跨越盃 call did not), Zooniverse (zooniverse.org/lab). **Eight of the audit's twelve items now carry
+their means of closure; item 4 cannot until the family answers.**
+
+### TRPEC CONTACT DETAILS — NEW, AND THEY UPGRADE A STANDING RULE 6 FINDING
+
+From the 學會's own contact and order-lookup pages, both carrying the same details:
+
+| Field | Value |
+|---|---|
+| 電話 | **0911-163-685** |
+| 服務時間 | **週一至週五 08:00–17:00**, 假日及國定假日暫停服務 |
+| 信箱 | **trpec@all4you.com.tw** |
+| 地址 | 408台中市南屯區大英街645巷9號 |
+| 表單 | `https://trpec.com.tw/contact.php` · `https://trpec.com.tw/order-keyin.php` |
+
+**Printed under Rule 8 because they came from a search result in this session reporting the
+organisation's own pages — and flagged, as always, that trpec.com.tw does not resolve from this
+container, so they were not read on the page itself.** A wrong digit is the first thing to suspect if
+the number fails; the mailbox and the form are the fallbacks.
+
+> **RULE 6 UPGRADED FROM ONE COMPETITION TO THE ORGANISATION.** This file has said for weeks that
+> TRPEC's 檢定賽 lists a mobile number and a commercial email domain. **The organisation's own contact
+> page now shows the same: 0911 is a MOBILE prefix, not a landline; all4you.com.tw is a COMMERCIAL
+> DOMAIN, not the 學會's; the address is residential in format.** Printed with the counterweight —
+> it runs five national competitions and schools in at least four counties forward its announcements
+> under their own letterheads — and with the Rule 6 proportionality: **a 學會 whose public contact point
+> is a personal mobile and a vendor's mail domain is a small operation, and 380元 plus a child's name
+> is going to a small operation. A judgement for the family, and the fee makes it due diligence.**
+
+**CONFLICT REPORTED NOT RESOLVED:** a school 公文 gives **0921713387** with a different address
+(台中市西屯區大恩街20號6樓) and the 學會 as 承辦 — possibly an event-specific window. **Use the
+organisation's own number; the other exists as a fallback.**
+
+**WORKING-DAY ARITHMETIC, COMPUTED NOT ESTIMATED:** registration closes Thu 31 Dec; **seven weekdays
+remain including today and the deadline** (23, 24, 25, 28, 29, 30, 31); the 學會 answers weekdays only,
+so **the realistic window for an answer before paying is six working days.** Printed, because "eight
+days" and "six working days" are different facts and only one of them is about getting an answer.
+
+### SECTION 4 — PAROLES, AND THE SOURCE CAVEAT AS SUBJECT RATHER THAN DISCLAIMER
+
+**Le Monde's list is a 1999 Fnac reader poll about memorability**, which this slot must say every time.
+**Today that caveat did work instead of apologising:** Prévert is the clearest French case of a poet
+**readers loved and critics disdained**, so his rank on a READERS' list is **one side of the argument
+the book has always been inside**, not neutral evidence about it.
+
+> **GENERALISATION WORTH KEEPING: when a list's own method is contested, check whether the book's
+> reception is contested along the SAME axis. Where it is, the rank stops being a weak citation and
+> becomes evidence about the dispute.** This is the first time the list caveat has been load-bearing
+> rather than defensive.
+
+**NEW CONFIRMED ADDRESSES:** `https://www.universalis.fr/encyclopedie/paroles/` ·
+`https://www.gallimard.fr/actualites-entretiens/paroles-de-jacques-prevert` (publisher — not counted) ·
+fr.wikipedia.org's Prévert article (read via search index).
+
+**Reception:** Universalis — 5,000 copies in the first week, several million since, a classic of school
+and popular poetry. **Dissent named and senior:** Aragon's *"clown lyrique"* and sentimental populism,
+with Camus, Nimier, Mauriac and Blondin reported as agreeing; Houellebecq later on the flat worldview.
+**Defence printed as what it is:** Roger Bordier in *Europe* — the critics disliked him **because** he
+was popular. **An accusation of motive, weighed as one: a fair question to put to a chorus that all
+objected to the same thing, not a refutation of what they said.**
+
+**TWO WITHHOLDINGS, BOTH PRINTED AS WITHHOLDINGS:**
+1. **Gaëtan Picon**'s "only valid example of a popular poetry" was read **on Gallimard's own page**.
+   Publisher-page rule applies: **no attribution until a non-publisher source agrees on who said it.**
+   Printed unattributed, **not counted toward reception.**
+2. **Robert Brasillach's "vandale littéraire"** reached me only via a secondary blog and could not be
+   checked. **It was the best single phrase found all day and it was not used.** Rule 15's exact case.
+   Aragon's original *La Nouvelle Critique* article was not accessed either, and his wording is
+   attributed to Universalis rather than to him directly.
+
+**Index 2 now has ONE title left: #17 *Alcools* (Apollinaire).**
+
+### SECTION 1 — THE SECTION'S FIRST ISSUE WITH NO ACKNOWLEDGED HOLES, AND A DELIBERATE PAIRING
+
+Both previously unexamined platforms have had a first pass (Scratch 21 Dec, GeoGebra 22 Dec), so this
+is **the first issue since 24 October re-verifying a list with no acknowledged holes** — said in one
+sentence, with the hedge that **a list having no holes is not the same as a list being right.**
+
+**毛毛蟲兒童哲學基金會 put forward deliberately rather than by rotation**, and **named WITHOUT A LINK
+because no address for it is recorded in this file and none was confirmed today** — the Rule 8
+exception applied in the same issue that added Rule 17, which is the right tension to hold: *carry the
+address, and never invent one.*
+> **The pairing, which is the 11–12 Dec technique done properly:** today's book argues that serious
+> material can be made of plain speech and was told that made it unserious; **探索社群 rests on the same
+> bet** — that an 11-year-old and a high-schooler can hold a real question in ordinary words with no
+> expert supplying the answer. **Prévert's defenders and Lipman's make the same argument in different
+> fields and face the same objection.**
+
+### SECTION 8 — COUSIN DECLARED, BREAK PROMISED FOR THE 25th
+
+22 Dec: does it matter what you *call* a thing. 23 Dec: **whose verdict counts** — if almost everyone
+likes something and the experts do not, who is more likely to be wrong. **Declared a cousin, which
+makes two consecutive; the limit is three, so the 25th must break the family and the email promised
+it.** The move: *popular* and *good* answer different questions. **The trap, and it is the good one:
+both exits — "experts are out of touch" and "people don't know what's good" — feel like independence
+and each explains the disagreement without examining a single poem.**
+
+### STANDING ITEMS CARRIED
+
+- **跨越盃數學 closes 31 Dec — SIX WORKING DAYS for an answer.** 0911-163-685 / trpec@all4you.com.tw.
+- **英文/生物 fees** — the same call settles them; still located-but-not-read.
+- **The family's city** — asked for today, for the first time. If it arrives, carry the 教育局/教育處 number.
+- **NYBC to 10 Jan** — still on the 18–19 Dec reading, labelled for the third day rather than restated.
+- **John Locke from 1 February**, Rules 2 and 13.
+- **Owed:** GeoGebra ToS/age clause/Taiwan availability; whether a minor may own a Zooniverse project
+  and the public-listing review criteria; Distributed Proofreaders' age floor; MOE's full competition
+  portfolio (January task, 要點 核定 April–May).
+
