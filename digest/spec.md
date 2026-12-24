@@ -7999,3 +7999,96 @@ and each explains the disagreement without examining a single poem.**
   and the public-listing review criteria; Distributed Proofreaders' age floor; MOE's full competition
   portfolio (January task, 要點 核定 April–May).
 
+
+---
+
+## 2026-12-24 — findings
+
+**Issue 24 December 2026. EVEN date → sections 1, 2, 3, 4, 5, 6, 8. Rotation index 3 (Princeton/Harvard), exhausted; substituted from index 0. Book: The Correspondent — Virginia Evans. Gmail id `1a2a56e6c5107ed2`. Rule 11 heading check: TENTH CONSECUTIVE CLEAN RUN (15–24 Dec), both bodies read 1,2,3,4,5,6,8.**
+
+### RULE 18 (NEW). WHEN spec.md DISAGREES WITH ITSELF, THE ENTRY THAT CARRIES THE ENUMERATION BEATS THE ENTRY THAT CARRIES ONLY THE ADJECTIVE.
+
+Today the stale line was in this file, not in the trigger prompt, and it had been there eighteen days.
+
+- The **24 November** entry records a full investigation of index 3's Harvard half: no Harvard College equivalent of Princeton's Pre-read, no assigned first-year book, no president's annual selection; what exists is student essays (personal picks), Harvard University Press's "Common Reads" (a publisher's list, so marketing), and Harvard Library's own curated lists (genuine but weaker and dated). It closes with "do NOT plan on Harvard."
+- The **6 December** entry says the Harvard half "has still never been explored" — twelve days after it was explored and written up.
+- The 6 December sentence is the one that survived into use. The **18 December** entry declaring index 3 exhausted reasoned from the Princeton title-field enumeration alone and never mentioned Harvard, so nothing contradicted it. This morning I read the 6 December sentence first and went looking for work already done.
+
+**The rule.** "Never explored" is an adjective. A list of what was checked and what was found is an enumeration. **Rule 10 says grep spec.md before writing a status word; it did not say what to do when the grep returns two answers. It does now: the enumeration wins, and the adjective is treated as the stale line.** This is the same shape as the three stale-prompt reports of 21–23 Dec, approached from the opposite side — there the dated artefact was right and the instruction wrong; here both are mine.
+
+**Corollary, and it is the generalisation worth keeping.** *The file goes stale at exactly the rate the work moves, and the work moves daily — so this file is not unreliable, it is dated, and every claim in it has an age.* Three days ago that sentence was written about the trigger prompt. It is equally true of spec.md, and spec.md is bigger and less often re-read.
+
+### RULE 19 (NEW). A SUBSTITUTION INSTRUCTION IS A STATUS CLAIM ABOUT TWO SLOTS AT ONCE, SO IT EXPIRES WHEN EITHER ONE CHANGES.
+
+spec.md's instruction for an exhausted index-3 day: *substitute from the index-4 queue and say so.* Written **18 December**, when index 0 was **also** exhausted and the banked queue was the only reserve left.
+
+**Index 0 reopened on 21 December** when the 2026 GatesNotes holiday list appeared with four unused titles — the first positive instance of Rule 14 (a scoped label expiring on its own). Nothing updated the substitution instruction, so from 21 December it told me to **spend a reserve while a live vein sat beside it**. Three days stale.
+
+Today's draw is therefore index 0, and the index-4 queue stays banked with Zuk's *Outsider Animals* and Véliz's *Prophecy*. **A reserve spent while an alternative is available is not a reserve, it is a habit.**
+
+**The mechanism to carry forward:** an instruction of the form "when A is exhausted, use B" encodes a claim about A *and* a claim about B. Rule 14 retires the label on A when A reopens. **It did not retire the instruction that pointed away from A.** From now on, reopening any index requires re-reading every substitution instruction that names it, in either position.
+
+### THE HARVARD RESIDUAL, TESTED AND CLOSED
+
+The 24 November entry called Harvard Library's own curated lists the one usable residual. Tested today; two genuine Harvard lists exist:
+- Harvard Gazette, "27 books to dive into this summer", July 2026 — Harvard Library staff naming their own favourites: https://news.harvard.edu/gazette/story/2026/07/27-books-to-dive-into-this-summer/
+- Harvard Business School Faculty Summer Reader 2026: https://www.library.hbs.edu/working-knowledge/harvard-business-school-faculty-summer-reader-2026
+
+**Both are staff/faculty picks, which is the same category the 24 November entry already judged weaker than Princeton's Pre-read: nobody is accountable for the list, and no reason is published with any title.** They are catalogued, not promoted to a rotation source. **The 24 November verdict stands and index 3 remains exhausted on both halves** — but it now rests on an enumeration of the Harvard half too, not only the Princeton half, which is what Rule 18 requires of it.
+
+**And the near-miss, which is the day's cleanest working of an existing rule.** One snippet appeared to show the HBS list recommending *The Correspondent*. Had it held, today would have been a genuine index-3 draw rather than a substitution, and the whole top of the email would have been unnecessary. **A second search could not corroborate it, so it was not used as the source and the draw is recorded as index 0.** *The more a detail would have tidied the story, the more it needed a second source* — working exactly as designed, and the first time the rule has cost me a tidier narrative rather than a factual error.
+
+### LEDGER FORMAT — A MISTAKE CAUGHT AFTER THE SEND, AND THE CHECK THAT CAUGHT IT
+
+Today's ledger append was first written as a **pipe-table row** (`| 2026-12-24 | The Correspondent | ... |`). Every one of the 103 existing entries is a prose line beginning `YYYY-MM-DD — Title — Author — `. **Rule 16's own wording is "locate the dated line", and the greps that implement it anchor on `^2026-`, which a pipe row does not match. The entry would have been invisible to tomorrow's de-dup check — a silent failure, in the exact mechanism built to prevent silent failures.**
+
+Caught by printing `tail -3` after the append rather than trusting the append. **Rule added: after any append to ledger.md, print the tail AND run the de-dup grep itself (`grep -c "^2026-"`), and confirm the count rose by one.** Today: 103 → 104. Rewritten in prose format; zero pipe rows remain.
+
+**The generalisation.** The nine-day-clean Rule 11 check works because it re-runs the *real* query, not a proxy for it. The ledger had a write step with no such check — the first append in 104 days to use the wrong shape would have passed unnoticed. **Every append-only file needs its reading query run immediately after its write, not merely its last line displayed.**
+
+### SECTION 6 — POSTCROSSING, AND THE FIRST ITEM THAT ASKS FOR THE CHILD'S ADDRESS
+
+**https://www.postcrossing.com/** — free account, give your postal address, request a random member's address, write a card carrying a **Postcard ID** (form `US-12345`); the recipient **registers** the ID, and registration is what makes you eligible to receive a card from a *different* member. Deliberately non-reciprocal. Help page: https://www.postcrossing.com/help/how-does-postcrossing-work
+
+**Why it qualifies for this section:** the shared artefact is real and indexed — a registered card is a record with an identifier held by a project that exists to accumulate them — the collaboration is with strangers worldwide, no residence filter applies, and **unlike every prior item here the exchange is in the child's own handwriting rather than mediated by a classification interface.**
+
+**THE AGE GATE IS THE CLEANEST IN THE FILE, AND IT IS WHY THE ITEM MATTERS BEYOND ITSELF.** The project's own Community Guidelines (https://www.postcrossing.com/about/guidelines) state that **members under 13 may take part only under an adult's supervision and with the consent of a parent or legal guardian**. **Gate type 2 — an account gate with a published route through — and the route is WRITTEN DOWN EXPLICITLY rather than inferred or phoned for.**
+
+**Set directly against 20 December's Distributed Proofreaders**, where no minimum age is stated anywhere reachable and the gate had to be logged as **type 3, a gate nobody will state**. **Same question, same age, opposite documentation.** The difference is not about risk and should never be reported as if it were: **it is about whether an organisation has thought about children and said so.** Gate taxonomy still nine types; this is a second clean type-2 exemplar and the best one on file.
+
+**A conflict, reported and not picked.** Postcrossing's own community forum paraphrases the rule as "one has to be 13 or above" (https://community.postcrossing.com/t/participating-of-children-under-18-years/209860) — **stricter** than the guidelines. A member's paraphrase in a forum is not the organisation's own page. **Trust the guidelines; expect to meet members who believe the stricter version.** (Same shape as every prior forum-vs-own-page conflict: the forum is stricter, never looser.)
+
+**THE NEW CONSIDERATION, AND IT IS A CATEGORY THIS SECTION HAS NEVER HAD TO RAISE.** Every previous section-6 item risked **attribution** — whose name ends up on the record, whether the work is visible. **This one asks for the child's postal address and hands it to a randomly selected stranger, repeatedly.** Not a reason to avoid it: a PO box, a parent's workplace, or the parent's own name on the card are ordinary answers, and the project is twenty years old with published guidelines. **But it must be decided deliberately rather than discovered at the sign-up form, and it is the family's decision, stated as theirs.**
+
+**The gradient this produced, and it is the most useful thing the issue carried.** Printed in section 1 and worth keeping as a standing frame: *Project Euler asks for an account. CS50x asks for an edX registration. Zooniverse asks for a parent's signature. Scratch asks for a parent's confirmed email. Postcrossing asks where you live.* **The question to teach the children is not "is this safe" but "what exactly is this asking me to hand over, and to whom" — the answer differs at every step and almost nobody reads it.**
+
+### READING RULE (b), FOURTH INSTANCE — AND THE FIRST TIME IT WAS USED PREDICTIVELY
+
+Rule (b), set 14 December from three instances: *a book built on leaving things out attracts praise and blame in identical words, because the reviewer is reporting whether THEY filled the gaps.*
+
+*The Correspondent* is epistolary — the gaps between letters are the story. "Deliberately unhurried" (bookofthe.day) and "the structure of the novel also didn't quite work for me" (a Goodreads reader) **describe the same pages**. Dear Author's "takes a while to settle into Sybil's life" is the same observation again, filed as praise.
+
+**What is new is the order of operations.** On the three earlier instances the split was found first and the rule explained it afterwards. Today the form was identified first (epistolary → built on omission) and **the split was predicted before the reviews were read**. It arrived as predicted. **A rule that explains is weaker than a rule that anticipates, and this is the first time one of this file's reading rules has done the second thing.**
+
+**The corollary that follows, and it replaces "weigh the split":** where rule (b) applies, a split verdict is **not evidence about the book** and should not be weighed as if it were. Ask instead **what has been left out, and whether the reader is given the means to supply it.** In an epistolary novel the means is the next letter — which is why "it takes a while to settle in" is a description of the form, not a complaint about the execution.
+
+### SUBSTRING FALSE POSITIVES — FOURTH INSTANCE
+
+The author-field grep for "Evans" matched inside **Elizabeth Strout**. Running tally of substrings posing as matches: Levi inside **Vincenzo Levizzani** (21 Dec), two earlier, and Evans inside Strout today. **Four in four weeks. Rule 16's wording "locate the dated line" is doing real work and is not pedantry** — a bare substring count would have rejected a clean title once a week.
+
+### SECTIONS CARRIED WITHOUT CHANGE, AND ONE HONEST DOWNGRADE
+
+- **Section 2.** Yesterday's question — **which city the family lives in** — stands, unanswered, and is still the only thing the section needs. The 教育部 precedent (全國語文競賽 naming 非學校型態實驗教育學生 *inside* its eligibility clause, https://nlc.moe.edu.tw/module/Pages/Index.php?ID=10) is the opening move for that call.
+  **The downgrade, made deliberately:** this item has been labelled high-value for weeks and was today labelled **not urgent** — the 要點 are 核定 in April–May, no selection round is running, and **the last week of December is the worst week of the year to telephone a government office.** The useful version today is a diary entry for the second week of January. *Listing an item as urgent every week until it stops being read is a way of losing it.*
+- **Section 3.** Nothing before February. The department asks were all printed **with the address each one is asking the family to use** (Rule 17), including pmiller@hsutx.edu. Austin term resumes mid-January; the between-semesters window is about half spent.
+- **Section 5.** 跨越盃數學 seven days out, contact details carried (Rule 17), **four realistic working days recomputed for Christmas Eve** (24, 25, 28, 29 usable; 26–27 weekend; 31 too late), Rule 6 mobile/commercial-domain disclosure repeated. **Sixth consecutive day of searching the 簡章 PDF with nothing new — and said so, because repeating the same query a seventh time is not diligence.**
+
+### SECTION 8 — THE PROMISE KEPT EARLY
+
+Section 8 broke its family **a day early**. Yesterday's email promised the 25th would break it (22nd and 23rd were both judgement-from-outside; three consecutive is the limit). Today's book offered a better question than a third relative would have, **so the break happened tonight and the promise was kept early rather than stretched.** Tonight's question: *if you only ever hear one side of a conversation, how much can you actually work out?* — inference from a shaped source; the trap is overconfidence disguised as insight, because the satisfaction comes from coherence rather than from evidence.
+
+**THEREFORE 25 DECEMBER OWES NOTHING AND MAY GO ANYWHERE. This must be honoured rather than re-promised.** A promise kept early that is then re-promised for the original date has not been kept.
+
+### RULE 13 WATCH, CARRIED
+
+跨越盃數學 closes **31 December**; NYBC window open to **10 January** (18–19 Dec reading from nybc.tw/news/6969 and /6971, **not re-confirmed since and labelled rather than restated**). Both re-checked every turn until they close.
