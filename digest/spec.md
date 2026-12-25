@@ -8092,3 +8092,184 @@ Section 8 broke its family **a day early**. Yesterday's email promised the 25th 
 ### RULE 13 WATCH, CARRIED
 
 跨越盃數學 closes **31 December**; NYBC window open to **10 January** (18–19 Dec reading from nybc.tw/news/6969 and /6971, **not re-confirmed since and labelled rather than restated**). Both re-checked every turn until they close.
+
+---
+
+## 25 December 2026 — findings (day 110, odd, index 4 → Nature/Science)
+
+**Issue sent, `1a2aa98372d89151`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+**RULE 11 — ELEVENTH CONSECUTIVE CLEAN RUN. FOURTEEN FOR SIXTEEN. STILL NOT FIXED.**
+
+Mechanism unchanged since 15 Dec. One change of procedure today, and it caught something: after
+writing the plain-text body I ran the heading grep **before** the splice and found **section 7 was
+missing entirely** — the body ran 4 → marker → 8. The marker (`BOOKMARKER: 7 — CHALLENGES`) is named
+after the section that follows the section-5 slot, and on an odd date that name made the slot *look*
+like section 7 was accounted for. Section 7 was written and inserted after the marker, with an
+assertion that the marker survived for the later splice.
+
+> **NEW SUB-RULE: THE MARKER IS NAMED AFTER THE NEXT SECTION, SO ON ANY DAY IT CAN DISGUISE THE
+> ABSENCE OF THAT NEXT SECTION.** Run the heading grep on each body **before** the splice as well as
+> after. The pre-splice list must equal the expected set *minus 5*; today that is 1,2,3,4,7,8 and the
+> absence of 7 was visible only because the list was printed. **Five section-5 omissions taught us to
+> check after assembly; today nearly produced the first section-7 omission, and only a pre-check
+> would ever have caught it.**
+
+### THE DAY'S THREE CORRECTIONS, AND THEY WERE RANKED IN THE EMAIL BY WHAT EACH COST THE FAMILY
+
+**1. The working-day arithmetic — FIVE, reported as FOUR, inside a sentence that said "that is the
+honest number."** Weekdays from 24 Dec to 31 Dec inclusive: 24, 25, 28, 29, 30, 31 = six; minus the
+deadline day = **five**. Yesterday's email listed "24, 25, 28 and 29" and dropped **Wednesday the
+30th** out of an explicit enumeration. Verified today with `date -u -d` per weekday.
+
+> **WHY THIS CLASS OF ERROR SURVIVES, AND IT IS A NEW SHAPE FOR THIS FILE: A WRONG COUNT ON A
+> SHRINKING WINDOW BECOMES RIGHT A DAY LATER.** From the 25th the correct figure *is* four.
+> Yesterday's wrong number is today's right one, so the natural re-check — does this agree with the
+> calendar? — returns yes. **Any quantity that decrements daily must be recomputed from the date, never
+> carried forward and never sanity-checked against today's value.**
+
+**2. The index-4 queue abbreviated to two titles when it holds four — FIFTH COSTUME OF THE
+DERIVED-SUMMARY DEFECT, and the first repeat of one this file had already named.** Yesterday's email
+and ledger entry both said the queue "stays banked with Zuk's *Outsider Animals* and Véliz's
+*Prophecy*". **The 19 Dec entry had recorded it correctly — five deep, Simard drawn, FOUR REMAIN
+(Melechi, Marlow, Zuk, Véliz) — and in the same breath listed "the queue abbreviation" as the week's
+third costume of the same defect.** Five days later I wrote the abbreviation again.
+
+> **CONSEQUENCE, AND IT IS NOT HYPOTHETICAL: today's rotation was index 4, which draws from this queue
+> IN ORDER.** Drawing from yesterday's wording would have skipped Melechi and Marlow and taken Zuk —
+> spending two places further down the queue and silently breaking the ordering rule. **Caught only
+> because Rule 16 was run against the ledger rather than against my own last sentence.**
+> **THE RULE THAT FOLLOWS: A QUEUE'S LENGTH IS A STATUS CLAIM, SO IT FALLS UNDER RULE 10 — never write
+> the queue's contents from memory of yesterday's email; grep the ledger and recount.**
+
+**3. THE BIG ONE, AND IT IS ABOUT THIS FILE'S MEMORY RATHER THAN ABOUT TODAY: THE PAGE FETCHER WAS DOWN
+ALL DAY AND ITS ERROR IS INDISTINGUISHABLE FROM THE ONE THAT BUILT THE UNREACHABLE-DOMAIN LIST.**
+
+Five pages attempted for section 4 — ilovelibraries.org, mitpress.mit.edu, progressivegeographies.com,
+mitpressbookstore.mit.edu, an aggregator copy of the Nature column. All five: `getaddrinfo ENOTFOUND`.
+**That is the exact error behind every "does not resolve from this container" in this file.**
+
+**THE CONTROL TEST, AND IT IS THE METHODOLOGICAL POINT OF THE WHOLE DAY.** Rather than record five new
+blocked domains, I tested **example.com** — which cannot plausibly be on any blocklist — and
+**womensprize.com, which was read successfully YESTERDAY for the Evans entry.** Both failed with the
+identical error. **The fetcher is down; the hosts are fine.** WebSearch worked throughout, which is the
+only reason the issue shipped.
+
+> **STANDING RULE 20 (new): `ENOTFOUND` IS NOT EVIDENCE THAT A DOMAIN IS BLOCKED UNTIL A CONTROL HOST
+> HAS BEEN TESTED IN THE SAME SESSION.** One known-good host, fetched alongside, separates "this domain
+> is unreachable" from "fetching is broken right now". **Without the control the two are the same
+> string.** This is the Rule 10 extension taken one level deeper: a weak search is evidence about the
+> search — and now, *a failed fetch is evidence about the fetcher until proven otherwise.*
+>
+> **RETROACTIVE CONSEQUENCE, RECORDED HONESTLY RATHER THAN SOFTENED: parts of this file's
+> unreachable-domain list may be wrong.** Entries that failed across many sessions (nature.com,
+> adventofcode.com, cee.org) are very likely right — repetition is itself a control. **But any domain
+> written off on a single session's error is now unproven, and the list is used to decide whether to go
+> looking for a page at all, so a false entry costs a source permanently and invisibly.**
+> **On the audit as item 3, and it is MINE.**
+
+### SECTION 5 — THE REAL FIND, AND IT EXPLAINS SEVEN DAYS OF FAILURE
+
+Both of today's 跨越盃 searches returned, as closest match, the **2025 第2屆跨越盃全國國小數學能力競賽**.
+Reading it is the first new information this item has produced in a week:
+
+| | 第2屆 (2025) | 第3屆 (2027) |
+|---|---|---|
+| Name | 全國**國小**數學能力競賽 | 全國數學能力競賽 |
+| 組別 | 低/中/高年級組 (國小 only) | 國小低/中/高年級、國中組、高中組 |
+| Exam hours | **10:00–12:00**, two hours | **09:00–11:00** (國小組 to 10:30) |
+| Registration | closes **114年8月9日** | closes **115年12月31日** |
+
+Source for 第2屆: `https://hnps.chc.edu.tw/storage/074664/posts/950/files/2025 第 2 屆跨越盃全國國小數學能力競賽.pdf`
+
+> **THE COMPETITION WAS REDESIGNED BETWEEN EDITIONS — renamed, extended to 國中 and 高中, re-timed, and
+> moved from an August season to a December one. SO EVERY 第2屆 DOCUMENT IS USELESS FOR EVERY 第3屆
+> QUESTION**: eligibility, 組別, fee, school field. And 第2屆 documents are what sit on school servers
+> and what the index keeps returning.
+>
+> **RULE 6'S SIBLING-CONTAMINATION HAZARD NOW HAS A TIME DIMENSION.** On 20 Dec a 組別 row proved to have
+> been copied from the 國文跨越盃 — a *sibling product* of one operator. Today the same trap is **the same
+> competition, one edition earlier**, and it is HARDER to spot because the name differs by two
+> characters rather than by a subject. **A PREVIOUS EDITION OF THE SAME EVENT INHERITS THE WRONG
+> DOCUMENT JUST AS SURELY AS A SIBLING PRODUCT DOES.**
+
+**Status handled under the Rule 10 extension and said plainly: TODAY'S TWO SEARCHES RECONFIRMED NO
+第3屆 FIGURE, the 31 December date included.** Nothing withdrawn — the dates, the 380元 and the
+參賽資格 clause stand on verification already recorded here — **but the email stated that they stand on
+that and not on anything read today.** Seventh day with the 簡章 unopened, and now with a reason to
+believe search cannot open it.
+
+**NEW THIRD QUESTION FOR THE CALL, and it is the cheapest thing on the audit: ask them to email the
+第3屆 簡章 as an attachment.** They have it; the index does not.
+
+**RECONFIRMED TODAY:** 國文跨越盃 — same operator, 2月11日 close, **580元**, 網路報名. All four Thursday
+closes re-checked with `date -u -d`.
+
+### SECTION 4 — AN ANTHOLOGY, SO THE EDITORIAL ARGUMENT WAS THE DELIVERABLE
+
+**_The Unconscious: A Cultural History from Hippocrates to Philip K. Dick and Beyond_, Melechi, MIT
+Press 2026.** Full entry in the ledger. The argument written from the book's SHAPE rather than its
+pages, with that labelled: **a chronological anthology from Hippocrates to Philip K. Dick is a claim
+about how the vagueness happened — the concept accumulated senses without retiring any, so it ends up
+meaning almost nothing while still sounding precise. The arrangement IS the thesis.**
+
+**AUDIENCE TELL AS THE SECTION'S MOST USEFUL FACT** (blurbers Mike Jay, Rhodri Hayward, Phil Baker,
+Christian Jarrett — all cultural historians of psychiatry/psychology/altered states; not counted toward
+reception, but they say *who the book is for*). **Price/format conflict reported not picked** (29.95 vs
+39.95; 270pp vs 288pp; three publication dates), **including MIT Press's own properties disagreeing**,
+so regional or promotional — checkout page, logged out, in Taiwan.
+
+> **A FINDING ABOUT THE CHILD RATHER THAN ABOUT A BOOK, AND IT IS WORTH KEEPING: TWO CONSECUTIVE DAYS
+> HAVE LANDED ON BOOKS BUILT OUT OF SHORT INDEPENDENT UNITS** — yesterday's letters, today's excerpts.
+> Both were judged age-portable for the same structural reason: **each unit is finishable at a sitting
+> and nothing depends on the previous forty pages.** Alongside the standing note that a
+> question-and-answer structure is the most age-portable shape a serious book can have, this is now
+> **a three-member family of shapes** rather than two isolated observations. **Watch for the fourth.**
+
+### THE REPLENISHMENT OBLIGATION — ATTEMPTED AND FAILED, RECORDED AS FAILED
+
+An index-4 draw obliges extracting one new installment on the same turn. **Attempted and NOT achieved,
+and that is recorded rather than glossed:** the 28 Aug column's unidentified fifth title could not be
+reached (aggregator fetch failed), and a search for the **6 November** column — the most recent known
+Books-in-brief installment, still entirely unmined — returned nothing matching.
+
+**So the queue came out of today SMALLER than it went in: four to three.** Remaining in order:
+**_The Dark Frontier_ (Marlow), _Outsider Animals_ (Zuk), _Prophecy_ (Véliz).** Unmined DOIs still
+standing: **d41586-026-02264-3** (17 Jul), **d41586-026-02371-1** (31 Jul), **d41586-026-02725-9**'s
+fifth title (28 Aug), plus the **6 Nov** column. **The cause was the broken fetcher, not the method —
+mining a DOI directly still beats searching by theme — so this is a deferred obligation, not a
+retired one.** Next index-4 turn must extract TWO.
+
+### SECTION 7 — THE AUDIT GREW TO THIRTEEN AND, FOR THE FIRST TIME, FOUR ITEMS ARE MINE
+
+New item 3: **re-test spec.md's unreachable-domain list once the fetcher works**, starting with cee.org
+and adventofcode.com. Items 2 (英文/生物 fees) and 4 (the 第3屆 簡章) remain mine; item 1 is part mine now
+that it carries the attachment request.
+
+> **FOUR OF THIRTEEN ARE MINE — the highest that count has ever been, and the direction the 21 Dec entry
+> said to watch for.** That entry asked whether the audit would drift back to all-theirs once items 2–4
+> were discharged; it has instead grown a fourth. **Still nothing blocked by either child's ability;
+> still nothing blocked by money.** Item 5 (the city) remains the one item neither I nor a message to a
+> third party can close.
+
+Advent of Code: the archive is the point since the 13th, and **"unreachable" is now the label under
+audit rather than a settled fact** — re-try, do not restate. Ethics Olympiad at **nine weeks blocked**,
+admin@ethicsolympiad.org printed as always under Rule 17.
+
+### SECTION 8 — THE PROMISE WAS KEPT RATHER THAN RE-PROMISED
+
+24 Dec broke the three-relatives family **a day early** and said in writing that today owed nothing.
+**Today went somewhere unrelated and said so.** Tonight: *can an idea be ruined by becoming popular?* —
+the move is separating a word's popularity from its usefulness via the substitution test (say the
+sentence without the word), the trap is **assuming precision is always better**, since some words are
+useful *because* loose, and the reframe is **"who benefits from the fuzziness"** rather than "is this
+word fuzzy". **Tied back to section 1 by noting that "free" fails the substitution test four ways.**
+
+> **A kept-early promise must not be re-promised for its original date.** Third consecutive success for
+> announce-the-break-in-advance; the technique is confirmed, and this is the first time it was kept
+> *early* and then honoured rather than quietly reset.
+
+### RULE 13 WATCH, CARRIED
+
+**跨越盃數學 closes 31 December — four working days.** NYBC open to 10 January: **a search today returned
+nothing about the 2027 round**, so the 18–19 Dec reading was labelled rather than restated as current.
+Both re-checked every turn until they close.
