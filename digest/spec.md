@@ -8273,3 +8273,191 @@ word fuzzy". **Tied back to section 1 by noting that "free" fails the substituti
 **跨越盃數學 closes 31 December — four working days.** NYBC open to 10 January: **a search today returned
 nothing about the 2027 round**, so the 18–19 Dec reading was labelled rather than restated as current.
 Both re-checked every turn until they close.
+
+---
+
+## 26 December 2026 — findings (day 111, even, index 5 → Booker)
+
+**Issue sent, `1a2afbc794f9c912`. Seven sections — 1,2,3,4,5,6,8. No follow-up needed.**
+**RULE 11 — TWELFTH CONSECUTIVE CLEAN RUN. FIFTEEN FOR SEVENTEEN. STILL NOT FIXED.**
+
+### THE PRE-SPLICE CHECK CAUGHT A MISSING ALTERNATING SECTION FOR THE SECOND DAY RUNNING
+
+Yesterday's new sub-rule — run the heading grep on each body **before** the splice, where the list must
+equal the expected set minus 5 — caught that **section 6 was missing entirely** from the plain-text
+body today, exactly as it caught section 7 yesterday. Marker present, section absent, body running
+4 → marker → 8.
+
+> **THE MECHANISM IS NOW CONFIRMED TWICE AND SHOULD BE TREATED AS STRUCTURAL, NOT AS TWO SLIPS.** The
+> marker is named after the section that follows the section-5 slot (`BOOKMARKER: 6 — …` on an even
+> date, `BOOKMARKER: 7 — …` on an odd one). **The marker's own text therefore makes the alternating
+> section look accounted for.** Five section-5 omissions taught this file to check after assembly;
+> **only the pre-check sees this one, and it has now paid for itself on consecutive days.**
+> Meta-rule (a) applies: **two successes is not a fix.** Reported to the family as a caught error, not
+> as a solved problem.
+
+### THE DAY'S LEAD — YESTERDAY'S RULE CAME BACK AND POINTED AT MY OWN FILE
+
+**THE 380元 I HAVE PRINTED EVERY DAY FOR 跨越盃數學 MAY BE THE 第2屆's FEE.**
+
+Today's search returned the 第2屆 簡章 again and this time the fee was legible: **第2屆 charged 380元**
+(already recorded in this file at the earliest 跨越盃 entry, from the autumn). Yesterday established
+the competition was **redesigned between editions** — renamed, extended from 國小-only to 國小/國中/高中,
+re-timed 10:00–12:00 → 09:00–11:00, moved from an August season to a December one.
+
+**The chain, and it is why this is a finding rather than a coincidence.** The 第3屆 table built 18–19 Dec
+has three relevant rows:
+
+| Row | Status |
+|---|---|
+| 參賽資格 | **"NOT READ"** — in my own words, in the table |
+| 組別 | **CORRECTED 20 DEC** — value had been copied from the sibling 國文跨越盃 |
+| 報名費 | **380元** — identical to the previous edition's fee |
+
+> **ONE ROW PROVEN INHERITED FROM THE WRONG DOCUMENT, ONE ROW ADMITTING IT WAS NEVER READ — SO THE
+> THIRD ROW'S AGREEMENT WITH A 2025 DOCUMENT IS NOT CORROBORATION.** Third instance of the same
+> pattern in one table. The fee is **not withdrawn and not called wrong** — it is reclassified to
+> *located, repeated, never independently confirmed for the edition being entered*, the same category
+> as the 英文 and 生物 fees. **Three of four of this operator's fees are now in that class, not two.**
+> **The price was removed from section 5's summary line and given only with its provenance attached.**
+
+**AND THE GENERALISATION, WHICH IS THE PART WORTH KEEPING:** nothing was lost, because this file has
+carried *"do not pay the 380元 until somebody reads the 參賽資格 clause"* since mid-December — **an
+instruction written about ELIGIBILITY, which had nothing to do with the fee, and which protected the
+fee question anyway.**
+
+> **AN INSTRUCTION THAT STOPS AN IRREVERSIBLE ACTION FOR ONE GOOD REASON WILL OFTEN STOP IT FOR A
+> REASON NOBODY HAD THOUGHT OF YET. WRITE THE STOP, NOT ONLY THE REASON FOR IT.** First time this file
+> has caught one of its own stops doing unplanned work.
+
+**CANDIDATE GATE NOT ASSERTED, as a demonstration of the same lesson:** the 第2屆 簡章 states the
+competition required **電腦與基本打字能力**. If it carries into the 第3屆 that is a **gate type 5** (on the
+tool and the skill, appearing in no eligibility section) and material for an 11-year-old sitting a
+two-hour paper. **But it is a 第2屆 sentence, so it was printed as a question to ask, not a condition
+that applies.** The call is now four questions plus the attachment request.
+
+### RULE 20 FIRED ON ITS FIRST DAY IN FORCE, AND CHANGED THE ANSWER
+
+Control test run **before** trusting any reachability claim, per yesterday's new rule. `example.com`
+fails again; `thebookerprizes.com` fails identically. **So the fetcher has now been down two
+consecutive days — not a one-day outage**, and today's failures are again evidence about the fetcher.
+
+> **CONSEQUENCE FOR THE AUDIT, AND IT IS A REAL BLOCK RATHER THAN A DELAY: audit item 3 (re-test the
+> unreachable-domain list) CANNOT BE STARTED AT ALL while the fetcher is down.** Section 2 therefore
+> stopped describing cee.org as "blocked by a dead domain" and started describing it as **"blocked by
+> a dead domain that has not been retested, and cannot be today"** — which is the honest status and a
+> different one. **Rule 20 is doing exactly what it was written for on day one.**
+
+### SECTION 4 — WITHHOLDING FOR THE SECOND CONSECUTIVE DAY, AND A NEW SOURCE DISTINCTION
+
+**_Helen of Nowhere_, Makenna Goodman, Fitzcarraldo 2026, 2026 Booker longlist.** Full entry in the
+ledger. **Index 5 is down to ONE title: _All Them Dogs_** — *The Renovation*, which the trigger prompt
+still lists as available, is an entry's own title on **20 Dec**.
+
+**WITHHELD:** an apparent judges' citation ("philosophically, politically, and spiritually
+adventurous"). A judges' citation is the one listing-adjacent praise this file counts, so a third
+search went back for it; **it could not be corroborated**, and the Booker's own site could not be
+opened. **Not used.** Also withheld: an unreconstructable longlist-announcement fragment about the
+four-character form (the form itself is corroborated elsewhere and was stated; the phrasing was not
+quoted).
+
+> **TWO CONSECUTIVE DAYS IN WHICH THE DETAIL THAT WOULD MOST HAVE STRENGTHENED SECTION 4 IS THE ONE
+> THAT FAILED CHECKING** (yesterday: the HBS-list snippet). Reported to the family in those terms, as
+> the rule working *and* as a warning about how often the best-sounding line is the single-sourced one.
+
+**NEW STANDING DISTINCTION — A HEADLINE IS NOT A REVIEW.** Of the four press items found, **three are
+headlines and no review body was read**: Guardian (Jo Hamya) *"a perfect fairytale for our times"*;
+The Times *"This truly feral story marks the return of the weird novel"*; Irish Times *"Too clever by
+half"*. Only the Irish Times' body sentence — *extremely smart and, dare I admit it, a little dull* —
+carries a hedge and a first person, so only it reads as the reviewer's own.
+
+> **A HEADLINE IS WRITTEN BY A SUB-EDITOR, NOT THE REVIEWER, AND ITS JOB IS TO BE QUOTABLE — WHICH IS
+> EXACTLY THE PROPERTY THIS FILE DISTRUSTS IN A BLURB. A HEADLINE IS EVIDENCE THAT A REVIEW EXISTS AND
+> WEAK EVIDENCE ABOUT WHAT IT SAYS.** Sits alongside the publisher-blurb rule and the judges'-citation
+> exception as a third tier of source. Consequence printed: *the only genuine critical judgement
+> available today was the negative one, and the positives were packaging.*
+
+**SPLIT TAXONOMY — FOURTH DISTINCT AXIS, LOGGED AS ONE INSTANCE AND NOT A RULE.** Reading rule (b)
+predicts that a 140pp four-character novel draws praise and blame in identical words *about omission*.
+**It does not.** The dissent grants the intelligence and objects to the *effect*: "too clever by half"
+and "philosophically adventurous" are the same observation valued oppositely. **The dispute is whether
+intellectual ambition is itself an achievement — not what was left out.** (Prior axes: 14 Dec
+omission/identical-words; 21 Dec agreed-contents/strained-method; 22 Dec agreed-quality/disputed-genre.)
+
+**NO for the 11-year-old, and the reason is NOT length** — 140pp is two sittings. Adult premise, no
+narrator to lean on, and the pleasure (watching people not say things) needs a reader who already knows
+what the unsaid things are. **Elder child yes, with an instruction.**
+
+### SECTION 6 — NYBC, AND A STRUCTURAL FINDING ABOUT THE DEADLINE BOARD ITSELF
+
+**新年數鳥嘉年華 / Taiwan New Year Bird Count — https://nybc.tw/ · 報名 https://nybc.tw/join/join**
+Running **since 2014**, by the local 鳥會 jointly with the **生物多樣性研究所**; surveys **fixed 樣區** on the
+same routes every winter into a **long-term national dataset**. Qualifies as real collaboration: shared
+dataset, protocol-dependent, no participant could produce the result alone.
+
+**CONTACT (Rule 17): 02-2556-2012 分機14 · nybc@bird.org.tw** — a landline and a mailbox, which is
+more than most items in this file manage.
+
+**THREE ROUTES, and two of them are new kinds of thing for this file:**
+- **學生挑戰隊** — a student-team category. **Conditions NOT READ and explicitly not asserted**; it is
+  question one on the call. *A named student category that does not obviously route through a school is
+  precisely what this household keeps failing to find.*
+- **鳥老大** — the person who adopts a 樣區 and is answerable for its count. **SECOND TYPE-8 ITEM EVER
+  FOUND** (after the City Nature Challenge), and **unlike the CNC it is open NOW.** A parent who takes a
+  plot creates a thing the children belong to with no institution's permission. **Look for more.**
+- **鳥鄉民** — the ordinary volunteer counter.
+
+**DATED EVENT:** 觀霧新年數鳥嘉年華, **林業及自然保育署新竹分署**, **31 Dec 2026 – 1 Jan 2027**, four 梯次 of 15,
+60 places; 樣區 surveyed on four fixed routes each New Year since 2025 (third year); 鳥老大 **陳柏璋**
+(co-founder, 森之形自然教育團隊), assisted by **王正安**. Enquiries 森之形 **0963-511973**, 平日 09:00–17:00.
+**Gate: 未成年人須有家長同行 — minors accompanied by a parent. Type 2, route written into the sentence.**
+**Caveat printed: registration reportedly opened 08:00 on "the 25th" in month-old coverage — i.e. 25
+NOVEMBER — so with 60 places it may be full. Check before planning.**
+
+> **RULE 6 REFINED, AND THIS IS A DISTINCTION THIS FILE HAD NOT DRAWN: 0963 is a mobile prefix exactly
+> like TRPEC's 0911, AND THE TWO SIGNALS ARE NOT THE SAME.** TRPEC's mobile *is* the organisation's only
+> published contact point, for a competition taking a fee and a child's name. The 觀霧 mobile belongs to
+> a **contracted education team under a named, reachable government agency**. **A MOBILE BEHIND AN
+> ACCOUNTABLE INSTITUTION IS A CONTRACTOR'S NUMBER; A MOBILE THAT IS THE WHOLE OF AN ORGANISATION'S
+> PUBLIC FACE IS A DIFFERENT FACT. Report the proportion, not the prefix.**
+
+**AND THE STRUCTURAL FINDING, WHICH IS THE MORE IMPORTANT HALF OF THIS SECTION.** NYBC has sat on the
+deadline board **since 18 December, in every issue**, and **had never once been an item in this
+section**. On 24 Dec this section wrote up **Postcrossing** — a project in Portugal — while a live
+national citizen-science survey with two weeks left sat higher up the same email.
+
+> **THAT IS THE AMC 8 MECHANISM, CAUGHT ON A DIFFERENT SECTION.** The trigger prompt's own diagnosis of
+> the five section-5 failures is that the AMC 8 kept being promoted into the board because it genuinely
+> was the most time-sensitive item, *and once it appeared there the section read as already covered.*
+> **Second victim, and this time the item was not even urgent enough to be promoted — just dated enough
+> to be listed.** **A BOARD ENTRY IS A REMINDER THAT SOMETHING EXISTS, NOT EVIDENCE THAT IT HAS BEEN
+> EXAMINED.** Rule 3 prevents a deadline being *lost*; it does nothing to stop it being *unexamined*,
+> and may actively conceal that. **Standing check: on each even/odd date, before choosing the
+> section's item, read the board and ask which of its lines belong to THIS section and have never been
+> written up.**
+
+**Rule 13 handled:** today's search confirms the **2027 edition is live and taking registrations**; it
+did **not** re-read the closing date, so the board line now reads *"open now, end date to be
+re-confirmed"* rather than repeating the unverified "to 10 January".
+
+### SECTION 5 — THREE WORKING DAYS, RECOUNTED FROM THE DATE
+
+26 Dec is a **Saturday** and TRPEC's line is 週一至週五, **so no call today or tomorrow.** Weekdays left:
+28, 29, 30, 31; minus the deadline day = **THREE (Mon 28, Tue 29, Wed 30)**. Recomputed with
+`date -u -d`, not carried forward — the 24 Dec error. **The mailbox was recommended over the phone this
+weekend**, because an email sent on Saturday waits for Monday's opening instead of competing with
+Monday's calls.
+
+### SECTION 8 — DECLARED A COUSIN, FAMILY COUNT 1 OF 3
+
+*Can something be too clever?* — same shape as yesterday's *can an idea be ruined by becoming popular?*
+(**a property that sounds like a virtue behaving like a fault**), so **declared the first of a new
+family rather than a fresh start; two more allowed before the break.** Move: separate a quality from its
+effect, and ask what the cleverness was *for*. Trap: *"too clever" sounds like a judgement while being a
+report of an experience* — and the opposite trap, assuming difficulty proves depth. Test: **could this
+have been done more simply without losing anything?**
+
+### CARRIED
+
+Section 2's city question **unanswered, fourth day**. Index 5 down to one title. The 觀霧 event and the
+跨越盃 close are the only dated items before 11 February.
