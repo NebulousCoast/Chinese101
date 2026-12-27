@@ -8461,3 +8461,155 @@ have been done more simply without losing anything?**
 
 Section 2's city question **unanswered, fourth day**. Index 5 down to one title. The 觀霧 event and the
 跨越盃 close are the only dated items before 11 February.
+
+---
+
+## 27 December 2026 — findings (day 112, odd, index 0 → GatesNotes)
+
+**Issue sent, `1a2b4e26c0a11997`. Seven sections — 1,2,3,4,5,7,8. No follow-up needed.**
+**RULE 11 — THIRTEENTH CONSECUTIVE CLEAN RUN. SIXTEEN FOR EIGHTEEN. STILL NOT FIXED.**
+
+### THE PRE-SPLICE CHECK CAUGHT A MISSING ALTERNATING SECTION FOR THE THIRD CONSECUTIVE DAY
+
+Section 7 absent from the plain-text body; marker present; body running 4 → marker → 8. Same as
+section 6 on the 26th and section 7 on the 25th. **Three for three.**
+
+> **AND THE THING WORTH RECORDING IS THAT I KNEW.** The defect was written into this file on the 25th
+> and again on the 26th, with its mechanism named (the marker is titled after the section that
+> follows the section-5 slot, so the marker's own text makes that section look accounted for). **I
+> wrote the warning twice and fell into it a third time anyway.** *Knowing about a trap does not stop
+> you falling into it; only the check does.* That is the whole argument for mechanical checks over
+> remembered cautions, and it is now evidenced rather than asserted.
+
+### THE DAY'S LEAD — YESTERDAY'S LEAD WITHDRAWN, AND THE CAUSE WAS MY OWN QUERY
+
+**報名費 NT$380 IS CONFIRMED FOR THE 第3屆.** Stated on the official registration page and repeated
+independently across ~a dozen school 轉知 notices for this edition. **Yesterday's doubt is resolved in
+favour of the original figure; the price is back in section 5's summary line.**
+
+**Yesterday's reasoning was sound and its conclusion was too cautious** — which is the second instance
+of the 20–21 Dec generalisation: *a provenance doubt is a flag that a fact has not been checked, not a
+claim that it is wrong, and most badly-sourced claims turn out right.*
+
+**THE SEARCH-TECHNIQUE FINDING, AND IT IS THE REAL CONTENT OF THE DAY.** Today's query was the **exact
+official name in quotation marks** — `"2027第3屆跨越盃全國數學能力競賽"` — and returned this edition's
+documents at once. Every earlier query (19–26 Dec) used loose terms: 跨越盃 / 數學能力競賽 / 2027 / 報名.
+
+> **STANDING RULE 21 (new): WHEN AN EVENT HAS BEEN RENAMED BETWEEN EDITIONS, SEARCH THE EXACT CURRENT
+> NAME IN QUOTES. A LOOSE QUERY MATCHES BOTH EDITIONS AND THE OLDER ONE WINS, BECAUSE IT HAS HAD AN
+> EXTRA YEAR TO ACCUMULATE INBOUND LINKS.** The 第2屆 was 全國**國小**數學能力競賽; dropping 國小 made the
+> partial name closer to the *old* title than the new one. **Nine days lost to this.**
+>
+> **AND THE SELF-INFLICTED HALF, REPORTED AS THE LEAD RATHER THAN BURIED:** yesterday's email said the
+> index is full of the previous edition and that *"there is a reason to believe searching cannot open
+> it."* **That inferred a property of the index from the behaviour of my own queries** — the exact
+> inversion of the Rule 10 extension (*a weak search is evidence about the search, not about the
+> resource*). **I wrote the opposite of a standing rule of this file, in a paragraph that read as
+> diligence.** Said in those words to the family.
+
+### SECTION 5 — THE CLAUSE, AFTER NINE DAYS, AND IT CHANGES THE QUESTION
+
+**參賽對象：1.國小組（全年級）2.國中組（全年級）3.高中組（含普通高中、綜合高中、技術型高中、學測重考生）**
+
+**THE STRUCTURAL READING, WHICH IS NEW AND IS THE MOST USEFUL THING IN THE ISSUE.** This file has been
+treating one clause where there are **two sentences doing different jobs**:
+
+| Sentence | Job | Wording |
+|---|---|---|
+| 參賽對象 | **which groups exist** | by school level and year — **no 在學 anywhere in it** |
+| the permissive line | **who may register** | 在學學生，以及高中畢業之學測重考生，均可依規定報名 |
+
+> **SO THE QUESTION TURNS FROM "WILL YOU MAKE AN EXCEPTION FOR US" INTO "WHICH 組 DOES OUR CHILD
+> ENTER".** 國小組（全年級）is a band defined by year of schooling, which a 非學校型態實驗教育 student in
+> the equivalent year arguably simply *is*. **Same move as section 2's 教育部 precedent: you do not ask
+> for a dispensation, you ask to be slotted.** A person who must answer "which group" is in a weaker
+> position to refuse than one asked "may we have an exception".
+>
+> **COUNTERWEIGHT KEPT:** the permissive sentence names **one** non-enrolled category (學測重考生), so
+> the absence of a second remains evidence rather than silence. **Still gate type 7, still needs the
+> call** — but the family now has the organiser's own wording to quote.
+
+**ALSO NEWLY CONFIRMED FROM 第3屆 SOURCES:** 報名 即日起至 115年12月31日(四) · 競賽 116年1月10日(日)
+09:00–11:00, 國小組 to 10:30 · 報名方式 本競賽採線上方式辦理，由學生個人網路報名，不需由學校統一辦理報名作業 ·
+**線上監考：考生需備有攝影機與穩定網路** · **報名資格不得轉讓，參賽考生必須與報名者一致**.
+
+**WITHDRAWN: yesterday's 打字能力 question.** The 第2屆 required 電腦與基本打字能力; the 第3屆 sources name a
+**camera and a stable connection** and do not mention typing. **It was printed as a thing to ask, not a
+thing that applies — which is the only reason it could be retired cleanly rather than corrected.**
+
+**CONFLICT REPORTED NOT RESOLVED:** official page gives **國小組（全年級）as ONE group**; school notices
+and this file (since 20 Dec) say 低/中/高年級組. Prefer the organisation's own page; the form will show
+the truth; added to the call as a one-liner.
+
+**COUNTERWEIGHT TO RULE 6 STRENGTHENED (not withdrawn):** ~a dozen schools across at least eight
+counties carry this competition under their own letterheads — real institutional uptake. The mobile
+prefix and vendor mail domain still stand and are still printed.
+
+### RULE 20 — THIRD CONSECUTIVE DAY, AND THE COST IS NAMED
+
+Control run first: `example.com` fails, as do gatesnotes.com and trpec.com.tw. **Three days.**
+Everything today came through the search index — *which is why today's breakthrough happened at all:
+search works, fetching does not.*
+
+> **Audit item 3 is the only item on the list blocked by a TOOL rather than by a question, and it
+> cannot be STARTED rather than merely being slow.** Section 2 and section 7(B) both now describe
+> cee.org and adventofcode.com as **unexamined** — "not known blocked and not known fine" — rather
+> than as blocked. **Third day of not being able to begin.**
+
+### SECTION 4 — THE SOURCE LADDER GAINS ITS THIRD RUNG, AND A TWO-REMOVES CLAIM RESOLVES
+
+**_The Body: A Guide for Occupants_, Bryson, Doubleday 2019.** Full entry in the ledger.
+
+> **THE LADDER NOW READS: review body text > headline (26 Dec) > a reader's report of a review
+> (today).** A Goodreads reader reported a **New York Times** review by Abigail Zuger finding several
+> errors. Chased it: **Zuger is a physician and longtime NYT contributor, and the locatable review by
+> her on this book is UNDARK's**, republished by Salon Dec 2019. **The report had the critic right and
+> the outlet wrong.**
+>
+> **THAT IS MORE MISLEADING THAN BEING SIMPLY WRONG, BECAUSE THE CHECKABLE HALF CHECKS OUT.** A name
+> that verifies lends credit to an attribution that does not. **The criticism was cited from Undark,
+> where it can be seen, and the NYT attribution was not repeated.**
+
+**Reception: good, dissent on two axes IN TENSION** — accuracy (Undark "peppered with little errors" vs
+Book Marks' reviewer finding only two) and voice (NPR: missing his characteristic wit). **Logged as one
+instance, not a rule: WHEN ONE CRITIC OBJECTS TO A BOOK'S METHOD AND ANOTHER OBJECTS TO ITS ABSENCE, AT
+LEAST ONE IS DESCRIBING THEIR OWN EXPECTATION.** Breadth and verification trade off at a fixed amount of
+checking, so the accuracy complaint and the method description may be one fact twice. **Surviving
+question: were the errors load-bearing. Evidence: small and few.**
+
+> **FOURTH MEMBER OF THE AGE-PORTABLE SHAPE FAMILY** (letters 24 Dec, excerpts 25 Dec, the standing
+> question-and-answer note, organ-by-organ chapters today). **The 25 Dec entry said to watch for the
+> fourth; here it is.** The shape is *short independent units, each finishable at a sitting, nothing
+> depending on the previous forty pages.*
+>
+> **AND THE 11 DEC PRACTICE APPLIED AT FULL STRENGTH:** the accuracy criticism is **the reason to hand
+> the book over, not to withhold it.** Give it to the child, say reviewers found small errors, ask them
+> to find ONE and say whether anything depended on it. **Became section 8 and a new section 7(B)
+> exercise that needs no account, platform or internet** — the first such item in that part.
+
+### SECTION 7 — AUDIT AT THIRTEEN; ONE ITEM HALF-DISCHARGED, ONE NEW, ONE WITHDRAWN
+
+Item 2 **down from three fees to two**. Item 4 (**the 簡章**) **partially discharged** — clause, fee,
+dates, registration method and invigilation requirements in hand; PDF still unread. Item 6 **new**
+(國小組 one group or three). Four of thirteen are mine, same count as yesterday with different contents.
+
+> **A SMALL PRACTICE CHANGE WORTH KEEPING: GIVE A "BLOCKED FOR N WEEKS" COUNT ITS ANCHOR DATE.** The
+> Ethics Olympiad is now written as **"blocked since 27 October 2026"** rather than "nine weeks
+> blocked". *A week-count is a number I can inflate by a week every few days without noticing; an
+> anchor date is checkable by the reader.* Applies to every duration claim in this file.
+
+### SECTION 8 — FAMILY CLOSED AT TWO, BY CHOICE, ANNOUNCED
+
+The 25th and 26th were both *a virtue behaving like a fault*. **A third was available and today's book
+offered something better, so the run was ended at two and said to be ended at two.** Tonight: *if a book
+is mostly right, how should you use it?* — calibration instead of a verdict (**"reliable for WHAT, and
+wrong in WHICH DIRECTION"**), the trap being **the one-mistake rule**, *which feels rigorous and is
+mostly a way of avoiding work*, and its mirror of waving errors away; **both replace a judgement with a
+policy**, and the test between them is whether the error was **load-bearing**.
+
+### CARRIED
+
+Section 2's city question **unanswered, fifth day**. Index 0 has **three** picks left. 跨越盃 closes
+**Thursday 31 Dec — three working days (Mon 28, Tue 29, Wed 30)**, recomputed from the date; the count
+held at three because a weekend is precisely when it legitimately does not move. The 觀霧 event
+(31 Dec–1 Jan) stays on the board on odd dates under Rule 3.
