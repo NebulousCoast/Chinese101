@@ -8613,3 +8613,68 @@ Section 2's city question **unanswered, fifth day**. Index 0 has **three** picks
 **Thursday 31 Dec — three working days (Mon 28, Tue 29, Wed 30)**, recomputed from the date; the count
 held at three because a weekend is precisely when it legitimately does not move. The 觀霧 event
 (31 Dec–1 Jan) stays on the board on odd dates under Rule 3.
+
+---
+
+## 2026-12-28 (Monday, EVEN — sections 1,2,3,4,5,6,8; index 1 → NYT 100 Best)
+
+Sent 1a2ba0a7b756cec7. Book: **The Corrections** — Jonathan Franzen. Ledger 107 → 108, confirmed with the de-dup query itself, not with a read of the appended line.
+
+### LEAD CORRECTION — "nothing expires until 11 February" was wrong on three consecutive days, and the deadline board in those same three emails said so
+
+The 25th, 26th and 27th all said in prose that nothing in this file expires between the 跨越盃 close on 31 December and 11 February — "six weeks", offered as a reason to treat the period as empty. **All three of those emails printed, on their own deadline boards, "January 2027 — City Nature Challenge City Information form."** The prose and the board contradicted each other inside a single document, three times, and nobody noticed because nobody compared them.
+
+**THE MECHANISM, AND IT IS THE GENERALISABLE PART.** The City Information form is not a deadline on an application the family has decided to make. It is the first of two forms a **local organiser** files to enter a city into the challenge, and no Taiwanese city was found listed. **So it only becomes a deadline if the family decides to be that organiser — IT IS CONDITIONAL ON A DECISION RATHER THAN ON AN APPLICATION.** That is exactly why it read as not-really-a-deadline while sitting on a list of deadlines.
+
+**NEW STANDING RULE (22): A DEADLINE THAT DEPENDS ON A DECISION IS STILL A DEADLINE, AND IT IS THE KIND MOST LIKELY TO BE DESCRIBED AS NOTHING.** Any claim of the form "nothing expires until X" must be checked against the deadline board of the same email, line by line, before it is written. The board is the file's own index of expiries; prose that contradicts it is wrong by construction.
+
+This is the second rung of the 26 Dec finding (*a board entry is a reminder that something exists, not evidence it has been examined*). Today is worse than unexamined: **the board entry was contradicted by prose four inches below it.**
+
+**AND THE SAME WRONG CLAIM WAS SITTING IN TODAY'S SECTION 5, IN THE DRAFT, AFTER THE LEAD CORRECTING IT HAD ALREADY BEEN WRITTEN.** Section 5's closing paragraph read "AFTER THURSDAY, NOTHING IN THIS FILE EXPIRES UNTIL 11 FEBRUARY" — the exact sentence the lead retracts — and it was caught only because the section-5 file was re-read before the HTML was built. **A correction written in the lead does not propagate to the body on its own; the retracted sentence must be grepped for across every file in the issue.** Added to the pre-send sequence: after writing a correction, search both bodies and every component file for the retracted wording.
+
+### Second correction — Rule 21 reported as a fix after a single success (hedged the same day it was due to be tested)
+
+27 Dec's lead said that quoting the exact current name in full was what broke nine days of failed searching for the 跨越盃. **Today's query quoted the exact full name — "2027第3屆跨越盃全國數學能力競賽" — and returned the 第2屆 anyway.** The difference is the companion terms: yesterday's working query paired the name with **eligibility** words (參賽資格, 在學學生, 實驗教育); today's paired it with **document** words (簡章, 繳費, 12月31日). The previous edition is the one with PDFs sitting on school servers, so document words pull the search back toward it.
+
+**RULE 21 IS NOW: quote the exact current name AND pair it with words that appear in an ANNOUNCEMENT rather than in a prospectus** — eligibility phrases, 轉知, the issuing unit. Marked provisional. One success and one failure is not a fix; the file's own meta-rule (a) — *do not report a process fix as working after one success* — was violated by yesterday's email, and this is the correction. **Nothing factual in yesterday's issue is affected:** the 380元, the dates, the registration method and the 參賽對象 clause came from the competition's own registration page plus roughly a dozen school notices, and they stand.
+
+**A SECOND OBSERVATION ABOUT RULE INDUCTION, after the 28 Dec scholar finding that a rule induced from one instance had its incidental location written into its body.** Rule 21 as written yesterday named the *name* as the active ingredient because the name was what had changed between the failing and succeeding queries. **The companion terms changed too and were not noticed, because they were not the thing being tested.** A one-instance rule records the variable the author was attending to, not necessarily the one that did the work.
+
+### Pre-splice heading check — fourth consecutive catch, this time section 6
+
+Plain-text pre-splice list came back **1, 2, 3, 4, 6, 8 with section 6 missing** — caught, `section6-2026-12-28.txt` written and spliced. 25 Dec section 7 missing, 26 Dec section 6, 27 Dec section 7, 28 Dec section 6. **Four consecutive days.** The mechanism is unchanged and has now been written down three times: the marker is named after the section that *follows* the section-5 slot, so the marker's own text makes that section look accounted for.
+
+**A NEW FAILURE OF THE SPLICE SCRIPT ITSELF, worth recording because it is the first.** The splice asserted `b.count("6 — INTERNATIONAL COLLABORATION") == 1` after appending that heading along with section 5 — and failed, correctly, because section 6 had *already* been spliced in during the pre-splice repair. **The assertion caught a stale assumption in the script, not a defect in the document.** The fix was to replace the marker with section 5 alone. *An assertion that fails because the world moved on since the script was written is the assertion doing its job.*
+
+### Rule 11 heading check — fourteen consecutive clean runs (15–28 Dec); seventeen of nineteen. NOT CALLED FIXED.
+
+Plain text: lines 49, 64, 77, 88, 113, 158, 187 → 1, 2, 3, 4, 5, 6, 8. HTML: 1, 2, 3, 4, 5, 6, 8. Seven in each, counted separately, read with `awk` on the plain text (never a bracket grep — see the multibyte hazard).
+
+**URL-set comparison run as well** (Rule 8: every resource carries a link in both bodies). 23 HTML links, 24 text; the single asymmetry was `nybc@bird.org.tw` present as plain text in the HTML but not hyperlinked. Linked both occurrences. **Nothing was present in one body and absent from the other** — a better result than the scholar digest's 28 Dec run, which found seven HTML-only links.
+
+### Section 4 — the rank conflict, and why it cost nothing
+
+See the ledger entry. The short form: two secondary transcriptions of the NYT hundred disagree with each other *and* both disagree with this file's own records in two places. **Because Rule 16 keys on the title's dated line and not on rank, the conflict never touched de-duplication.** Recorded as **THE NUMBERING IS DECORATION, THE TITLE IS THE KEY.** Generalised: *a derived ordering can be wrong without corrupting a record keyed on the thing itself rather than on its position in somebody's list.* This is the first time a book-slot conflict has been reportable as a vindication of the keying choice rather than as a hazard.
+
+Also: the Dubus III objection is the strongest reception material in a fortnight **because the objection and the book are about the same thing** — the novel's subject is people whose taste they believe places them somewhere, and the author then objected to a sticker that would place him somewhere. A dissent about an author's stance is normally discounted here; this one was reported at full strength for that reason.
+
+### Section 6 — Great Backyard Bird Count, new, and the cleanest item this section has had
+
+**12–15 February 2027**, thirtieth annual, Cornell Lab of Ornithology + Audubon + Birds Canada, worldwide, minimum fifteen minutes on any one of the four days. birdcount.org, plus Audubon, Birds Canada and All About Birds pages, all from today's search results.
+
+**It is the first section-6 item that is worldwide, dated AND institution-free.** Against the nine-type gate taxonomy: **type 7 (enrolment) absent** — the characteristic obstacle for this household; **type 8 (a local organiser must volunteer) absent**, which is exactly where the City Nature Challenge bites; **type 5 (tool requirement) absent**, which is where the asteroid search bites. Not residence- or nationality-filtered.
+
+**The one gate raised and explicitly NOT asserted:** submissions normally go through eBird or Merlin, and this file records eBird gating **media uploads** at 18 (type 4, a gate on part of the activity). **Whether a child under 13 may hold the account that files a checklist is NOT established.** Same shape as Zooniverse and Scratch: *where a platform splits doing from recording, the gate lands on recording.* Six weeks to ask, which is the reason to surface it in December rather than in February.
+
+Paired with NYBC as a deliberate sequence — the Taiwanese survey first, as practice, because it is in Chinese, nearby, and has a landline that answers.
+
+### Fetcher — fifth consecutive day down
+
+Rule 20 control test run **first**, before any conclusion: `example.com` and `guides.library.upenn.edu` both fail with the same error as every "blocked" domain. Blocked since 27 October by that anchor date for the long-standing list; the current outage is five days old. **The unreachable-domain audit still cannot begin** — blocked by a tool, not by a question.
+
+### Owed into the 29th
+
+- 跨越盃: three working days left (29, 30 and today spent). Rule 13 watch continues to Thursday.
+- The 教育局 city question, now in its seventh day. Triage says it still ranks below the 跨越盃 call while that one has a deadline.
+- eBird's under-13 account question, for February.
+- The City Nature Challenge City Information form — what it actually asks for, and when in January. **Now a live January item rather than an empty month.**
