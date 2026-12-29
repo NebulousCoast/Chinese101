@@ -8678,3 +8678,85 @@ Rule 20 control test run **first**, before any conclusion: `example.com` and `gu
 - The 教育局 city question, now in its seventh day. Triage says it still ranks below the 跨越盃 call while that one has a deadline.
 - eBird's under-13 account question, for February.
 - The City Nature Challenge City Information form — what it actually asks for, and when in January. **Now a live January item rather than an empty month.**
+
+---
+
+## 2026-12-29 (Tuesday, ODD — sections 1,2,3,4,5,7,8; index 2 → Le Monde)
+
+Sent 1a2bf31c57ce2b0b. Book: **Alcools** — Guillaume Apollinaire. Ledger 108 → 109, confirmed with the de-dup query itself.
+
+### THE LEAD: THERE IS NO FETCHER OUTAGE AND THERE NEVER WAS. THE NETWORK ALLOW-LIST HOLDS EXACTLY ONE HOST.
+
+Six issues (24–29 Dec) described "the page fetcher is down", counted the days, and parked the unreachable-domain audit on the grounds that it could not begin until the fetcher recovered. **All of that was a wrong diagnosis of a correct observation.**
+
+Today's control test produced **two** errors from two tools instead of one:
+- fetcher: `getaddrinfo ENOTFOUND example.com` — what it has always said;
+- direct request: `connect_rejected, HTTP 403 (this session's network settings don't allow this host)`.
+
+The environment is **`Default` ("Default - trusted network access"), personal, `network.type: limited`, `allowed_hosts: ["reurl.cc"]`** — with `allow_mcp_servers` and `allow_package_managers` true. **ONE HOST.** Every domain this file has ever called blocked is refused for that one reason.
+
+**CONSEQUENCES, ALL RECORDED AS STANDING:**
+
+1. **The "blocked primary-source domains" list and the "fetcher outage" were never two phenomena.** The blocked list is not a blocklist; it is a *sample of the universe of hosts*, every one of which is refused. Stop maintaining them as separate facts.
+2. **The audit owed since 24 December is ANSWERED, NOT BLOCKED.** There is nothing to re-test. Every domain on the list is unreachable and so is every domain off it. **CLOSED** — remove it from the owed list.
+3. **NEW STANDING RULE (23), and it amends Rule 20 rather than replacing it.** Rule 20 (test a control host before calling a domain blocked) was right and caught a real error. What was wrong was the inference drawn from the control's failure. **A CONTROL TELLS YOU THE FAILURE IS NOT SPECIFIC TO THE TARGET. IT DOES NOT TELL YOU THE CAUSE.** From "example.com fails too" I concluded *the fetcher is broken*; the available conclusion was *no host is reachable*, a different claim with a different remedy. **When a control fails, read the proxy's own error text before naming a cause** — the second tool said in plain words what the first never did.
+4. **A transient framing is a prediction.** "Fifth consecutive day" told the family to expect a sixth-day recovery. **Never attach a day-count to a failure whose cause has not been established**, because a count implies a trend and a trend implies an end.
+5. **Said explicitly to the family, because the opposite reading would alarm them:** nothing is wrong with the household's internet. The restriction is on this container only; every link printed in the digest works in their browser.
+6. **Remedy recorded:** cloud environment menu → Edit → Network access; either a broader level or specific hosts under Allowed domains with "Allow package managers" left ticked. https://code.claude.com/docs/en/cloud-environments#network-access
+7. **NOT CHANGED, AND DELIBERATELY SO.** This was an unattended 00:09 UTC scheduled run, the standing instruction is to work autonomously without stopping to ask, and an approval card fired into an empty room blocks rather than helps. The environment is the user's **personal default**, so widening it affects all their sessions, not just the digest — that is their decision with information in front of them. Reported in the email with the exact remedy and an offer to propose a minimal host list (trpec.com.tw, 99cef.org.tw) on request. **If they ask, propose it; do not pre-empt it.**
+
+### Second correction: Rule 16 caught TWO stale "unused" labels at once
+
+The trigger prompt lists three unused index-2 titles: #14 Le Nom de la rose, #16 Paroles, #17 Alcools. **The ledger has Le Nom de la rose at 17 Dec and Paroles at 23 Dec**, both as entries' own titles, both presented on the day as that day's find. Only #17 was actually available. Caught **before anything was written**, which is the rule's whole design.
+
+**Second catch this month, and the first to catch two at once.** Nothing new in the mechanism — a derived list going stale on schedule — but note the uncomfortable part, now written down: **the stale list lives in the standing instructions themselves**, so it will go stale again and the only defence is to never believe it.
+
+**RULE 14 ENUMERATION FOR INDEX 2, since it is now out of named unused titles.** What was checked: the file holds Le Monde ranks **#1–#18 only**. #13–#18 came from a dated fr-academic mirror of the French Wikipedia article. **No rank beyond #18 has ever been obtained here.** So index 2 is not "exhausted" — it is **out of rank data**, which is a different problem with a different fix: the next index-2 turn needs new rank sourcing, not a new title from a known list. Recorded with its scope, as Rule 14 requires.
+
+### Rule 21 is WITHDRAWN, not revised a third time
+
+27 Dec: eligibility words → the 第3屆's own pages (one success). 28 Dec: document words → 第2屆, and the rule was revised to blame the companion terms and prescribe *announcement* words. **29 Dec, first test of that revision: 轉知 + 參賽資格 → 第2屆. A fourth shape (exact name + this edition's exam date + 國小組 + organising body) → 第2屆 too.**
+
+**Four query shapes; the 27 December success has not been reproduced once.** The honest position is not a third mechanism: **I cannot attribute that success to any property of the query.** Revising a rule twice in two days on one data point each is meta-rule (a) violated twice over. Rule 21 is withdrawn as a method claim.
+
+**Careful about what is NOT being claimed:** that the 第3屆's documents are absent from the index. That would be the 26 Dec inversion (inferring a property of the index from my own queries' behaviour). The claim is only about my attempts. **The 27 Dec FACTS stand on their own provenance** — registration page plus ~a dozen school notices, read that day.
+
+**A further note on rule induction, extending 28 Dec's:** yesterday's revision blamed the companion terms because they were the variable I noticed changing. Today's failure used the prescribed companion terms. **A rule induced from one instance records the variable its author was attending to, and a revision induced from one more instance does the same thing again.**
+
+### Section 5 — two new items for the call, both from the sibling edition and both labelled as such
+
+- **TYPING, a sixth question.** Two independent search results describe the **第2屆 (2025)** as 採Google表單作答, two hours, requiring **電腦與基本打字能力**. This file has never recorded a typing requirement; what it has for the 第3屆 is 線上監考 with camera, which is invigilation and says nothing about answer entry. **Gate type 5 (on the tool), and the kind of thing discovered at 09:05 on exam day.** Labelled in capitals as the 第2屆's description.
+- **BAND STRUCTURE, a conflict reported not picked.** Both searches say the 第2屆 had **three bands (低/中/高年級)** across 國小一至六年級. This file has the 第3屆's own 參賽對象 as **國小組（全年級）** — one band. 全年級 means a sixth-grader sits a first-grader's paper, usually scaled to the top. Now question 3's real content.
+- **Also noted:** a search result describes 國文跨越盃 as admitting 國小至高中在學學生 **and 高中畢業的學測重考生**. **A competition that admits someone who has LEFT school is not really gating on enrolment**, whatever 在學 suggests — useful precedent for the gate-type-7 argument.
+- Working-day arithmetic recomputed from the date, per the 25 Dec rule: **two** (29, 30). Thursday is the deadline itself.
+
+### Section 7(B) — Rule 7 applied to this part for the FIRST TIME, and it paid immediately
+
+**The structural finding:** every item this part has ever carried (Project Euler, past AMC 8 papers, CS50x, Calling Bullshit, Kalda, Physoly, Advent of Code archive) **is American or European.** Rule 7 — search in Chinese before concluding anything is unavailable — **has governed section 5 for months and had never once been applied here.** Asked in Chinese today it returned:
+
+- **全國中小學題庫網**, 國家教育研究院 (government research institute) — reportedly downloadable 段考試題 *with answers* for 國小/國中/高中 across many years. **Reported via a news report, not the institute's own page; no address recorded here; NAMED WITHOUT A LINK.**
+- **TASA 公開試題**, 國家教育研究院's 學習成就評量資料庫 — officially released 國小/國中 maths items. **Has an address from today's results, so linked** (tasal.naer.edu.tw, the 範例試題 PDF; percent-encoded in both bodies so it is clickable in plain text too).
+- **子由數學小學堂**, 國立中央大學 數學系 — printable with answers, by grade and topic, plus online practice. Named accountable institution per Rule 6. **No address; NAMED WITHOUT A LINK.** Note 國立中央大學 is already in this file as GLOBE Taiwan's host (大氣科學系).
+- **博幼社會福利基金會** sheets — flagged in the source itself as 並非官方, said in the same breath per Rule 6.
+- **均一教育平台** — suggested, **nothing retrieved**, so named as a thing to look up and explicitly not recommended.
+
+**The framing given to the family:** an 11-year-old who needs a hard problem weekly does not need an international competition; they need a drawer of real papers and nobody watching — and this email has been recommending Advent of Code.
+
+### Process: the splice marker no longer contains a section number
+
+Four consecutive pre-splice catches (25–28 Dec) all had one mechanism: **the marker was named after the section that FOLLOWS the section-5 slot**, so the marker's own text made that section look accounted for. Today the marker was **`ZZSECTION5SLOTZZ`** (HTML: `<!--SECTION5-->`), carrying no digit and no section name.
+
+**Result: the pre-splice grep came back clean for the first time in five days** — 1, 2, 3, 4, 7, 8, with section 7 genuinely present rather than impersonated. **FIX THE MECHANISM, DON'T JUST RE-RUN THE CHECK AGAINST IT.** The splice also now asserts the following section's heading count is unchanged by the splice (8 assertions per body, up from 4).
+
+### Rule 11 heading check — fifteen consecutive clean runs (15–29 Dec); eighteen of twenty. NOT CALLED FIXED.
+
+Plain text lines 61/76/91/102/127/185/230 → 1,2,3,4,5,7,8. HTML → 1,2,3,4,5,7,8. Seven each, counted separately, `awk` on the plain text. **URL sets: 21 and 21, nothing present in one body and absent from the other** (the two residual diffs were trailing parentheses my own regex swept from prose).
+
+### Owed into the 30th
+
+- 跨越盃: **one working day left (30 Dec)**. Rule 13 watch holds to Thursday.
+- 教育局 city question, eighth day.
+- Whether the user wants the network allow-list widened — **ask only if they raise it.**
+- Index 2 needs **new rank data beyond #18** before its next turn (6 January).
+- eBird under-13 account question, for February's bird count.
+- The City Nature Challenge City Information form: what it asks and when in January.
