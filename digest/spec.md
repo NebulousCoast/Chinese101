@@ -8760,3 +8760,77 @@ Plain text lines 61/76/91/102/127/185/230 → 1,2,3,4,5,7,8. HTML → 1,2,3,4,5,
 - Index 2 needs **new rank data beyond #18** before its next turn (6 January).
 - eBird under-13 account question, for February's bird count.
 - The City Nature Challenge City Information form: what it asks and when in January.
+
+---
+
+## 2026-12-30 (Wednesday, EVEN — sections 1,2,3,4,5,6,8; index 3 → Princeton Pre-read)
+
+Sent 1a2c4547755ca082. Book: **The Worlds I See** — Fei-Fei Li. Ledger 109 → 110, confirmed with the de-dup query itself.
+
+### CORRECTION — "iNaturalist child accounts" is a TYPE-2 GATE WITH A TYPE-4 CHARGE INSIDE IT
+
+The gate taxonomy's type 2 ("on the account, **with a published route through**") has listed **"iNaturalist child accounts"** among its clean examples for weeks, alongside Zooniverse's parental sign-off, Seek, Project Euler and anonymous 中文維基百科 editing — with nothing attached.
+
+**iNaturalist's own help documentation says the under-13 route requires parental consent obtained through an OFFICIALLY DESIGNATED CHANNEL and that the process REQUIRES A SMALL PAYMENT (需要支付小額捐款).**
+
+**This is a Rule 9 failure** — price and gate *every stage* — the same shape as the Conrad Challenge on 1 Dec ("worldwide, free" → free to enter, US$499 to be judged). **The free stage is the platform; the paid stage is the child's access to it.** Reclassified in the taxonomy accordingly.
+
+**Two things withheld, both deliberately:**
+- The page was **not opened** (standing condition), so this is iNaturalist's own documentation *as summarised by the search index*, and **the amount is unknown.**
+- My inference that this is a **COPPA verifiable-parental-consent charge** (a nominal card transaction proving an adult is present), which would make it a *verification fee rather than a price*, was **labelled in the email as my inference and not asserted.** "Small donation" is the documentation's word.
+
+### THE BIGGER FINDING ON THE SAME PAGE: THE EXPOSURE IS THE MAP, NOT THE NAME
+
+From the same source: **every iNaturalist observation is public**, an observation records *a place and a time*, and iNaturalist itself recommends **geoprivacy** for anything logged near home or at places a child frequents. Registration requires 13; **Seek requires no login or account at all**, which is why the platform tells parents to start there.
+
+**NEW STANDING FINDING, and it corrects the section's own framing.** Section 6 has asked "WHOSE NAME ENDS UP ON THE RECORD?" of every item for months. For a child uploading nature observations **that is the wrong question**: the exposure is not attribution but **location** — a public observation feed from a homeschooled 11-year-old recording what grows near the house is a timetable. **ATTRIBUTION IS ABOUT CREDIT; THIS IS ABOUT PLACE, AND THINKING ABOUT THE FIRST WILL NEVER SURFACE THE SECOND.** Ask both of every platform from now on. Postcrossing's child postal address is the same exposure and has sat in the same section for weeks without being placed beside it.
+
+### Section 6 — the Taiwanese layer, and a general finding about localisation
+
+**愛自然（iNaturalist）公民科學家推廣計畫**, promoted by **農業部生物多樣性研究所** (named government institute, Rule 6 satisfied). Programme document on 國立臺灣海洋大學's server (klms.ntou.edu.tw, linked in both bodies); 臺中市 education portal carries a school-side account (tc.edu.tw, linked).
+
+**THE CATCH AND THE GENERALISATION: the source itself says these are mostly 學校或團體申請的戶外教育課程** — applied for by schools or groups — and does not establish that an individual parent and child can register. So: **a platform with no enrolment gate, with a Taiwanese programme on top of it that has one. Gate type 7, one storey up from the thing it gates.**
+
+**NEW STANDING RULE (24): WHEN A GLOBAL PLATFORM IS LOCALISED, THE LOCALISATION IS USUALLY DONE THROUGH SCHOOLS, SO THE LOCAL VERSION ACQUIRES A GATE THE GLOBAL ONE DOES NOT HAVE.** Remedy is almost always to use the global platform directly and skip the national programme — **at the real cost of the Chinese-language support and the local community**, which is a cost and not a technicality. Fourth or fifth instance of this shape.
+
+**水中調查局** (國立臺灣海洋大學 × 國泰人壽), 2026 eDNA marine-biodiversity survey: first volunteer cohort drawn from **the sponsor's own volunteers and policyholders**, three-year plan, stated intention to widen nationally. **Not open now.** Recorded because eDNA sampling suits an 11-year-old and because *a stated intention to widen is a thing to re-check, not to act on.* **A corporate sponsor's membership as a gate is new to this file — noted, NOT numbered, because one instance is not a type.**
+
+**The 28 Dec eBird question is now better posed, not answered.** iNaturalist's under-13 route exists by paid verified consent; **eBird is Cornell Lab, iNaturalist is California Academy of Sciences with National Geographic**, so this is **a parallel and explicitly not a transfer**. What it tells you is the *shape* of answer to expect: not a flat no, but a consent mechanism with a step in it.
+
+### Section 4 — third consecutive stale "unused" list, and a two-calendar trap
+
+The prompt names two index-3 candidates; **This America ran 18 Dec**, and that entry **also resolved the year** the prompt still calls unknown. Stale in both halves. Checked by title and author field across all 109 entries before writing.
+
+**THE TRAP: "The Worlds I See (2024)" is a PRE-READ year (published 2023); Lepore's "Class of 2024" is a COHORT year (Pre-read 2020). Two different calendars in adjacent clauses.** Pre-read year = cohort year − 4.
+
+**RULE 14 ENUMERATION RESTATED** (the prompt's "gaps at 2020 and 2023" is now wrong): 2013 Appiah, 2014 S. Wolf, 2015 Steele, 2016 Allen, 2017 Müller, 2018 Whittington, 2019 Williams, **2020 Lepore**, 2021 Morton, 2022 Salama, **2023 GAP**, 2024 Li, **2025 GAP**, 2026 M. Wolf. **Only 2023 and 2025 are open.**
+
+### Section 5 — the ordering challenged on the last useful day
+
+**One working day** (today). Recomputed from the date per the 25 Dec rule. Tomorrow is the deadline itself and has no slack.
+
+**THE SUBSTANTIVE MOVE, and it should have come three days earlier:** three issues treated the call as a *precondition* for registering. But **一律網路報名 with 不需學校統一辦理 means nobody has to approve the registration** — so the real decision is *"is 380元 worth spending on a registration whose eligibility is unconfirmed"*, downside 380元 and a Sunday morning against a year's wait. **A PRECONDITION THAT NOBODY ENFORCES IS NOT A PRECONDITION.** Generalise: before presenting a question as blocking, check whether anything actually gates on the answer.
+
+Also offered: **the email instead of the call** (trpec@all4you.com.tw), on the grounds that a written answer is better anyway and the week between Christmas and New Year is a bad week to telephone strangers. **When an action has been recommended three times and not taken, offer a smaller version of it rather than repeating it louder.**
+
+**The February three are the real argument:** same organiser, three consecutive Thursdays, same registration mechanism — so tomorrow's 380元 is **the cheapest available test of a route the family wants three more times.**
+
+### Section 2 — the eight-day question demoted on purpose
+
+The 教育局 city question has led section 2 for eight days without an answer. **Demoted to one line, with the reason stated in the email: asking harder is not a plan.** Recorded as a standing posture, not a one-off: *an unanswered ask that carries no deadline stops earning the top of a section after about a week.*
+
+### Process
+
+**Marker carried no section number for the second day** (`ZZSECTION5SLOTZZ` / `<!--SECTION5-->`): **pre-splice grep clean again** — 1,2,3,4,6,8 with section 6 genuinely present. **Two for two since the mechanism was changed**, against four consecutive catches before it. Not called fixed (meta-rule (a)).
+
+**Rule 11 — sixteen consecutive clean runs (15–30 Dec); nineteen of twenty-one. NOT CALLED FIXED.** Plain text 46/63/78/89/112/162/191 → 1,2,3,4,5,6,8; HTML → 1,2,3,4,5,6,8. **URL sets 28 and 28, no resource in one body and absent from the other.**
+
+**Network allow-list re-checked: UNCHANGED, still the single host `reurl.cc`.** Stated once in the email as a standing condition rather than re-led with (Rule 10 — do not re-report as news). The offer to propose a minimal host list stands and **was not acted on**, because no user instruction has arrived.
+
+### Owed into the 31st
+
+- 跨越盃 closes **tomorrow**. Last issue that can carry it.
+- 觀霧新年數鳥嘉年華 runs **tomorrow**; may be full.
+- Section 8: **the family breaks tomorrow, as announced twice.** Do not start a fourth relative.
+- Index 3 needs a 2023 or 2025 Pre-read before its next turn (5 January).
+- iNaturalist's actual under-13 charge amount, and whether the Taiwanese 推廣計畫 accepts individual families.
