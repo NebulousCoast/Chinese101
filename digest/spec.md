@@ -8834,3 +8834,74 @@ The 教育局 city question has led section 2 for eight days without an answer. 
 - Section 8: **the family breaks tomorrow, as announced twice.** Do not start a fourth relative.
 - Index 3 needs a 2023 or 2025 Pre-read before its next turn (5 January).
 - iNaturalist's actual under-13 charge amount, and whether the Taiwanese 推廣計畫 accepts individual families.
+
+---
+
+## 2026-12-31 (Thursday, ODD — sections 1,2,3,4,5,7,8; index 4 → Nature/Science queue)
+
+Sent 1a2c978bc4996edb. Book: **The Dark Frontier** — Jeffrey Marlow. Ledger 110 → 111, confirmed with the de-dup query itself. **Last issue of 2026.**
+
+### LEAD CORRECTION — the index-4 queue, abbreviated for the THIRD time
+
+The trigger prompt says the queue holds **two** titles (Zuk, Véliz). The ledger's 25 Dec entry records **three** and gives their order: **Marlow, Zuk, Véliz**. Drawing from the prompt would have skipped Marlow.
+
+**History of this exact defect:** 19 Dec recorded four remaining *and named "the queue abbreviation" as a recurring fault*; 25 Dec abbreviated it to two anyway and led with the correction; **31 Dec the prompt still says two.**
+
+**FOURTH CONSECUTIVE ISSUE IN WHICH THE PROMPT'S OWN STANDING LIST WAS WRONG** — 29 Dec (two of three index-2 titles already used), 30 Dec (same for index 3, plus a year resolved twelve days earlier), 31 Dec (queue short by one).
+
+> **GENERALISATION, now standing: A SUMMARY WRITTEN ONCE CANNOT KNOW WHAT HAPPENED AFTERWARDS, SO ITS AGE IS ITS ERROR RATE.** The ledger cannot go stale because it is append-only. That is precisely why Rule 16 points at the ledger and not at any table — and it is now **four for four** on catching this in four days. **Do not spend another lead on it; state it in one line and move on, because the prompt will be wrong again next week and the check will catch it again.**
+
+### Provenance handled as a LIMIT, not a withdrawal — and the column rescued it
+
+Today's searches did **not** return the Nature "Books in brief" notice naming this title. **Not withdrawn** (a weak search is evidence about the search; this file wrongly withdrew the GLOBE address on exactly that basis in December). Instead the **column** was confirmed and that was better:
+
+**Andrew Robinson's five-book round-up, 28 Aug 2026, DOI 10.1038/d41586-026-02725-9, Nature 657, 343, titled "MYSTERIES OF THE DEEP AND AI FRIENDSHIP".** Tiberius's *Artificially Yours* (1 Nov) came from that same DOI and is plainly the "AI friendship" half. **A deep-sea book banked from a column called "Mysteries of the deep" is strongly corroborated without the line itself being read.** Printed precisely: column, date, DOI and title confirmed; the sentence naming Marlow not read today.
+
+> **METHOD WORTH KEEPING: when a specific claim cannot be re-confirmed, try to confirm the CONTAINER it was drawn from.** A confirmed column with a matching title is a different and often better object than a failed search for a line.
+
+### TWO UNMINED NATURE COLUMNS — the most actionable thing in this issue
+
+Three column identities surfaced; **this file has drawn from one and never from the other two:**
+
+- **28 Jul… 31 July 2026 — d41586-026-02371-1** — "The power of ignorance and peering into the Milky Way"
+- **17 July 2026 — d41586-026-02264-3** — "Why pain hurts more when we're lonely, and the myth of original sin"
+
+**Ten titles sit in those two columns.** Mine them before the next index-4 turn (6 January). This is the queue-refill route and it beats searching by theme, as recorded 13 Dec.
+
+**The required new installment was ATTEMPTED AND PRODUCED NO TITLE.** Reported in the email as such, per meta-rule (b) — *it ran and produced less than intended, which is different from not running.* **Queue after today: TWO (Zuk's Outsider Animals, Véliz's Prophecy).**
+
+### Section 5 — the ordering point restated on deadline day, and a reframe worth keeping
+
+**Deadline day.** The substantive content is yesterday's finding said plainly: **一律網路報名 with 不需學校統一辦理 means nobody approves the registration**, so the eligibility question was never a precondition and the decision is 380元 against a year's wait.
+
+> **NEW, AND IT IS A POSTURE RATHER THAN A FACT: when a recommended action has been carried three or more times and not taken, say explicitly that not taking it is reasonable, and then name what is still recoverable.** Today: New Year's Eve, four days of holiday and weekend, a 380元 online test — *and the same organiser runs three more competitions closing on consecutive Thursdays in February on the same 學生個別報名 mechanism*, so the unanswerable question has six weeks to be answered without deadline pressure and the answer covers all four events. **The cheapest test of a route is worth more than the event it was testing.**
+
+Rule 21 stays withdrawn; **no fifth query shape was attempted**, and the email said so rather than implying effort.
+
+### Section 7(C) — one item reclassified, and the year-end count
+
+**The Ethics Olympiad moved from BLOCKED to UNASKED.** Nothing about it has decayed in two months — regions unchanged, terms unchanged, the email as likely to work as in October. **After two months of "blocked", the honest word is "unasked".**
+
+> **Generalisation: "blocked" should be reserved for what an answer would not fix. An item waiting on an unsent message is not blocked, and calling it blocked quietly transfers responsibility away from whoever has to send it.**
+
+**Year-end count, held every run since October: SIX OF SEVEN ARE A SINGLE MESSAGE SOMEBODY HAS TO SEND; NOT ONE IS BLOCKED BY EITHER CHILD'S ABILITY OR BY MONEY.** Printed as the single most useful sentence in the file: *three months of research have not found one obstacle that money or talent would remove.*
+
+### Section 8 — the family BROKE as promised, twice announced
+
+28th (who the work is for) → 29th (how much work may be left to the receiver) → 30th (who goes unnamed) → **break kept on the 31st.** New family opens on **"what is the difference between 'nobody has found one' and 'there aren't any'?"** — chosen because it is the distinction this digest itself runs on (**NOT FOUND vs absent**), and because New Year's Eve is the right night to ask what was concluded this year without checking.
+
+### Process
+
+**Marker without a section number: third consecutive clean pre-splice run** (1,2,3,4,7,8, section 7 genuinely present). Eight assertions per body. **Rule 11 — seventeen consecutive clean runs (15–31 Dec); twenty of twenty-two. NOT CALLED FIXED.** Plain text 40/57/70/81/102/135/172 → 1,2,3,4,5,7,8; HTML identical. **URL sets 17 and 17, both difference sets EMPTY** (first day with no trailing-parenthesis artefacts either).
+
+**Network allow-list: unchanged, single host.** Stated once as a standing condition.
+
+### Owed into 4 January
+
+1. **Mine d41586-026-02371-1 and d41586-026-02264-3** — ten titles — before the 6 January index-4 turn.
+2. Index 3 needs a **2023 or 2025** Pre-read; index 2 needs **rank data beyond #18**.
+3. 跨越盃: record on 4 Jan whether anything was filed; if not, **convert the item to the February three and stop carrying 10 January**.
+4. The January email to TRPEC covering all four competitions.
+5. UT department letter — **Monday 4 January**, with the image-dataset/labelling opening.
+6. eBird under-13 account question, for February's bird count.
+7. City Nature Challenge City Information form — what it asks, and when in January.
