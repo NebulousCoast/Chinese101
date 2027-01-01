@@ -8905,3 +8905,67 @@ Rule 21 stays withdrawn; **no fifth query shape was attempted**, and the email s
 5. UT department letter — **Monday 4 January**, with the image-dataset/labelling opening.
 6. eBird under-13 account question, for February's bird count.
 7. City Nature Challenge City Information form — what it asks, and when in January.
+
+---
+
+## 2027-01-01 (Friday, ODD — sections 1,2,3,4,5,7,8; index 5 → Booker)
+
+Sent 1a2ce9f46555aa05. Book: **All Them Dogs** — Djamel White. Ledger 111 → 112, confirmed with the de-dup query itself. **First issue of 2027.**
+
+### NO CORRECTION LEAD — and that was a deliberate choice, recorded as a posture
+
+Four consecutive issues (28–31 Dec) opened with something this email had got wrong. **Today nothing was wrong, and yesterday's entry in this file said not to spend another lead on the stale-list problem.** The instruction was kept: the fifth stale list got **one line in section 4** and nothing more.
+
+> **POSTURE, now standing: DO NOT MANUFACTURE A CORRECTION LEAD WHEN NOTHING IS WRONG.** Leading with a correction is a rule about honesty, not a format. Four in a row trains the reader to expect one, and the fifth would have been padding dressed as rigour. **When there is no correction, say so plainly and lead with whatever is actually most important** — here, the fact that the digest cannot know whether yesterday's registration happened.
+
+### Fifth consecutive stale list, and the Rule 14 refusal that followed
+
+Prompt says three index-5 titles remain; **The Renovation ran 20 Dec, Helen of Nowhere ran 26 Dec**, and the 26 Dec entry had already written "INDEX 5 NOW HAS ONE TITLE LEFT: All Them Dogs".
+
+**THE IMPORTANT PART IS WHAT WAS REFUSED.** After today there is no named unused 2026-longlist title, and the tempting sentence is "index 5 is exhausted". **It was not written**, because Rule 14 requires the enumeration and **the thirteen-title roster has not been reconstructed** — eleven are visible in the ledger from the 2026 longlist and shortlist, **two unaccounted.** Status recorded as *"no named title remains"*, which is a claim about this file and not about the list.
+
+> **Generalisation: "we have run out of X" and "X is empty" are different claims, and the first is always the one you are entitled to.** Distinguish them by default.
+
+**OWED NEXT ISSUE: reconstruct the 2026 Booker longlist's thirteen titles against the ledger.** Until then index 5 substitutes from the index-4 queue or a new vein.
+
+### New research hazard — a title colliding with a commercial release
+
+**"All Them Dogs" is one word from Drake's 2023 album "For All the Dogs".** A second search for reviews returned almost nothing but that album (NME, Stereogum, The Ringer, Exclaim, Apple Music).
+
+> **NEW STANDING HAZARD (joins the 9 Dec confusable-title note and the scholar digest's EMI collision): A TITLE THAT COLLIDES WITH A BIG COMMERCIAL RELEASE POISONS THE SEARCH. Always pair the title with the author's name; never search the title alone.** One unattributed review snippet surfaced and **was not used**, because it could not be confirmed to concern this book.
+
+This is now a three-member family of search-poisoning collisions: **an acronym (EMI), a shared book title (Clearing the Air), and a near-identical commercial release (All Them Dogs / For All the Dogs).**
+
+### Section 5 — written in both branches, which is new
+
+跨越盃 closed 31 Dec and **this digest cannot know whether a form went in.** Rather than guess, **section 5 was written in two explicit branches** — filed (nine days to the exam; the useful preparation is an equipment dry run, not revision, because the answer interface was never established) and not filed (the 10 Jan date stops being carried; next window opens **early December 2027**).
+
+> **Shape worth reusing: when the digest cannot observe an outcome that changes the advice, write both branches rather than picking one.** Cheaper than being wrong and more useful than hedging.
+
+**The February three are now the section**, and the reframe is that **the January email to TRPEC covers four events on one mechanism** — so the organiser question is worth more than any single competition. Also sharpened: "located-but-not-read" for the 英文/生物 fees became **"those two prices are not published anywhere this container can see"**, which is the honest version after six weeks.
+
+### Section 1 — a January-specific warning
+
+**"A DISCOUNT CHANGES THE PRICE AND NOT THE REASON."** January is promotion season; the do-not-buy list was built when nothing was on sale. Codecademy is on it because the household does not need what it sells (a schedule and somebody noticing when the student stops), **not because of the price** — so a sale changes nothing.
+
+**Also flagged: the "Wolfram Pro before January" qualifier HAS NOW EXPIRED** and needs re-examining rather than restating. A dated qualifier inside a standing list is itself a time bomb — **check the list for others.**
+
+### Section 2 — the RSI unknown re-timed
+
+If the 2028 cycle follows this one (applications closed mid-December), materials are assembled in autumn, so **the CEE partner organisation must be identified before then — a spring job, not a September job.** Re-timed from "ten months away" to "ten weeks from mattering".
+
+### Process
+
+**Marker without a section number: fourth consecutive clean pre-splice run.** Eight assertions per body. **Rule 11 — eighteen consecutive clean runs (15 Dec–1 Jan); twenty-one of twenty-three. NOT CALLED FIXED.** Plain text 42/59/72/83/108/147/186 → 1,2,3,4,5,7,8; HTML identical. **URL sets 18 and 18, both difference sets empty.**
+
+**Network allow-list unchanged, single host.** Stated once.
+
+### Owed into 4 January
+
+1. **Reconstruct the 2026 Booker longlist (13 titles) against the ledger** — see above.
+2. **Mine the two unmined Nature columns** (d41586-026-02371-1, d41586-026-02264-3) — ten titles — for the index-4 queue.
+3. **4 January is the UT department letter**, the first actionable item of 2027 and the only dated one in the audit.
+4. Record whether anything was filed for 跨越盃; if not, **drop the 10 January row** per the closed-window rule.
+5. Index 3 needs a **2023 or 2025** Pre-read; index 2 needs **rank data beyond #18**; index 0's Gates holiday list still has not appeared.
+6. **Re-examine Wolfram Pro now that its "before January" qualifier has expired**, and sweep the do-not-buy list for other expired qualifiers.
+7. City Nature Challenge City Information form — **now due this month**; what it asks and when.
